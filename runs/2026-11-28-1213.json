@@ -1,0 +1,104 @@
+{
+ "at": "2026-11-28T12:13:03.401547-06:00",
+ "notes": "Slow Saturday: mostly Black Friday deals, which I skipped. Reddit skipped.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror",
+   "link": "https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html",
+   "source": "NYT > Top Stories",
+   "why": "A survivor's story from Sednaya, one of the most notorious prisons in the world.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28syria-prisoner-01-bflz/28syria-prisoner-01-bflz-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "title": "Directors React to Bad & Great CGi #2 (ft. Brad Bird)",
+   "link": "https://www.youtube.com/watch?v=P8yL0zkQ18E",
+   "source": "Corridor Crew",
+   "why": "Brad Bird picking apart VFX is a craft lesson, not gear talk.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "filmmaking",
+    "film-tv"
+   ]
+  },
+  {
+   "title": "The Skill That Accidentally Made Adam Savage Ambidextrous",
+   "link": "https://www.youtube.com/watch?v=u0n2MO91teU",
+   "source": "Adam Savage's Tested",
+   "why": "Workshop joy from Adam Savage, a calm weekend watch.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "small-spaces",
+    "art"
+   ]
+  },
+  {
+   "title": "DWARFLAB Draco Sensor Deep Dive: Read Noise, Dynamic Range and Cooling",
+   "link": "https://www.youtube.com/watch?v=Mmm3il2qcEk",
+   "source": "Cuiv, The Lazy Geek",
+   "why": "A data-driven look at a smart telescope sensor, since you own one.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "science",
+    "cameras"
+   ]
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
+   "link": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+   "source": "The Verge",
+   "why": "Big-tech news with a protest angle.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/STK043_VRG_Illo_N_Barclay_5_Meta.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "tech",
+    "world"
+   ]
+  }
+ ],
+ "discover": [
+  {
+   "name": "Fovii: streaming for immersive films",
+   "link": "https://fovii.com",
+   "why": "A new Vision Pro home for independent immersive films. You can see where VR180 and immersive work is going, and maybe submit your own.",
+   "found_via": "Web search on independent immersive film",
+   "tags": [
+    "vr180",
+    "film-tv"
+   ],
+   "image": "https://storage.googleapis.com/gpt-engineer-file-uploads/KA3nvgTp0eWYgODNvDTxUwnWTA33/social-images/social-1782802684353-Screenshot_2026-06-30_at_2.20.02_AM.webp"
+  },
+  {
+   "name": "The Twilight Sad: It's the Long Goodbye",
+   "link": "https://www.treblezine.com/the-twilight-sad-its-the-long-goodbye-review/",
+   "why": "A post-punk album with Robert Smith of The Cure guesting on one track.",
+   "found_via": "Web search on new post-punk albums",
+   "tags": [
+    "music"
+   ]
+  }
+ ],
+ "wildcard": {
+  "name": "Immersion: What Is Lost Will Return",
+  "link": "https://www.spinmagazine.com/2026/09/immersion-lets-it-sink-in/",
+  "why": "A new record from Colin Newman and Malka Spigel's band, with a Wire and Minimal Compact lineage. Bright melodies, a different kind of post-punk.",
+  "found_via": "Web search on new post-punk albums",
+  "tags": [
+   "music"
+  ],
+  "image": "https://static.spinmagazine.com/files/2026/09/Immersion-Colour.jpg"
+ },
+ "skipped": 7
+}
