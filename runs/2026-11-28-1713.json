@@ -1,0 +1,66 @@
+{
+ "at": "2026-11-28T17:13:00.311540-06:00",
+ "notes": "Quiet Saturday evening: mostly Black Friday deals. Reddit skipped.",
+ "must_see": [],
+ "read": [],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
+   "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
+   "source": "NYT > Top Stories",
+   "why": "Big world-politics move: he offers Eisenkot the first turn as prime minister.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28ISRAEL-ARAB-PARTY-bpcj/28ISRAEL-ARAB-PARTY-bpcj-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ]
+  },
+  {
+   "title": "Samsung is testing a feature that changes the angle of photos you've already taken",
+   "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+   "source": "The Verge",
+   "why": "An AI photo-editing idea that is actually new: re-pose the camera angle after the shot.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "tech",
+    "ai"
+   ]
+  }
+ ],
+ "discover": [
+  {
+   "name": "M(h)aol: Slander",
+   "link": "https://stereogum.com/2518569/mhaol-announce-new-album-slander-hear-male-loneliness-epidemic/music",
+   "why": "Dublin post-punk band announces a new album and shares the single \"Male Loneliness Epidemic\".",
+   "found_via": "Web search on new post-punk albums",
+   "tags": [
+    "music"
+   ],
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/11/Mhaol-Slander.jpg"
+  },
+  {
+   "name": "Searchmysite",
+   "link": "https://searchmysite.net",
+   "why": "A search engine for personal and independent websites. A good way to find small-web people.",
+   "found_via": "Web search on indie web discovery",
+   "tags": [
+    "indie-web"
+   ]
+  }
+ ],
+ "wildcard": {
+  "name": "webshrines for people poisoned by microblogging",
+  "link": "https://marinehaddock.itch.io/webshrines-for-people-poisoned-by-microblogging",
+  "why": "A small itch.io zine-like project about making personal web shrines instead of posting to feeds.",
+  "found_via": "Web search on zines and the handmade web",
+  "tags": [
+   "indie-web",
+   "art"
+  ],
+  "image": "https://img.itch.zone/aW1nLzIwNjA4OTYzLnBuZw==/original/5WdIdh.png"
+ },
+ "skipped": 8
+}
