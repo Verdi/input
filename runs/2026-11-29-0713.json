@@ -1,0 +1,90 @@
+{
+ "at": "2026-11-29T07:13:01.303427-06:00",
+ "notes": "Quiet Sunday. Few feed items, no votes. Reddit skipped.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "The AO3 outage that threw the fanfic world into chaos",
+   "link": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
+   "source": "The Verge",
+   "why": "A volunteer-run, nonprofit site that a whole community depends on goes down. A good look at what the independent web is like when it breaks.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Stepback_ao3.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "indie-web",
+    "tech"
+   ]
+  },
+  {
+   "title": "G.O.P. Faces 'Civil War' Over MAGA Movement's Future After Midterm Wipeout",
+   "link": "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html",
+   "source": "NYT",
+   "why": "Big US politics story: the Republican party fights over its direction after the midterm losses.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29pol-maga-lmgk/29pol-maga-lmgk-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ]
+  }
+ ],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "Spain's Far Right Could Break Through in Elections on Sunday: What to Know",
+   "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
+   "source": "NYT",
+   "why": "Spain votes today. A far-right breakthrough would matter across Europe.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-spain-election-wtk-1-cmfz/29int-spain-election-wtk-1-cmfz-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ]
+  },
+  {
+   "title": "Mike Love, Polarizing and Litigious Beach Boys Singer, Dies at 85",
+   "link": "https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html",
+   "source": "NYT",
+   "why": "A founding Beach Boy has died.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/10/13/obituaries/00love_mike-group/00love_mike-group-mediumSquareAt3X.jpg",
+   "tags": [
+    "music",
+    "news"
+   ]
+  }
+ ],
+ "discover": [
+  {
+   "name": "The Autodidacts: an indie blog's directory of indie blog directories",
+   "link": "https://www.autodidacts.io/indie-blog-directory-directory/",
+   "why": "One list of the small directories, blogrolls and webrings for finding personal sites. Useful for your own reading list.",
+   "found_via": "Web search on small web and blogrolls",
+   "tags": [
+    "indie-web"
+   ],
+   "image": "https://www.autodidacts.io/content/images/2026/03/escher_stairs.jpg"
+  },
+  {
+   "name": "PopMatters: The 50 Best Rock Albums of 2026",
+   "link": "https://www.popmatters.com/50-best-rock-albums-2026",
+   "why": "A wide year-end list of indie, punk and post-punk. It includes Cola (ex-Ought), a Montreal post-punk band that is new to you.",
+   "found_via": "Web search on 2026 post-punk albums",
+   "tags": [
+    "music"
+   ],
+   "image": "https://www.popmatters.com/wp-content/uploads/2026/11/natalia-blauth-XMccPSb0Ssg-unsplash.webp"
+  }
+ ],
+ "wildcard": {
+  "name": "Vaginal Davis: ARTnews Established Artist of the Year",
+  "link": "https://www.artnews.com/art-news/artists/vaginal-davis-artnews-awards-2026-established-artist-1234805842/",
+  "why": "A performance, zine and video artist who has worked across all of it for decades. A way into a scene you can read about online.",
+  "found_via": "Web search on zines and video art",
+  "tags": [
+   "art"
+  ]
+ },
+ "skipped": 4
+}
