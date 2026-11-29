@@ -1,0 +1,102 @@
+{
+ "at": "2026-11-29T17:13:23.498053-06:00",
+ "notes": "Quiet Sunday after the holiday. Reddit skipped. Few feed picks; discoveries lead.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "Lip Critic\u2019s Theft World is a thrilling blast of electro-punk",
+   "link": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
+   "source": "The Verge",
+   "why": "A loud, weird new record built on a real identity-theft story. Something off the usual path.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/a0908375874_10.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "music"
+   ]
+  },
+  {
+   "title": "Amazing Interview With Pedro Pascal",
+   "link": "https://kottke.org/26/11/amazing-interview-with-pedro-pascal",
+   "source": "kottke.org",
+   "why": "Kottke's pick of a good actor interview, short to check.",
+   "minutes": null,
+   "image": "https://i.ytimg.com/vi/2udmcgt7sKQ/maxresdefault.jpg",
+   "tags": [
+    "film-tv"
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "title": "What they thought of my movie Remain in Mexico City",
+   "link": "https://www.youtube.com/watch?v=856pS4UuwrM",
+   "source": "M. Night Shyamalan",
+   "why": "Shyamalan on how audiences reacted to his latest film.",
+   "minutes": null,
+   "image": "https://i1.ytimg.com/vi/856pS4UuwrM/hqdefault.jpg",
+   "tags": [
+    "film-tv",
+    "filmmaking"
+   ]
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Spain election: turnout reaches levels rarely seen in 50 years",
+   "link": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/spain-election-voter-turnout",
+   "source": "NYT",
+   "why": "Big world story, live today.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29spain-election-turnout-gvfz/29spain-election-turnout-gvfz-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ]
+  },
+  {
+   "title": "Jensen Huang scheduled to testify before Congress this week",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+   "source": "The Verge",
+   "why": "Nvidia's CEO faces a hostile Congress. Major AI and chip policy story.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "ai",
+    "tech"
+   ]
+  }
+ ],
+ "discover": [
+  {
+   "name": "Beam Me Up, Sulu: the lost George Takei Star Trek fan film",
+   "link": "https://redshirtsalwaysdie.com/star-trek-beam-me-up-sulu-free-streaming-kanopy",
+   "why": "A documentary about a lost 1985 student Trek fan film starring Takei. Free on Kanopy with a library card.",
+   "found_via": "Web search on sci-fi and Star Trek",
+   "tags": [
+    "film-tv"
+   ],
+   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_149,y_45,w_1000,h_562/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ImagnImages/mmsport/370/01ksb5v7t0hdysxdx78r.jpg"
+  },
+  {
+   "name": "Galactic Hunter: 54 Hours Exposure, Do Not Underestimate Smart Telescopes",
+   "link": "https://galactic-hunter.com/post/do-not-underestimate-smart-telescopes",
+   "why": "A deep-sky image from a smart telescope with a long total exposure. Fits his telescope and PixInsight hobby.",
+   "found_via": "Web search on smart telescope astrophotography",
+   "tags": [
+    "science"
+   ]
+  }
+ ],
+ "wildcard": {
+  "name": "Chia Amisola: Making Space for a Handmade Web (Figma)",
+  "link": "https://www.figma.com/blog/making-space-for-a-handmade-web/",
+  "why": "A designer argues for building odd, personal websites. It comes from inside a big design company, which is a surprise.",
+  "found_via": "Web search on the handmade web",
+  "tags": [
+   "design",
+   "indie-web"
+  ],
+  "image": "https://cdn.sanity.io/images/599r6htc/regionalized/ea68db866c24bee993a5bcf03f64faf085030502-3264x1836.png?w=1200&q=70&fit=max&auto=format"
+ },
+ "skipped": 9
+}
