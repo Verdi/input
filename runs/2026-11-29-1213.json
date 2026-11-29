@@ -1,0 +1,172 @@
+{
+ "at": "2026-11-29T12:13:01.796645-06:00",
+ "notes": "Quiet Sunday. Reddit skipped. No Seth Meyers episode. Deal posts skipped.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "Ladybird Is Now in Alpha",
+   "link": "https://daringfireball.net/linked/2026/11/29/ladybird-alpha",
+   "source": "Daring Fireball",
+   "why": "A brand-new independent browser engine hits alpha. Read it on Daring Fireball for John's take.",
+   "minutes": null,
+   "image": "https://daringfireball.net/graphics/df-wide-card.png",
+   "tags": [
+    "tech",
+    "indie-web"
+   ]
+  },
+  {
+   "title": "iPod Nano Can Finally Run iOS",
+   "link": "https://www.macrumors.com/2026/11/29/ipod-nano-can-finally-run-ios/",
+   "source": "MacRumors",
+   "why": "A fun unofficial hack: iOS and old iPhone apps on a tiny seventh-gen nano.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/11/ipod-nano-7-ios-project-scaled.jpeg",
+   "tags": [
+    "apple",
+    "tech"
+   ]
+  },
+  {
+   "title": "Mike Love Hated (and Relished) Being the Beach Boys' 'Villain'",
+   "link": "https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html",
+   "source": "NYT",
+   "why": "A music-history profile with a fresh angle on a famous band feud.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29cul-love-appraisal-blzp/29cul-love-appraisal-blzp-mediumSquareAt3X.jpg",
+   "tags": [
+    "music"
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "title": "Coding is solved: Now what do we do? | Simon Willison",
+   "link": "https://www.youtube.com/watch?v=izuAcwXLDso",
+   "source": "Lenny's Podcast",
+   "why": "Simon Willison on what changes for builders when AI writes the code. Good for your own app work.",
+   "minutes": null,
+   "image": "https://i2.ytimg.com/vi/izuAcwXLDso/hqdefault.jpg",
+   "tags": [
+    "ai",
+    "tech"
+   ]
+  },
+  {
+   "title": "Stop Hitting Try Again on Weird AI Answers (Do This Instead)",
+   "link": "https://www.youtube.com/watch?v=3RthLAVII2E",
+   "source": "Nate B Jones",
+   "why": "Four practical skills for testing a surprising AI answer.",
+   "minutes": null,
+   "image": "https://i4.ytimg.com/vi/3RthLAVII2E/hqdefault.jpg",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "title": "Why can't the San-Ti stay on their homeworld? | Physicist Explains 3 Body Problem Ep 3",
+   "link": "https://www.youtube.com/watch?v=VQWtnOpw7Sk",
+   "source": "Abigail James",
+   "why": "A physicist breaks down the science of a sci-fi show.",
+   "minutes": null,
+   "image": "https://i3.ytimg.com/vi/VQWtnOpw7Sk/hqdefault.jpg",
+   "tags": [
+    "science",
+    "film-tv"
+   ]
+  },
+  {
+   "title": "Adam Savage's Golden Rule for Shop Scrap Bins",
+   "link": "https://www.youtube.com/watch?v=2Va7kExh6PM",
+   "source": "Adam Savage's Tested",
+   "why": "Short, practical shop-organization wisdom from Adam.",
+   "minutes": null,
+   "image": "https://i3.ytimg.com/vi/2Va7kExh6PM/hqdefault.jpg",
+   "tags": [
+    "small-spaces",
+    "design"
+   ]
+  }
+ ],
+ "headlines": [
+  {
+   "title": "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
+   "link": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html",
+   "source": "NYT",
+   "why": "Israeli politics: coalition talks collapse.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-israel-coalition-ktpq/20int-israel-coalition-ktpq-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ]
+  },
+  {
+   "title": "Iran reportedly used Starlink in war with US",
+   "link": "https://www.theverge.com/science/1045688/iran-starlink-war",
+   "source": "The Verge",
+   "why": "Washington Post report on Starlink aiding Iranian strikes.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258152_Starlink_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "news",
+    "tech"
+   ]
+  },
+  {
+   "title": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
+   "link": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
+   "source": "NYT",
+   "why": "Illegal mining is becoming an incubator for serious diseases.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/11/18/multimedia/29int-gold-disease-promo1/29int-gold-disease-promo1-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "science"
+   ]
+  }
+ ],
+ "discover": [
+  {
+   "name": "A Creative's Guide to Personal Websites (zine) by James G",
+   "link": "https://jamesg.blog/2026/09/05/creative-web-guide-zine",
+   "why": "A pocket zine on why and how to make your own site, free as a printable PDF and as web text.",
+   "found_via": "Web search on small web zines",
+   "tags": [
+    "indie-web",
+    "art"
+   ]
+  },
+  {
+   "name": "Reactor: Can't-Miss Indie Press Speculative Fiction, Nov/Dec 2026",
+   "link": "https://reactormag.com/cant-miss-indie-press-speculative-fiction-for-november-and-december-2026/",
+   "why": "Small-press sci-fi and fantasy you won't see on big lists, including a translated Jacques Abeille novel.",
+   "found_via": "Web search on new sci-fi books",
+   "tags": [
+    "books"
+   ],
+   "image": "https://reactormag.com/wp-content/uploads/2026/11/Indie-Spotlight-Nov-2026.png"
+  },
+  {
+   "name": "Sea Green Zines: ZineWriMo 2026",
+   "link": "https://seagreenzines.com/",
+   "why": "A month-long daily zine-making challenge with prompts you can follow along with now.",
+   "found_via": "Web search on small web zines",
+   "tags": [
+    "art",
+    "indie-web"
+   ]
+  }
+ ],
+ "wildcard": {
+  "name": "Zineopolis",
+  "link": "http://zineopolis.blogspot.com/",
+  "why": "A blog cataloguing small-press zines, including one mapping Portsmouth's brutalist architecture.",
+  "found_via": "Web search on zines",
+  "tags": [
+   "art",
+   "design"
+  ]
+ },
+ "skipped": 5
+}
