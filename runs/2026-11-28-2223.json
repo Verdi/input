@@ -1,0 +1,41 @@
+{
+ "at": "2026-11-28T22:23:07.175563-06:00",
+ "notes": "Quiet Sunday: no new feed items. Discoveries only. Reddit skipped.",
+ "must_see": [],
+ "read": [],
+ "watch": [],
+ "headlines": [],
+ "discover": [
+  {
+   "name": "Why Video Art Still Matters, by Linda Chiu-han Lai",
+   "link": "https://www.e-flux.com/notes/6783552/why-video-art-still-matters-essaying-with-sight-and-sound-as-experimental-action",
+   "why": "An essay on video essays as experimental art that tells stories mainstream film leaves out. Good reading for a filmmaker.",
+   "found_via": "Web search on video art essays",
+   "tags": [
+    "art",
+    "filmmaking"
+   ],
+   "image": "https://images.e-flux.com/test/1dc96a25-2d61-4f19-93a5-e46cc134f444?width=1200&height=630"
+  },
+  {
+   "name": "Metallic Realms by Lincoln Michel",
+   "link": "https://www.simonandschuster.ca/books/Metallic-Realms/Lincoln-Michel/9781668058688",
+   "why": "A new sci-fi satire out this month from a writer known for sharp, odd fiction.",
+   "found_via": "Web search on new sci-fi books",
+   "tags": [
+    "books"
+   ]
+  }
+ ],
+ "wildcard": {
+  "name": "A solar-powered tiny home on the water (Dwell)",
+  "link": "https://www.dwell.com/article/solar-design-tiny-home-on-the-water-crossboundaries-floating-tiny-home75ed6890-14b512c6",
+  "why": "A woman sets sail in a solar-powered floating tiny home by CrossBoundaries. Small-space design with a sailing twist.",
+  "found_via": "Web search on small-space boat design",
+  "tags": [
+   "small-spaces",
+   "design"
+  ]
+ },
+ "skipped": 0
+}
