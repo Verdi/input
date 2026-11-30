@@ -1,0 +1,147 @@
+{
+ "at": "2026-11-30T07:17:59.865622-06:00",
+ "notes": "Quiet Monday, Cyber Monday deals skipped. Reddit paused.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "A Real-Life Riff on \u2018The Truman Show\u2019 Shocks Denmark",
+   "link": "https://www.nytimes.com/2026/11/30/world/europe/denmark-everyone-loves-rasmus-tv-truman-show.html",
+   "source": "NYT",
+   "why": "A strange real-world TV experiment that sounds like a film plot.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/11/24/multimedia/00denmark-show-01-htzf/00denmark-show-01-htzf-mediumSquareAt3X.jpg",
+   "tags": [
+    "film-tv",
+    "world"
+   ]
+  },
+  {
+   "title": "Vox Party Gains as Spain Swings Right, Testing European Politics",
+   "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html",
+   "source": "NYT",
+   "why": "What Spain's far-right surge means for Europe.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-spain-assess-cmlq/30int-spain-assess-cmlq-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ]
+  },
+  {
+   "title": "Trump Family\u2019s Ties to Nvidia Draw Questions and Criticism",
+   "link": "https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html",
+   "source": "NYT",
+   "why": "Politics meets AI chips, the day before Jensen Huang's hearings.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30dc-Nvidia-Hut8-phbl/30dc-Nvidia-Hut8-phbl-mediumSquareAt3X-v2.jpg",
+   "tags": [
+    "us-politics",
+    "ai"
+   ]
+  },
+  {
+   "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+   "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+   "source": "The Verge",
+   "why": "A big tech move in AI work tools.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STKB371_AMAZON_WEB_SERVICES_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "ai",
+    "tech"
+   ]
+  }
+ ],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "Held Back on Gaza Deal, Trump Convenes Board of Peace",
+   "link": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
+   "source": "NYT",
+   "why": "Gaza deal stalls.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-gaza-bop-photo1-clbh/29int-gaza-bop-photo1-clbh-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "us-politics"
+   ]
+  },
+  {
+   "title": "Challenge to Trump\u2019s R.N.C. Pick Tests His Hold on the G.O.P.",
+   "link": "https://www.nytimes.com/2026/11/30/us/politics/rnc-chair-race-trump-republicans.html",
+   "source": "NYT",
+   "why": "Party control fight.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/09/09/multimedia/30pol-rnc-wtk-hp-promo/30pol-rnc-wtk-hp-promo-mediumSquareAt3X-v2.jpg",
+   "tags": [
+    "us-politics"
+   ]
+  },
+  {
+   "title": "Hegseth Is Eager to Bring Back Firing Squads. In 1945, the Army Hid One.",
+   "link": "https://www.nytimes.com/2026/11/30/us/hegseth-is-eager-to-bring-back-firing-squads-in-1945-the-army-hid-one.html",
+   "source": "NYT",
+   "why": "Historical angle on a Pentagon push.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/11/30/us/30nat-firing-squad-1/30nat-firing-squad-1-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ]
+  },
+  {
+   "title": "US county court is now paper-only following cybersecurity incident",
+   "link": "https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings",
+   "source": "The Verge",
+   "why": "Cook County courts knocked offline.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "tech",
+    "news"
+   ]
+  }
+ ],
+ "discover": [
+  {
+   "name": "Indieseek",
+   "link": "https://indieseek.xyz",
+   "why": "A human-edited directory of independent sites and blogs to wander.",
+   "found_via": "Web search on small web",
+   "tags": [
+    "indie-web"
+   ]
+  },
+  {
+   "name": "The Twilight Sad: IT'S THE LONG GOODBYE",
+   "link": "https://theneedledrop.com/news/the-twilight-sad-announces-new-album-its-the-long-goodbye/",
+   "why": "Scottish post-punk band back after 7 years; singer James Graham toured with The Cure.",
+   "found_via": "Web search on post-punk albums",
+   "tags": [
+    "music"
+   ],
+   "image": "https://theneedledrop.com/content/images/size/w1200/2026/01/ALBUM-ANNOUNCE-PR-PHOTO-credit-Abbey-Raymonde.jpg"
+  },
+  {
+   "name": "Craig Mod: Hello, Again",
+   "link": "https://craigmod.com/essays/hello_again/",
+   "why": "Classic essay on owning your site: RSS, typography, the independent web.",
+   "found_via": "Web search on indie web essays",
+   "tags": [
+    "indie-web",
+    "design"
+   ],
+   "image": "https://craigmod.com/essays/images/hello_again/feet.jpg"
+  }
+ ],
+ "wildcard": {
+  "name": "Behind the scenes of Submerged, Apple Vision Pro's first scripted short",
+  "link": "https://www.wallpaper.com/tech/behind-the-scenes-of-short-film-submerged-the-apple-vision-pro-first-slice-of-unique-content",
+  "why": "How a feature director shot an immersive scripted film; useful for your own VR180 work.",
+  "found_via": "Web search on VR180 shorts",
+  "tags": [
+   "vr180",
+   "filmmaking"
+  ]
+ },
+ "skipped": 16
+}
