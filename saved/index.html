@@ -101,20 +101,20 @@ Promise.all([
   for (const it of items) {
     tmp.innerHTML = it.h;
     const a = tmp.querySelector('.card-link');
-    if (a) { const k = norm(a.getAttribute('href')); if (!(k in byLink)) byLink[k] = it.h; }
+    if (a) { const k = norm(a.getAttribute('href')); if (!(k in byLink)) byLink[k] = it; }
   }
   const cards = issues.map(is => {
     const m = (is.body || '').match(/Link:\s*(\S+)/), link = m ? m[1] : '';
     const n = (is.body || '').split(/Note \(optional\):/)[1];
     const noteTxt = n && n.trim() ? '<p class="card-excerpt saved-note">✎ ' + esc(n.trim()) + '</p>' : '';
     const rm = '<a class="saved-rm" href="' + esc(is.html_url) + '" target="_blank" rel="noopener">Remove (close issue)</a>';
-    let h = byLink[norm(link)];
+    const hit = byLink[norm(link)], t = hit ? Date.parse(hit.d) || 0 : 0;
+    let h = hit && hit.h;
     if (!h) h = '<article class="card"><a class="card-link" href="' + esc(link) + '"><span class="card-title">' +
                 esc(is.title.replace(/^🔖\s*/, '')) + '</span></a></article>';
-    return h.replace(/<\/article>$/, noteTxt + rm + '</article>');
-  });
-  note.textContent = cards.length ? cards.length + (cards.length === 1 ? ' saved post' : ' saved posts') + ', newest first.'
-                                  : 'Nothing saved yet. Tap 🔖 on any post.';
+    return {t, h: h.replace(/<\/article>$/, noteTxt + rm + '</article>')};
+  }).sort((a, b) => b.t - a.t).map(c => c.h);
+  note.textContent = cards.length ? '' : 'Nothing saved yet. Tap 🔖 on any post.';
   out.innerHTML = cards.join('');
 }).catch(err => { note.textContent = 'Could not load bookmarks (' + err + '). Try again in a minute.'; });
 </script></main>
