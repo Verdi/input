@@ -1,0 +1,241 @@
+{
+ "at": "2026-11-30T17:13:08.711037-06:00",
+ "notes": "Mid-week evening, feeds worked fine (0 errors). Cyber Monday deals skipped. Reddit skipped.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "A Closer Look at Claude\u2019s Mac \u2018Apps\u2019",
+   "link": "https://www.macstories.net/stories/a-closer-look-at-claudes-mac-apps/",
+   "source": "Daring Fireball",
+   "why": "Daring Fireball flags MacStories' look at how Claude's Mac apps actually work. Useful if you build your own apps.",
+   "minutes": null,
+   "image": "https://cdn.macstories.net/images/uploads/2026/11/25/shortcut-upload-1795625565922-e54ce57825.png",
+   "tags": [
+    "ai",
+    "apple",
+    "tech"
+   ]
+  },
+  {
+   "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+   "source": "The Verge",
+   "why": "Big tech fight: OpenAI says Apple took hardware secrets.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/STKS531_APPLE_V_OPEN_AI2_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "tech",
+    "apple"
+   ]
+  },
+  {
+   "title": "A mystery cybersecurity paper is sowing panic in the AI world",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+   "source": "The Verge",
+   "why": "A real AI-security story, not hype.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299208/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "ai",
+    "tech"
+   ]
+  },
+  {
+   "title": "How Writing Leads to Thinking (and Not the Other Way Around)",
+   "link": "https://kottke.org/26/11/0050064-how-writing-leads-to-thin",
+   "source": "kottke.org",
+   "why": "A short, good idea for anyone who blogs.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "indie-web",
+    "books"
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "title": "No, seriously, Democrats must get rid of the filibuster if they hope to do anything",
+   "link": "https://www.youtube.com/watch?v=QWo6rGExaFo",
+   "source": "Takes by Jamelle Bouie",
+   "why": "Jamelle Bouie's political analysis.",
+   "minutes": null,
+   "image": "https://i2.ytimg.com/vi/QWo6rGExaFo/hqdefault.jpg",
+   "tags": [
+    "us-politics"
+   ]
+  },
+  {
+   "title": "The Netflixification of Cinema",
+   "link": "https://www.youtube.com/watch?v=p80oozcEOvM",
+   "source": "Like Stories of Old",
+   "why": "Film analysis essay from a channel you like.",
+   "minutes": null,
+   "image": "https://i1.ytimg.com/vi/p80oozcEOvM/hqdefault.jpg",
+   "tags": [
+    "film-tv"
+   ]
+  },
+  {
+   "title": "Real 16K 360\u00b0 Timelapse on Insta360 X6 & Osmo 360 II: Stitch It Right in DaVinci Resolve",
+   "link": "https://www.youtube.com/watch?v=KrfXRjT_MZU",
+   "source": "Hugh Hou",
+   "why": "Resolve immersive workflow from Hugh Hou.",
+   "minutes": null,
+   "image": "https://i4.ytimg.com/vi/KrfXRjT_MZU/hqdefault.jpg",
+   "tags": [
+    "vr180",
+    "filmmaking"
+   ]
+  },
+  {
+   "title": "I'm Approaching the Southern Ocean and Have No Intention of Turning Back",
+   "link": "https://www.youtube.com/watch?v=WkZKMRBaxKE",
+   "source": "Sailing With Phoenix",
+   "why": "New Oliver sailing episode.",
+   "minutes": null,
+   "image": "https://i4.ytimg.com/vi/WkZKMRBaxKE/hqdefault.jpg",
+   "tags": [
+    "small-spaces"
+   ]
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Wall St. Loses Ground for Third Straight Month as A.I. Trade Unravels",
+   "link": "https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html",
+   "source": "NYT",
+   "why": "Markets and the AI trade.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30biz-markets-qbgc/30biz-markets-qbgc-mediumSquareAt3X.jpg",
+   "tags": [
+    "news",
+    "ai"
+   ]
+  },
+  {
+   "title": "A White House Ally Could Soon Assume Watchdog Role",
+   "link": "https://www.nytimes.com/2026/11/30/us/politics/trump-eric-ueland-gao.html",
+   "source": "NYT",
+   "why": "Who may run the GAO.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30dc-budget-oversight-01-kmqh/30dc-budget-oversight-01-kmqh-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ]
+  },
+  {
+   "title": "Judge Delays Execution of Fort Hood Shooter",
+   "link": "https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html",
+   "source": "NYT",
+   "why": "Big US news.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30dc-hasan-kwpz/30dc-hasan-kwpz-mediumSquareAt3X.jpg",
+   "tags": [
+    "news"
+   ]
+  },
+  {
+   "title": "Southern California Storm Threatens Flooding, Prompting L.A. Evacuation Warnings",
+   "link": "https://www.nytimes.com/2026/11/30/weather/la-rain-storm-forecast.html",
+   "source": "NYT",
+   "why": "Evacuation warnings in L.A.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30wea-castorms-wcbt/30wea-castorms-wcbt-mediumSquareAt3X.jpg",
+   "tags": [
+    "news"
+   ]
+  },
+  {
+   "title": "Apple Releases Third Betas of iOS 27.3 and iPadOS 27.3",
+   "link": "https://www.macrumors.com/2026/11/30/apple-releases-ios-27-3-beta-3/",
+   "source": "MacRumors",
+   "why": "Beta 3 of the 27.3 OS releases (macOS, watchOS, visionOS too).",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/10/iOS-27.3-Feature.jpg",
+   "tags": [
+    "apple"
+   ]
+  },
+  {
+   "title": "HomePod Mini 2 Supports Siri AI With Latest Betas",
+   "link": "https://www.macrumors.com/2026/11/30/homepod-mini-2-siri-ai/",
+   "source": "MacRumors",
+   "why": "Siri AI reaches HomePod.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/10/homepod-mini-2-feature6.jpg",
+   "tags": [
+    "apple",
+    "ai"
+   ]
+  },
+  {
+   "title": "Teaser trailer for Star Wars: Starfighter",
+   "link": "https://kottke.org/26/11/0050075-teaser-trailer-for-star-w",
+   "source": "kottke.org",
+   "why": "Sci-fi trailer.",
+   "minutes": null,
+   "image": "https://kottke.org/images/unfurls/thumb-50075-ea7f4cd2.jpg",
+   "tags": [
+    "film-tv"
+   ]
+  },
+  {
+   "title": "The College Board says SAT test taker data was breached with help from AI",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+   "source": "The Verge",
+   "why": "AI-assisted data breach.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "tech",
+    "ai"
+   ]
+  }
+ ],
+ "discover": [
+  {
+   "name": "Austin Kleon: free zines and posters",
+   "link": "https://austinkleon.com/tag/zines/",
+   "why": "Writer and artist who makes small free zines. His newest post (Nov 12) has free posters, a zine and a mixtape.",
+   "found_via": "Web search on zine makers",
+   "tags": [
+    "art",
+    "indie-web"
+   ]
+  },
+  {
+   "name": "Steve Reinke: video artist (2026 Guggenheim Fellow)",
+   "link": "https://en.wikipedia.org/wiki/Steve_Reinke",
+   "why": "Canadian video artist with decades of essay-style video work. His own site is myrectumisnotagrave.com.",
+   "found_via": "Web search on video artists",
+   "tags": [
+    "art",
+    "film-tv"
+   ]
+  },
+  {
+   "name": "Simon Willison: The Unreasonable Effectiveness of HTML",
+   "link": "https://simonwillison.net/2026/May/8/unreasonable-effectiveness-of-html/",
+   "why": "Why ask Claude for HTML instead of Markdown. Fits how you build pages.",
+   "found_via": "Daring Fireball outbound link",
+   "tags": [
+    "ai",
+    "indie-web"
+   ],
+   "image": "https://static.simonwillison.net/static/2026/python-script-explainer.jpg"
+  }
+ ],
+ "wildcard": {
+  "name": "Zero Latency: Jumanji, The Lost Levels",
+  "link": "https://www.uploadvr.com/enter-jumanji-and-take-on-the-lost-levels-at-zero-latency/",
+  "why": "Free-roam VR in a warehouse, rolling out to 150+ sites. A location-based take on immersive play.",
+  "found_via": "UploadVR in your feeds",
+  "tags": [
+   "games",
+   "vr180"
+  ],
+  "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/11/Jumanji-The-Lost-Levels-Hero.png"
+ },
+ "skipped": 15
+}
