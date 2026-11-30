@@ -1,0 +1,69 @@
+{
+ "at": "2026-11-29T21:12:57.282506-06:00",
+ "notes": "Quiet Sunday night. Only 3 new feed items. Reddit skipped.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "Pedro S\u00e1nchez Loses Re-Election in Spain to Conservatives",
+   "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
+   "source": "NYT > Top Stories",
+   "why": "Big world news: the far right may enter Spain's government for the first time in decades.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-spain-election-ledeall-photo2-pfqk/29int-spain-election-ledeall-photo2-pfqk-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "title": "Republicans have no hope of escaping Trump as long as he is alive",
+   "link": "https://www.youtube.com/watch?v=FBQzP5JGE1c",
+   "source": "Takes\u2122 by Jamelle Bouie",
+   "why": "Bouie on where the GOP goes after its midterm losses.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "us-politics",
+    "news"
+   ]
+  }
+ ],
+ "headlines": [],
+ "discover": [
+  {
+   "name": "Sight and Sound: The best video essays of 2025",
+   "link": "https://www.bfi.org.uk/sight-and-sound/polls/best-video-essays-2025",
+   "why": "A big poll of 255 video essays, many free online. Starts with The Return of the Star Wipe, an essay on a film transition.",
+   "found_via": "Web search on video essays",
+   "tags": [
+    "film-tv",
+    "art"
+   ],
+   "image": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2025-12/video-essay-poll-header-image.jpeg/1200x630-cropped/video-essay-poll-header-image.jpeg"
+  },
+  {
+   "name": "Protomartyr: Hotel Usona",
+   "link": "https://stereogum.com/2505917/protomartyr-announce-new-album-hotel-usona-hear-sounds-we-cannot-hear/music",
+   "why": "Detroit post-punk band's first album since 2023, produced by Dave Fridmann (Flaming Lips). Hear the single.",
+   "found_via": "Web search on post-punk albums",
+   "tags": [
+    "music"
+   ],
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/07/HotelUsona_CVR_3000-1.jpg"
+  }
+ ],
+ "wildcard": {
+  "name": "FVU Watch: Rhea Storr, Subjects of State, Labours of Love",
+  "link": "https://www.fvu.co.uk/watch",
+  "why": "A two-chapter 16mm artist film, free to stream for a limited time.",
+  "found_via": "Web search on video art online",
+  "tags": [
+   "art",
+   "film-tv"
+  ],
+  "image": "https://fv-umbrella.transforms.svdcdn.com/production/images/FVUOptic-black-white-border-web.jpg?w=1200&h=630&q=82&auto=format&fit=crop&dm=1772469389&s=3beefb1812e10114b9d62e4e2e294d1a"
+ },
+ "skipped": 1
+}
