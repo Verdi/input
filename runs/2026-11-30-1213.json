@@ -1,0 +1,200 @@
+{
+ "at": "2026-11-30T12:13:19.065596-06:00",
+ "notes": "Quiet Cyber Monday: deals skipped. Reddit paused. Two vote notes saved (no Submerged repeat, no more directories).",
+ "must_see": [
+  {
+   "title": "Supreme Court weighs arguments on whether AR-15 bans are constitutional",
+   "link": "https://www.youtube.com/watch?v=blRmxH76Q-I",
+   "source": "PBS NewsHour",
+   "why": "Big gun-law case at the Supreme Court today.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "us-politics",
+    "news"
+   ]
+  }
+ ],
+ "read": [
+  {
+   "title": "Deported to an Unfamiliar Country, a Mother Leaves 4 American Children Behind",
+   "link": "https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html",
+   "source": "NYT > Top Stories",
+   "why": "A human story behind the immigration news.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30vid-iowa-deportation-vid-cover-thgv/30vid-iowa-deportation-vid-cover-thgv-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ]
+  },
+  {
+   "title": "Edo-era journey planner",
+   "link": "https://kottke.org/26/11/0050063-this-edo-era-journey-plan",
+   "source": "kottke.org",
+   "why": "A small, lovely web tool: plan a trip on foot, horse or palanquin.",
+   "minutes": null,
+   "image": "https://kottke.org/images/unfurls/thumb-50063-e611bdc2.jpg",
+   "tags": [
+    "indie-web",
+    "design"
+   ]
+  },
+  {
+   "title": "Goodbye, World: The End of Programmers",
+   "link": "https://kottke.org/26/11/0050071-goodbye-world-the-end-of-",
+   "source": "kottke.org",
+   "why": "Essay on what AI means for people who build apps, like you.",
+   "minutes": null,
+   "image": "https://kottke.org/images/unfurls/thumb-50071-e6900db6.png",
+   "tags": [
+    "ai",
+    "tech"
+   ]
+  },
+  {
+   "title": "Anthropic's CEO is still calling for someone to put the brakes on AI",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+   "source": "The Verge",
+   "why": "A real AI strategy argument, not hype.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STK202_DARIO_AMODEI_CVIRGINIA_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "ai",
+    "tech"
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "title": "The artist documenting New York's surveillance cameras",
+   "link": "https://www.youtube.com/watch?v=P3zQDcWz1OE",
+   "source": "The Museum of Modern Art",
+   "why": "Short art film on an artist who finds work in the city's cameras.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "art"
+   ]
+  },
+  {
+   "title": "Josh Johnson & Ronny Chieng Celebrate 30 Years of Correspondent Comedy",
+   "link": "https://www.youtube.com/watch?v=YmuHCbOi_bg",
+   "source": "The Daily Show",
+   "why": "Behind the craft of field pieces, with two funny people.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "comedy",
+    "film-tv"
+   ]
+  },
+  {
+   "title": "Adam Savage's Favorite Things of 2026",
+   "link": "https://www.youtube.com/watch?v=77j7HD_VH-A",
+   "source": "Adam Savage's Tested",
+   "why": "Maker tools Adam actually uses, not a shopping list.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "art",
+    "small-spaces"
+   ]
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Star Wars: Starfighter's first trailer kicks off 'an entirely new era'",
+   "link": "https://www.theverge.com/entertainment/1046815/star-wars-starfighter-trailer-ryan-gosling",
+   "source": "The Verge",
+   "why": "First trailer for the next big Star Wars film.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/KIT-FF-000541-copy.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "film-tv"
+   ]
+  },
+  {
+   "title": "Apple's improving Siri AI responses through licensing deals with news publishers",
+   "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+   "source": "The Verge",
+   "why": "Apple signs AP, CNN, BBC for Siri answers.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/siri-ai.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "apple",
+    "ai"
+   ]
+  },
+  {
+   "title": "iFixit's teardown of the revised Switch 2 shows easier battery swaps",
+   "link": "https://www.theverge.com/tech/1046647/ifixit-nintendo-switch-2-joy-con-teardown-battery-swap",
+   "source": "The Verge",
+   "why": "Good news for Switch 2 owners.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/ifixit_bb008f.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "games",
+    "tech"
+   ]
+  },
+  {
+   "title": "Why Is Kim Jong-un Going to China, and What's in It for Xi?",
+   "link": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
+   "source": "NYT > Top Stories",
+   "why": "World news: North Korea-China summit.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-nkorea-china-01-qvjl/01int-nkorea-china-01-qvjl-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ]
+  },
+  {
+   "title": "Pete Hegseth Is Reviving Firing Squads",
+   "link": "https://www.nytimes.com/2026/11/30/us/hegseth-army-firing-squad-execution-fort-hood.html",
+   "source": "NYT > Top Stories",
+   "why": "US politics: military executions return.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/11/30/us/30nat-firing-squad-1/30nat-firing-squad-1-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ]
+  }
+ ],
+ "discover": [
+  {
+   "name": "Famous Mammals: It Was a Pleasant Modern Fantasy",
+   "link": "https://siltbreeze.bandcamp.com/album/famous-mammals-it-was-a-pleasant-modern-fantasy-lp",
+   "why": "Oakland art-punk that Treble compares to Mekons and Television Personalities. Streams on Bandcamp. Post-punk-adjacent and weird.",
+   "found_via": "Web search on new post-punk albums",
+   "tags": [
+    "music"
+   ]
+  },
+  {
+   "name": "Venice 2026 report: The Next Chapter of Immersive Storytelling",
+   "link": "https://icsfilm.org/features/venice-2026-report-the-next-chapter-of-immersive-storytelling-venice-at-10/",
+   "why": "A look at ten years of Venice Immersive and where it is heading: lighter glasses, art that blends into rooms. Good map of the scene.",
+   "found_via": "Web search on Venice Immersive",
+   "tags": [
+    "vr180",
+    "art"
+   ],
+   "image": "https://icsfilm.org/wp-content/uploads/2026/09/Anokhya-The-Origin-scaled.jpg"
+  }
+ ],
+ "wildcard": {
+  "name": "Fabrications by Zachary Mason",
+  "link": "https://groveatlantic.com/book/fabrications/",
+  "why": "Sci-fi stories all narrated by AIs, from the author of The Lost Books of the Odyssey. Out December 1.",
+  "found_via": "Web search on December sci-fi",
+  "tags": [
+   "books",
+   "ai"
+  ],
+  "image": "https://groveatlantic.com/core/wp-content/uploads/2018/08/grove-atlantic-logo.jpg"
+ },
+ "skipped": 30
+}
