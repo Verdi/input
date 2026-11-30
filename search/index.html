@@ -101,7 +101,7 @@ function run() {
   note.textContent = hits.length + (hits.length === 1 ? ' result' : ' results');
   out.innerHTML = hits.map(it => it.h).join('');
 }
-fetch('/input/search.json').then(r => r.json()).then(d => { items = d; run(); });
+fetch('/input/search.json', {cache: 'no-cache'}).then(r => r.json()).then(d => { items = d; run(); });
 box.addEventListener('input', () => { history.replaceState(null, '', box.value ? '?q=' + encodeURIComponent(box.value) : location.pathname); run(); });
 document.querySelector('.search').addEventListener('submit', ev => ev.preventDefault());
 box.focus();

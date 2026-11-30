@@ -94,7 +94,7 @@ const out = document.getElementById('results'), note = document.getElementById('
 const norm = u => (u || '').replace(/^https?:\/\/(www\.)?/, '').replace(/#.*$/, '').replace(/\/$/, '');
 const esc = s => String(s || '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 Promise.all([
-  fetch('/input/search.json').then(r => r.json()),
+  fetch('/input/search.json', {cache: 'no-cache'}).then(r => r.json()),
   fetch('https://api.github.com/repos/Verdi/input/issues?labels=saved&state=open&per_page=100').then(r => r.ok ? r.json() : Promise.reject(r.status))
 ]).then(([items, issues]) => {
   const byLink = {}, tmp = document.createElement('div');
