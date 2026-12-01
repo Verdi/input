@@ -1,0 +1,177 @@
+{
+ "at": "2026-12-01T07:16:40.534247-06:00",
+ "notes": "Midday run. Feeds quiet on craft and film; Reddit skipped.",
+ "must_see": [
+  {
+   "title": "Schumer Faces Van Hollen in Fight for Senate Majority Leader",
+   "link": "https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html",
+   "source": "NYT",
+   "why": "The Democratic leadership fight is now a real contest, with progressives backing Van Hollen.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01dc-senate-promo-lfqp/01dc-senate-promo-lfqp-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ]
+  }
+ ],
+ "read": [
+  {
+   "title": "My Favorite Novel About A.I. Isn't Really About A.I.",
+   "link": "https://www.nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html",
+   "source": "NYT",
+   "why": "Ezra Klein talks with Kazuo Ishiguro about Klara and the Sun, a rare books-meets-AI conversation.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/01/opinion/01eks-ishiguro-image01/01eks-ishiguro-image01-mediumSquareAt3X.png",
+   "tags": [
+    "books",
+    "ai"
+   ]
+  },
+  {
+   "title": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
+   "link": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
+   "source": "NYT",
+   "why": "A Times investigation behind the Jensen Huang hearings; the big tech story of the week.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/11/28/multimedia/BIZ-NVIDIA-COMPLIANCE-1-01-ghzp/BIZ-NVIDIA-COMPLIANCE-1-01-ghzp-mediumSquareAt3X.jpg",
+   "tags": [
+    "tech",
+    "ai",
+    "us-politics"
+   ]
+  },
+  {
+   "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+   "link": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+   "source": "The Verge",
+   "why": "Steam Next Fest is cancelled because AI-generated games swamped it; says a lot about where indie games stand.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24062777/STK138_Stream_Kradtke_02.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "games",
+    "ai"
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "title": "Ava DuVernay Explains the 14th Amendment's Relevance Today",
+   "link": "https://www.youtube.com/watch?v=7Qvt1Rr-hlI",
+   "source": "The Daily Show",
+   "why": "A filmmaker he follows talks with Jon Stewart about her new 14th Amendment documentary.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "film-tv",
+    "us-politics"
+   ]
+  },
+  {
+   "title": "Jensen Huang Returns to Nvidia & Jon Stewart Asks Why Our Future Rests on AI CEOs",
+   "link": "https://www.youtube.com/watch?v=tlDIuljqDvw",
+   "source": "The Daily Show",
+   "why": "Stewart's take on the Nvidia saga, plus the Macy's parade storm fuss.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "comedy",
+    "ai"
+   ]
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?",
+   "link": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
+   "source": "NYT",
+   "why": "Netanyahu is pushing a new Iran attack while Eisenkot tries to oust him.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-israel-race-01-pgmb/01int-israel-race-01-pgmb-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ]
+  },
+  {
+   "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
+   "link": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
+   "source": "NYT",
+   "why": "AI-enabled hackers have been compromising Canadian government sites for weeks.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-canada-hacked-qclh/01int-canada-hacked-qclh-mediumSquareAt3X-v2.jpg",
+   "tags": [
+    "world",
+    "ai",
+    "tech"
+   ]
+  },
+  {
+   "title": "Christmas Comes Early for 'Jimmy Kimmel Live'",
+   "link": "https://www.nytimes.com/2026/12/01/arts/television/late-night-jimmy-kimmel-fcc-trump.html",
+   "source": "NYT",
+   "why": "A judge blocked the FCC from targeting Disney's broadcast licenses.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "comedy",
+    "us-politics"
+   ]
+  },
+  {
+   "title": "U.S. Boat Strikes Blew Up Their Boat. What Happened to the Men on Board?",
+   "link": "https://www.nytimes.com/2026/12/01/world/americas/us-boat-strikes-conquista-2-ecuador.html",
+   "source": "NYT",
+   "why": "Crew accounts of the US strikes on fishing boats off Ecuador.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/03/world/ecuador-boat-bombings/ecuador-boat-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "us-politics"
+   ]
+  },
+  {
+   "title": "Is the AR-15 Too Common to Ban? Supreme Court to Hear Arguments",
+   "link": "https://www.nytimes.com/2026/12/01/us/politics/supreme-court-ar-15-semiautomatic-rifle-ban.html",
+   "source": "NYT",
+   "why": "Supreme Court takes up semiautomatic rifle bans.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "us-politics",
+    "news"
+   ]
+  }
+ ],
+ "discover": [
+  {
+   "name": "VernissageTV",
+   "link": "https://vernissage.tv/",
+   "why": "Art TV since 2005: short films from museums and biennials. Right now Yuko Mohri at the Bass and Louise Nevelson at Storm King, all watchable.",
+   "found_via": "Web search on free video art",
+   "tags": [
+    "art"
+   ]
+  },
+  {
+   "name": "Public Art Fund: exhibition videos",
+   "link": "https://www.publicartfund.org/exhibitions/videos/",
+   "why": "Short, playable films on public works, like Gabriel Orozco: Public Nature and Woody De Othello.",
+   "found_via": "Web search on free video art",
+   "tags": [
+    "art"
+   ]
+  }
+ ],
+ "wildcard": {
+  "name": "Habibi Funk Records",
+  "link": "https://www.habibifunk.com/",
+  "why": "A Berlin label reissuing forgotten Arab funk, soul and synth records; new release Kazdoura's Markab is out this month.",
+  "found_via": "Web search on December 2026 album releases",
+  "tags": [
+   "music"
+  ],
+  "image": "https://habibifunk.com/cdn/shop/files/Logo-Photoroom.png?height=628&pad_color=ffffff&v=1783084652&width=1200"
+ },
+ "skipped": 20
+}
