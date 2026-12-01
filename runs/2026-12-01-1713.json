@@ -1,0 +1,221 @@
+{
+ "at": "2026-12-01T17:13:37.954693-06:00",
+ "notes": "Quiet-ish Tuesday: Congress, Nvidia hearings, and a handful of design and craft picks.",
+ "must_see": [
+  {
+   "title": "House Passes Permitting Bill, Sending It to Trump",
+   "link": "https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html",
+   "source": "NYT",
+   "why": "The biggest rewrite of US environmental law in a generation is headed to the president's desk.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "us-politics",
+    "news"
+   ]
+  },
+  {
+   "title": "Senator Says Lutnick Refusing to Testify on Chip Exports",
+   "link": "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html",
+   "source": "NYT",
+   "why": "The Nvidia chip scandal keeps widening, now pulling in the commerce secretary.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01dc-lutnick-hfpb/01dc-lutnick-hfpb-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "tech"
+   ]
+  }
+ ],
+ "read": [
+  {
+   "title": "Marcin Wichary's collection of UI style guides, early 80s to now",
+   "link": "https://kottke.org/26/12/0050089-a-collection-of-ui-style-",
+   "source": "kottke.org",
+   "why": "86 preserved interface guidelines from Apple, Microsoft and more. A treasure for anyone who cares about design.",
+   "minutes": null,
+   "image": "https://kottke.org/images/unfurls/thumb-50089-8f73edaf.png",
+   "tags": [
+    "design",
+    "indie-web"
+   ]
+  },
+  {
+   "title": "The Stone Age Masterpiece of Chauvet Cave",
+   "link": "https://kottke.org/26/12/the-stone-age-masterpiece-of-chauvet-cave",
+   "source": "kottke.org",
+   "why": "A short NOVA clip on the oldest, best-preserved cave art in the world.",
+   "minutes": null,
+   "image": "https://i.ytimg.com/vi/kss72f5jxGk/maxresdefault.jpg",
+   "tags": [
+    "art",
+    "science"
+   ]
+  },
+  {
+   "title": "I Tracked Down All 60 Birds in GTA 6",
+   "link": "https://kottke.org/26/12/0050076-i-tracked-down-all-60-bir",
+   "source": "kottke.org",
+   "why": "A birder's field guide to Vice City, via Audubon. A fun, odd take on the game you're playing.",
+   "minutes": null,
+   "image": "https://kottke.org/images/unfurls/thumb-50076-22ec5246.jpg",
+   "tags": [
+    "games"
+   ]
+  },
+  {
+   "title": "Anthropic seemed poised to end privacy, then its research dropped",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+   "source": "The Verge",
+   "why": "Explains the week's encryption rumor and what the research actually says.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS505_QUANTUM_COMPUTING_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "ai",
+    "tech"
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "title": "Club Kid: London Walk and Talk with Jordan Firstman & Reggie Absolom",
+   "link": "https://www.youtube.com/watch?v=rDMRYA-30uw",
+   "source": "A24",
+   "why": "A look at A24's new film from Jordan Firstman, with Cara Delevingne and Diego Calva.",
+   "minutes": null,
+   "image": "https://i3.ytimg.com/vi/rDMRYA-30uw/hqdefault.jpg",
+   "tags": [
+    "film-tv"
+   ]
+  },
+  {
+   "title": "Apple Vision Pro During Eye Surgery (Inside the Operating Room)",
+   "link": "https://www.youtube.com/watch?v=_pORUZ9-054",
+   "source": "Spatial Insider",
+   "why": "A real use of Vision Pro in cataract surgery, shot inside an operating room.",
+   "minutes": null,
+   "image": "https://i4.ytimg.com/vi/_pORUZ9-054/hqdefault.jpg",
+   "tags": [
+    "vr180",
+    "tech"
+   ]
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Itch.io announces an indie game festival after Steam cancels Next Fest",
+   "link": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
+   "source": "The Verge",
+   "why": "Indie games get a new February home.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/07/STKB361_ITCH_IO__A.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "games",
+    "indie-web"
+   ]
+  },
+  {
+   "title": "Anthropic launches Claude app for Apple Watch",
+   "link": "https://www.macrumors.com/2026/12/01/claude-app-apple-watch/",
+   "source": "MacRumors",
+   "why": "Voice questions from the wrist.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/12/claude-apple-watch.jpg",
+   "tags": [
+    "ai",
+    "apple"
+   ]
+  },
+  {
+   "title": "Meta working on 'IRL', a local events app",
+   "link": "https://www.macrumors.com/2026/12/01/meta-working-on-new-irl-social-app/",
+   "source": "MacRumors",
+   "why": "Another social app from Meta.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/12/meta-irl-app.jpg",
+   "tags": [
+    "tech"
+   ]
+  },
+  {
+   "title": "Who used AI agents to shop on Black Friday? Hardly anyone.",
+   "link": "https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html",
+   "source": "NYT",
+   "why": "About $20 million in total. A useful reality check on agents.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01biz-ai-agent-shopping-zvhq/01biz-ai-agent-shopping-zvhq-mediumSquareAt3X.jpg",
+   "tags": [
+    "ai",
+    "news"
+   ]
+  },
+  {
+   "title": "Google plans to 'fundamentally shift' Search with AI",
+   "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+   "source": "The Verge",
+   "why": "Search as a 'personal knowledge agent'.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK093_Google_05.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "ai",
+    "tech"
+   ]
+  },
+  {
+   "title": "John Wayne's name to be removed from Orange County airport",
+   "link": "https://www.nytimes.com/2026/12/01/us/john-wayne-airport-name.html",
+   "source": "NYT",
+   "why": "County officials voted over his racist remarks.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01nat-john-wayne-airport-pjcm/01nat-john-wayne-airport-pjcm-mediumSquareAt3X.jpg",
+   "tags": [
+    "news",
+    "us-politics"
+   ]
+  }
+ ],
+ "discover": [
+  {
+   "name": "Robin Rendle's notebook",
+   "link": "https://robinrendle.com/",
+   "why": "A designer and writer with an active personal site. Short notes on type, books and building the web by hand.",
+   "found_via": "Web search on personal sites about design",
+   "tags": [
+    "indie-web",
+    "design"
+   ]
+  },
+  {
+   "name": "Art21: An-My L\u00ea: Photographing the Night Sky",
+   "link": "https://art21.org/2026/10/13/an-my-le-photographing-the-night-sky-new-art21-film-to-premiere-october-14-2026/",
+   "why": "A short film on a photographer's first outdoor installation under the night sky in Joshua Tree. Art and stargazing meet.",
+   "found_via": "Web search on Art21 films",
+   "tags": [
+    "art",
+    "science"
+   ],
+   "image": "https://art21.org/wp-content/uploads/2026/08/AML_Photographing-the-Night-Sky-TEXTLESS.00_00_28_11-1400x788.jpeg"
+  },
+  {
+   "name": "Book Riot: New SF & Fantasy for December 2026",
+   "link": "https://bookriot.com/new-science-fiction-and-fantasy-books-december-2026/",
+   "why": "This month's list includes Tokarczuk's Primeval and Other Times and a new Sanderson Cosmere novel.",
+   "found_via": "Web search on new sci-fi books",
+   "tags": [
+    "books"
+   ],
+   "image": "https://bookriot.com/wp-content/uploads/2026/11/queen-in-dark-winter-landscape.jpg.optimal.jpg"
+  }
+ ],
+ "wildcard": {
+  "name": "Dan Sallitt: Thanks for the Use of the Hall",
+  "link": "https://sallitt.blogspot.com/",
+  "why": "A filmmaker-critic's old-school blog with a thoughtful five-best list of 2025 New York releases. Slow, personal film writing.",
+  "found_via": "Web search on film blogs",
+  "tags": [
+   "film-tv",
+   "indie-web"
+  ]
+ },
+ "skipped": 24
+}
