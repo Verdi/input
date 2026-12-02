@@ -1,0 +1,156 @@
+{
+ "at": "2026-12-02T17:13:26.819812-06:00",
+ "notes": "Feeds worked, no vote issues open. Reddit skipped.",
+ "must_see": [
+  {
+   "title": "Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move",
+   "link": "https://www.nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html",
+   "source": "NYT > Top Stories",
+   "why": "Iran hit ships and US drones in Hormuz while Trump weighs a response; officials say little about the drone losses.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30dc-prexy-01-wpbc/30dc-prexy-01-wpbc-mediumSquareAt3X.jpg",
+   "tags": [
+    "news",
+    "us-politics",
+    "world"
+   ]
+  }
+ ],
+ "read": [
+  {
+   "title": "The Most Glaring Contradiction in Jensen Huang\u2019s Interview With Congress",
+   "link": "https://www.nytimes.com/2026/12/02/business/economy/jensen-huang-testimony-contradiction.html",
+   "source": "NYT > Top Stories",
+   "why": "The day's big tech-meets-Washington story: what Nvidia's CEO told Congress about China, and where it doesn't add up.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02dc-jensen-zjbk/02dc-jensen-zjbk-mediumSquareAt3X.jpg",
+   "tags": [
+    "tech",
+    "us-politics",
+    "ai"
+   ]
+  },
+  {
+   "title": "7 Takeaways From the Supreme Court Arguments Over AR-15-Style Rifles",
+   "link": "https://www.nytimes.com/2026/12/02/us/politics/takeaways-supreme-court-ar-15-gun-control.html",
+   "source": "NYT > Top Stories",
+   "why": "Quick read on how the justices leaned in a major gun case.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02dc-scotus-takeaways-jzwh/02dc-scotus-takeaways-jzwh-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ]
+  },
+  {
+   "title": "Historian Answers Questions About The Gilded Age",
+   "link": "https://kottke.org/26/12/historian-answers-questions-about-the-gilded-age",
+   "source": "kottke.org",
+   "why": "A historian fact-checks The Gilded Age, including its portrayal of Black wealth. Kottke links the Wired Q&A.",
+   "minutes": null,
+   "image": "https://i.ytimg.com/vi/maS8LHbWm4A/maxresdefault.jpg",
+   "tags": [
+    "film-tv",
+    "books"
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "title": "The App Era Is Ending. Even Salesforce Says You Might Never Need To Log In Again.",
+   "link": "https://www.youtube.com/watch?v=hPLF5QdEwc4",
+   "source": "AI News & Strategy Daily | Nate B Jones",
+   "why": "Nate on what Salesforce plus ChatGPT means if apps stop being where you work.",
+   "minutes": null,
+   "image": "https://i1.ytimg.com/vi/hPLF5QdEwc4/hqdefault.jpg",
+   "tags": [
+    "ai",
+    "tech"
+   ]
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+   "link": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+   "source": "NYT > Top Stories",
+   "why": "Russian strikes in Kyiv, including on an opera house, killed civilians.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-ukraine-attack-new-zlgv/02int-ukraine-attack-new-zlgv-mediumSquareAt3X.jpg",
+   "tags": [
+    "world"
+   ]
+  },
+  {
+   "title": "CARROT Weather Adds Almanac for Personal Weather History",
+   "link": "https://www.macrumors.com/2026/12/02/carrot-weather-almanac/",
+   "source": "MacRumors: Mac News and Rumors - All Stories",
+   "why": "CARROT Weather adds an Almanac of your personal weather history.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/12/carrot-weather-almanac.jpg",
+   "tags": [
+    "apple",
+    "design"
+   ]
+  },
+  {
+   "title": "Google says its new Gemini 4 voice model is faster \u2014 and can speak before you do",
+   "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+   "source": "The Verge",
+   "why": "Google's Gemini 4 voice model can begin speaking before you finish.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "ai",
+    "tech"
+   ]
+  },
+  {
+   "title": "Instagram Cracking Down on Unlabeled Realistic AI Content",
+   "link": "https://www.macrumors.com/2026/12/02/instagram-cracking-down-ai-content-labeling/",
+   "source": "MacRumors: Mac News and Rumors - All Stories",
+   "why": "Instagram will crack down on unlabeled realistic AI content.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2021/03/Instagram-Feature-2.jpg",
+   "tags": [
+    "ai",
+    "tech"
+   ]
+  }
+ ],
+ "discover": [
+  {
+   "name": "Adrian Tchaikovsky: Odysseus Rising (Audible, Andy Serkis)",
+   "link": "https://adriantchaikovsky.com/",
+   "why": "The Children of Time author's site lists a sci-fi retelling of The Odyssey narrated by Andy Serkis (Feb 2027) and the last Tyrant Philosophers novel.",
+   "found_via": "Web search on new sci-fi books",
+   "tags": [
+    "books"
+   ]
+  },
+  {
+   "name": "Kirby Rock: a fan letter Elliott Smith wrote but never mailed",
+   "link": "https://www.huffpost.com/entry/teen-fan-letter-elliot-smith-response-after-death_n_6a7caae5e4b07b8d62265346",
+   "why": "A teenage letter to Elliott Smith gets an answer 23 years later, found in his family's box by his biographer. Short and moving.",
+   "found_via": "kottke.org",
+   "tags": [
+    "music",
+    "books"
+   ],
+   "image": "https://img.huffingtonpost.com/asset/6a7cd426150000f4f9e8c013.jpeg?cache=Ay1kSCSzNX&ops=500_281%2Cscalefit_1200_630"
+  }
+ ],
+ "wildcard": {
+  "name": "Manual Play",
+  "link": "https://manualplay.com",
+  "why": "A free iOS app that works like an RSS reader for music: follow blogs and newsletters and it plays what they write about. Algorithm-free.",
+  "found_via": "kottke.org",
+  "tags": [
+   "music",
+   "indie-web",
+   "apple"
+  ],
+  "image": "https://manualplay.com/images/social.png"
+ },
+ "skipped": 32
+}
