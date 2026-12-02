@@ -1,0 +1,160 @@
+{
+ "at": "2026-12-02T07:12:10.282568-06:00",
+ "notes": "Slow Wednesday midday. Reddit skipped; camera-gear news skipped.",
+ "must_see": [
+  {
+   "title": "Supreme Court to Consider Constitutionality of Bans on AR-15-Style Rifles",
+   "link": "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html",
+   "source": "NYT",
+   "why": "The court takes up its biggest gun-rights case in years; this will be a defining ruling.",
+   "minutes": [
+    "news",
+    "us-politics"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02dc-scotus-khqf/02dc-scotus-khqf-mediumSquareAt3X.jpg",
+   "tags": null
+  }
+ ],
+ "read": [
+  {
+   "title": "Impeachment May Be Inescapable",
+   "link": "https://www.nytimes.com/2026/12/02/opinion/trump-impeach-nvidia.html",
+   "source": "NYT Opinion",
+   "why": "An argument that the Nvidia story pushes impeachment onto the agenda.",
+   "minutes": [
+    "us-politics"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02toobin-wckp/02toobin-wckp-mediumSquareAt3X.jpg",
+   "tags": null
+  },
+  {
+   "title": "Silicon Valley's A.I. Giants Have Become Prize Targets for Spies",
+   "link": "https://www.nytimes.com/2026/12/02/business/silicon-valley-spying-ai-nvidia.html",
+   "source": "NYT",
+   "why": "Reporting on espionage aimed at AI labs, tied to the chip-smuggling story you have been following.",
+   "minutes": [
+    "ai",
+    "tech"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-valley-spying-10-kpgl/02biz-valley-spying-10-kpgl-mediumSquareAt3X.jpg",
+   "tags": null
+  },
+  {
+   "title": "Apple's OLED iPad Air Supply Race Heats Up as BOE Starts Production",
+   "link": "https://www.macrumors.com/2026/12/02/apple-oled-ipad-air-supply-race-heats-up/",
+   "source": "MacRumors",
+   "why": "A real hardware change coming to the iPad Air, and who will build the panels.",
+   "minutes": [
+    "apple",
+    "tech"
+   ],
+   "image": "https://images.macrumors.com/article-new/2026/06/ipad-air-prime-day.jpeg",
+   "tags": null
+  }
+ ],
+ "watch": [
+  {
+   "title": "One more rant about the filibuster",
+   "link": "https://www.youtube.com/watch?v=1GTfdgMnUgo",
+   "source": "Takes by Jamelle Bouie",
+   "why": "Bouie's sharp political analysis, one of your favorites.",
+   "minutes": [
+    "us-politics"
+   ],
+   "image": null,
+   "tags": null
+  },
+  {
+   "title": "Carrie Coon on Dancing to Freedom in \"The Liberation\"",
+   "link": "https://www.youtube.com/watch?v=KnbVfcAqM4I",
+   "source": "The Daily Show",
+   "why": "Interview with an actor in a new film, light and likely worth a few minutes.",
+   "minutes": [
+    "film-tv",
+    "comedy"
+   ],
+   "image": null,
+   "tags": null
+  }
+ ],
+ "headlines": [
+  {
+   "title": "What to Know About the Storm That Pummeled Southern California",
+   "link": "https://www.nytimes.com/2026/12/02/us/la-rain-floods-california-storm.html",
+   "source": "NYT",
+   "why": "Major flooding in Southern California.",
+   "minutes": [
+    "news"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02xp-ca-storm-wtk-ptql/02xp-ca-storm-wtk-ptql-mediumSquareAt3X.jpg",
+   "tags": null
+  },
+  {
+   "title": "Emails Describe Closing of Corruption Investigation Into Tom Homan",
+   "link": "https://www.nytimes.com/2026/12/02/us/politics/tom-homan-investigation-corruption-trump.html",
+   "source": "NYT",
+   "why": "New emails on how the Homan probe ended.",
+   "minutes": [
+    "us-politics"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02dc-homan-emails-kfjz/02dc-homan-emails-kfjz-mediumSquareAt3X.jpg",
+   "tags": null
+  },
+  {
+   "title": "A Mix of Sorrow, Anger and Cheer as Filipinos Watch Duterte's Trial",
+   "link": "https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html",
+   "source": "NYT",
+   "why": "Duterte's trial begins at the ICC.",
+   "minutes": [
+    "world"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-philippines-duterte-scene-01-czlw/02int-philippines-duterte-scene-01-czlw-mediumSquareAt3X-v2.jpg",
+   "tags": null
+  }
+ ],
+ "discover": [
+  {
+   "name": "Julia Holter on making Materia (The Fader)",
+   "link": "https://www.thefader.com/2026/09/23/julia-holter-interview-materia-something-room-she-moves-demos-touring",
+   "why": "Art-pop singer-songwriter in the St. Vincent / Weyes Blood / Bat for Lashes orbit, talking about how a companion album grew out of touring demos. Materia is out now on Domino.",
+   "found_via": "Web search on art-pop albums",
+   "tags": [
+    "music"
+   ],
+   "image": "https://thefader-res.cloudinary.com/private_images/c_limit,w_1024/c_crop,h_533,w_1023,x_0,y_0,f_auto,q_auto:eco/Julia_Holter_-_Credit_Dicky_Bahto_-_JH_Super_8_-_still_3_-_72dpi_o3fddr/Julia_Holter_-_Credit_Dicky_Bahto_-_JH_Super_8_-_still_3_-_72dpi_o3fddr.jpg"
+  },
+  {
+   "name": "Brian Eno on relaunching Opal Records (AP interview)",
+   "link": "https://www.cp24.com/news/entertainment/2026/10/14/qa-brian-eno-on-relaunching-opal-records-music-for-airports-ai-and-palestine",
+   "why": "Eno on reviving his ambient label, AI and his legacy; Eno is in your ambient/Bowie lineage.",
+   "found_via": "Web search on Eno news",
+   "tags": [
+    "music"
+   ],
+   "image": "https://www.cp24.com/resizer/v2/H7PG6FIFYTB5QVIWYT4M4ZHVDI.jpg?smart=true&auth=b2976f59a05cf222cf96ae1888d5f218bebc16578b279c1bf79fb67f031c1814&width=1200&height=630"
+  },
+  {
+   "name": "Art21: Camille Henrot: In Movement",
+   "link": "https://art21.org/2026/04/13/new-art21-documentary-follows-camille-henrot-as-she-completes-new-work-for-the-new-museums-reopening/",
+   "why": "Art21 documentary following Henrot from a Paris foundry to a New York studio as she finishes a new film; free on Art21 and YouTube.",
+   "found_via": "Web search on Art21",
+   "tags": [
+    "art",
+    "film-tv"
+   ],
+   "image": "https://art21.org/wp-content/uploads/2026/04/CH_IN-MOVEMENT_TEXTLESS.mp4.00_07_51_09.Still004-Large.jpeg"
+  }
+ ],
+ "wildcard": {
+  "name": "Hugh Howey: The Genius of Grand Theft Auto",
+  "link": "https://www.hughhowey.com/blog/",
+  "why": "The Silo author wrote about GTA on his blog yesterday. It's a sci-fi writer's view of the game you are playing now. Open the top post on the blog.",
+  "found_via": "Web search on Hugh Howey",
+  "tags": [
+   "games",
+   "books"
+  ],
+  "image": "https://i0.wp.com/hughhowey.com/wp-content/uploads/2020/05/og-image.png?fit=1200%2C630&ssl=1"
+ },
+ "skipped": 26
+}
