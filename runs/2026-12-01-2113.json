@@ -1,0 +1,92 @@
+{
+ "at": "2026-12-01T21:13:35.324255-06:00",
+ "notes": "Quiet midday. Few feed picks; Reddit skipped. No new votes.",
+ "must_see": [
+  {
+   "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
+   "link": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html",
+   "source": "NYT",
+   "why": "Major obituary; the biggest news of the day.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01obit_buffett_warren-FINAL-fztw/01obit_buffett_warren-FINAL-fztw-mediumSquareAt3X.jpg",
+   "tags": [
+    "news"
+   ]
+  },
+  {
+   "title": "House Passes Another Epstein Files Bill, Defying G.O.P. Leaders",
+   "link": "https://www.nytimes.com/2026/12/01/us/politics/epstein-files-bill-house.html",
+   "source": "NYT",
+   "why": "Rank-and-file Republicans joined Democrats a second time to force the release of the files.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01dc-cong-epstein-bqct/01dc-cong-epstein-bqct-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ]
+  }
+ ],
+ "read": [
+  {
+   "title": "Global Warming Has Crossed an Ominous Line. For a Few Days, at Least.",
+   "link": "https://www.nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html",
+   "source": "NYT",
+   "why": "Global temperatures stayed over 2\u00b0C above preindustrial for nearly two weeks, a streak with no modern precedent.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/01/multimedia/2026-el-nino-tracker-globalairanom-dec2026/2026-el-nino-tracker-globalairanom-dec2026-mediumSquareAt3X.png",
+   "tags": [
+    "science",
+    "world"
+   ]
+  },
+  {
+   "title": "OpenAI's Nonprofit Becomes Largest U.S. Charity, With $167 Billion",
+   "link": "https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html",
+   "source": "NYT",
+   "why": "A tax filing shows how much the OpenAI Foundation's stake in the lab is worth. A real shift in AI power and money.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01biz-openai-foundation-wqjz/01biz-openai-foundation-wqjz-mediumSquareAt3X.jpg",
+   "tags": [
+    "ai",
+    "tech"
+   ]
+  }
+ ],
+ "watch": [],
+ "headlines": [],
+ "discover": [
+  {
+   "name": "Cate Le Bon feat. St. Vincent: \"Always the Same\"",
+   "link": "https://floodmagazine.com/214822/listen-cate-le-bon-st-vincent-always-the-same/",
+   "why": "A psych-pop single from the Michelangelo Dying sessions with St. Vincent guesting. It is from January, so you may have missed it. Fits your Cate Le Bon and St. Vincent plays.",
+   "found_via": "Web search on Cate Le Bon and St. Vincent",
+   "tags": [
+    "music"
+   ],
+   "image": "https://api.floodmagazine.com/wp-content/uploads/2026/01/Photo-Courtesy-of-Cate-Le-Bon-.jpeg"
+  },
+  {
+   "name": "Spatial Film (Hugh Hou's free immersive film app)",
+   "link": "https://spatial.film/films/",
+   "why": "A catalog of 3D 180\u00b0 films (Edinburgh in the Dark, 15 min, Oct 2026) that stream free on Vision Pro, Android XR and YouTube VR. Real films you can watch now.",
+   "found_via": "Web search on new immersive VR180 films",
+   "tags": [
+    "vr180",
+    "film-tv"
+   ],
+   "image": "https://spatial.film/brand_assets/og/og-spatial-film-catalog.jpg"
+  }
+ ],
+ "wildcard": {
+  "name": "Turn Up The Volume: 5 Best Albums, November 2026",
+  "link": "https://turnupthevolume.blog/2026/12/01/5-best-albums-november-2026/",
+  "why": "A one-person music blog with a long archive that picks five records a month from far afield: art-punk from Toronto, Sydney electro-rock, Australian post-punk. Good for finding bands outside your usual lists.",
+  "found_via": "Web search on new art-rock albums",
+  "tags": [
+   "music",
+   "indie-web"
+  ],
+  "image": "https://turnupthevolume.blog/wp-content/uploads/2026/11/5bestalbumsnov26.jpg"
+ },
+ "skipped": 17
+}
