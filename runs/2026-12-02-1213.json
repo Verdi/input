@@ -1,0 +1,161 @@
+{
+ "at": "2026-12-02T12:13:12.381906-06:00",
+ "notes": "Quiet midweek run. Reddit skipped. Feeds all worked.",
+ "must_see": [
+  {
+   "title": "Congress Clears Another Epstein Files Bill With Unanimous Senate Vote",
+   "link": "https://www.nytimes.com/2026/12/02/us/politics/senate-epstein-files-bill.html",
+   "source": "NYT > Top Stories",
+   "why": "Republicans defied their own leaders to force a transparency bill through both chambers this week.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02dc-cong-epstein-pklq/02dc-cong-epstein-pklq-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ]
+  }
+ ],
+ "read": [
+  {
+   "title": "Christopher Nolan on Michael Caine",
+   "link": "https://daringfireball.net/linked/2026/12/02/nolan-caine",
+   "source": "Daring Fireball",
+   "why": "Nolan's tribute to Caine, with Gruber's note that Caine was already 72 for Batman Begins.",
+   "minutes": null,
+   "image": "https://daringfireball.net/graphics/df-wide-card.png",
+   "tags": [
+    "film-tv"
+   ]
+  },
+  {
+   "title": "Going Small",
+   "link": "https://kottke.org/26/12/going-small",
+   "source": "kottke.org",
+   "why": "The Barrow scale ranks civilizations by the smallest thing they can manipulate, not by energy. A neat sci-fi idea.",
+   "minutes": null,
+   "image": "https://i.ytimg.com/vi/QW_jlUn4gA8/maxresdefault.jpg",
+   "tags": [
+    "science",
+    "books"
+   ]
+  },
+  {
+   "title": "Mastodon launches a big update with pop-out composer and a visual refresh",
+   "link": "https://www.theverge.com/tech/1048839/mastodon-redesign-5-update",
+   "source": "The Verge",
+   "why": "Mastodon 5.0 for its 10th anniversary: new composer, Inter font, customizable interface.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/mastodon-5-update.png?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "indie-web",
+    "tech"
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "title": "Adam Savage's Life-Size Infinity Gauntlet Build! (Part 4)",
+   "link": "https://www.youtube.com/watch?v=O3kXgdjNmHQ",
+   "source": "Adam Savage\u2019s Tested",
+   "why": "Adam visits Tony Swatton, who made the original Marvel gauntlet props, and learns how they were forged.",
+   "minutes": null,
+   "image": "https://i4.ytimg.com/vi/O3kXgdjNmHQ/hqdefault.jpg",
+   "tags": [
+    "film-tv",
+    "small-spaces"
+   ]
+  },
+  {
+   "title": "Seen and Rated - The Dog Stars",
+   "link": "https://www.youtube.com/watch?v=NhqXjGCPBqw",
+   "source": "Rate and See",
+   "why": "A candid take on Ridley Scott's new post-apocalyptic movie with Jacob Elordi and Josh Brolin, before you decide to watch.",
+   "minutes": null,
+   "image": "https://i3.ytimg.com/vi/NhqXjGCPBqw/hqdefault.jpg",
+   "tags": [
+    "film-tv"
+   ]
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Maceo Parker, Saxophonist for James Brown, P-Funk and Prince, Has Died",
+   "link": "https://www.nytimes.com/2026/12/02/arts/music/maceo-parker-dead.html",
+   "source": "NYT",
+   "why": "The funk saxophonist behind \"Maceo! Blow your horn!\" was 83.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "music"
+   ]
+  },
+  {
+   "title": "Jack Smith to Write Book About His Investigations of Trump as Special Counsel",
+   "link": "https://www.nytimes.com/2026/12/02/us/politics/jack-smith-book-trump-investigation.html",
+   "source": "NYT",
+   "why": "The former special counsel is writing a book.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02dc-smith-kfpv/02dc-smith-kfpv-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ]
+  },
+  {
+   "title": "Lebanon\u2019s Push to Disarm Hezbollah Spills Into Beirut\u2019s Streets",
+   "link": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+   "source": "NYT",
+   "why": "The disarmament push is now causing street protests.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-lebanon-hezbollah-01-tcgz/02int-lebanon-hezbollah-01-tcgz-mediumSquareAt3X.jpg",
+   "tags": [
+    "world"
+   ]
+  },
+  {
+   "title": "Instagram bans \u2018unlabeled realistic AI content\u2019 from recommendations",
+   "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+   "source": "The Verge",
+   "why": "A real platform policy shift on AI content.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Instagram-AI-content-recommendations.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "ai",
+    "tech"
+   ]
+  }
+ ],
+ "discover": [
+  {
+   "name": "Moss Moss by Noel Cody",
+   "link": "https://noelcody.itch.io/moss-moss",
+   "why": "A free, atmospheric PICO-8 exploration game, rated 4.9 from 1,600+ players. Welcoming even if you don't play platformers.",
+   "found_via": "Waxy on Noel Cody's new game Prism Planet",
+   "tags": [
+    "games",
+    "indie-web"
+   ]
+  },
+  {
+   "name": "Ryan Mercer: The Barrow Scale, explained",
+   "link": "https://www.ryanmercer.com/ryansthoughts/barrow-scale-explained",
+   "why": "The full essay behind kottke's post. Argues precision control may matter more than energy as a measure of tech.",
+   "found_via": "kottke.org Going Small",
+   "tags": [
+    "science",
+    "books"
+   ]
+  }
+ ],
+ "wildcard": {
+  "name": "Treehopper",
+  "link": "https://treehopper.xyz",
+  "why": "A real-world game: race to find every tree species in New York or San Francisco, collecting a card for each.",
+  "found_via": "kottke.org",
+  "tags": [
+   "games",
+   "science"
+  ],
+  "image": "https://treehopper.xyz/treehopper_share.jpg"
+ },
+ "skipped": 38
+}
