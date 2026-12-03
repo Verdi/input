@@ -48,6 +48,9 @@ font-family:var(--mono);font-weight:700;font-size:16px;text-transform:uppercase}
 .card-link{display:block;flex:1;color:inherit;text-decoration:none}
 .card-img{display:block;aspect-ratio:16/9;overflow:hidden;background:#000;margin-bottom:12px}
 .card-img img{display:block;width:100%;height:100%;object-fit:cover}
+.card-img.ph{display:grid;place-items:center;background:#1b1b1b;border:1.5px solid #2c2c2c}
+.card-img.ph span{font-size:clamp(28px,4.5vw,56px);line-height:1;filter:saturate(.9)}
+.head .card-img.ph span,.cards:not(.must) .card .card-img.ph span{font-size:32px}
 .card-date{display:block;font-family:var(--mono);font-size:12px;text-transform:uppercase}
 .card-title{display:block;margin:6px 0 8px;font-family:var(--ui);font-weight:800;font-size:17px;line-height:1.2;text-transform:uppercase;overflow-wrap:anywhere}
 .card-excerpt{display:block;font-size:15px;line-height:1.5}
@@ -105,12 +108,15 @@ const out = document.getElementById('results'), note = document.getElementById('
 const q = document.getElementById('q'), add = document.getElementById('add');
 const esc = s => String(s || '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const fmt = d => { const t = new Date(d); return isNaN(t) ? '' : t.toLocaleDateString('en-US', {month: 'short', day: 'numeric', year: t.getFullYear() === new Date().getFullYear() ? undefined : 'numeric'}); };
+const ICONS = {"news": "📰", "us-politics": "🏛️", "world": "🌍", "apple": "🍎", "ai": "🤖", "tech": "💻", "indie-web": "🌐", "design": "📐", "film-tv": "🎬", "books": "📚", "art": "🎨", "music": "🎵", "vr180": "🥽", "filmmaking": "🎥", "cameras": "📷", "games": "🎮", "science": "🔭", "small-spaces": "🏠", "comedy": "😂"};
 let saves = [], tag = new URLSearchParams(location.search).get('tag') || '';
 if (!KEY) { note.innerHTML = 'This browser is not set up. Open your setup link first.'; add.hidden = true; return; }
 const get = () => fetch(API + '?a=saves', {headers: {'X-Input-Key': KEY}, cache: 'no-store'})
   .then(r => r.ok ? r.json() : Promise.reject(r.status));
 function card(x) {
-  const img = x.image ? '<span class="card-img"><img src="' + esc(x.image) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></span>' : '';
+  const ico = (ICONS[(x.tags || []).find(t => ICONS[t])] || '🔖');
+  const img = x.image ? '<span class="card-img" data-ph="' + ico + '"><img src="' + esc(x.image) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var p=this.parentNode;p.classList.add(\'ph\');p.innerHTML=\'<span>\'+p.dataset.ph+\'</span>\'"></span>'
+                      : '<span class="card-img ph" aria-hidden="true"><span>' + ico + '</span></span>';
   const when = fmt(x.date || x.saved), src = x.source ? ' · ' + esc(x.source) : '';
   const text = x.note ? '✎ ' + esc(x.note) : esc(x.excerpt || '');
   const chips = (x.tags || []).map(t => '<button type="button" class="chip" data-tag="' + esc(t) + '">' + esc(t) + '</button>').join('');
