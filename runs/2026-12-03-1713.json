@@ -1,0 +1,199 @@
+{
+ "at": "2026-12-03T17:13:19.959601-06:00",
+ "notes": "Evening run after a busy Huang-hearing day; light on craft, so a short page.",
+ "must_see": [
+  {
+   "title": "Nvidia\u2019s Jensen Huang Faces Public Scolding at Senate Hearing",
+   "link": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html",
+   "source": "NYT > Top Stories",
+   "why": "The Senate hearing day itself: bipartisan scolding of Nvidia's CEO over China chip sales.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03biz-jensen-scene-1-zwhp/03biz-jensen-scene-1-zwhp-mediumSquareAt3X.jpg",
+   "tags": [
+    "news",
+    "tech"
+   ],
+   "_at": "2026-12-03T17:13:19.959601-06:00"
+  },
+  {
+   "title": "Justice Dept. Seeks to Revise Rule Shielding Reporters in Leak Cases",
+   "link": "https://www.nytimes.com/2026/12/03/us/justice-dept-seeks-to-revise-rule-shielding-reporters-in-leak-cases.html",
+   "source": "NYT > Top Stories",
+   "why": "A press-freedom rollback that affects every newsroom you read.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03dc-leak-zkvl/03dc-leak-zkvl-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-03T17:13:19.959601-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "\u201cAfter the midterms, many are saying the threat to...",
+   "link": "https://kottke.org/26/12/0050101-they-are-dangerously-mist",
+   "source": "kottke.org",
+   "why": "Zack Beauchamp (Public Reason) argues the post-midterm 'democracy was fine' consensus is wrong and divided government brings a constitutional standoff risk. Full text is free.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-03T17:13:19.959601-06:00"
+  },
+  {
+   "title": "Trump Signs Permitting Bill That Could Curb His Attacks on Wind and Solar",
+   "link": "https://www.nytimes.com/2026/12/03/climate/trump-sign-baaja-clean-energy.html",
+   "source": "NYT > Top Stories",
+   "why": "Trump signed the permitting bill; the angle is that it may limit his own attacks on wind and solar.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03cli-permitting-trump-wind-01-fqkz/03cli-permitting-trump-wind-01-fqkz-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "science"
+   ],
+   "_at": "2026-12-03T17:13:19.959601-06:00"
+  },
+  {
+   "title": "Mona Chalabi has been named Public Artist in Residence...",
+   "link": "https://kottke.org/26/12/0050103-mona-chalabi-has-been-nam",
+   "source": "kottke.org",
+   "why": "Data artist Mona Chalabi is NYC's first Public Artist in Residence; Kottke's take on art becoming a city function.",
+   "minutes": null,
+   "image": "https://kottke.org/images/unfurls/thumb-50103-520dde7d.webp",
+   "tags": [
+    "art",
+    "design"
+   ],
+   "_at": "2026-12-03T17:13:19.959601-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "Paper Trail",
+   "link": "https://kottke.org/26/12/paper-trail",
+   "source": "kottke.org",
+   "why": "New Don Hertzfeldt short (World of Tomorrow); Kottke says go in unspoiled. About 15 minutes, free on Vimeo for a limited time.",
+   "minutes": 15,
+   "image": null,
+   "tags": [
+    "film-tv",
+    "art"
+   ],
+   "_at": "2026-12-03T17:13:19.959601-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Mississippi Republicans Approve Redrawn State Supreme Court Map",
+   "link": "https://www.nytimes.com/2026/12/03/us/politics/mississippi-republicans-state-supreme-court-map.html",
+   "source": "NYT > Top Stories",
+   "why": "Mississippi Republicans approve a redrawn state supreme court map.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03nat-miss-redistricting-qwlb/03nat-miss-redistricting-qwlb-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-03T17:13:19.959601-06:00"
+  },
+  {
+   "title": "Mamdani Uses His Influence in NY Senate Majority Leader Race",
+   "link": "https://www.nytimes.com/2026/12/03/nyregion/mamdani-senate-majority-leader-mayer.html",
+   "source": "NYT > Top Stories",
+   "why": "Mamdani uses his influence in the NY Senate majority leader race.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03met-majority-leader-promo-gphz/03met-majority-leader-promo-gphz-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-03T17:13:19.959601-06:00"
+  },
+  {
+   "title": "Hegseth Faces a Battle Over His Budget Request as Political Reality Shifts",
+   "link": "https://www.nytimes.com/2026/12/03/us/politics/hegseth-budget-request.html",
+   "source": "NYT > Top Stories",
+   "why": "Hegseth faces a fight over his budget request.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03dc-pentagon-budget-lkzc/03dc-pentagon-budget-lkzc-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-03T17:13:19.959601-06:00"
+  },
+  {
+   "title": "Oregon Supreme Court Upholds Limits on Gun Magazine Capacity",
+   "link": "https://www.nytimes.com/2026/12/03/us/politics/oregon-supreme-court-gun-control.html",
+   "source": "NYT > Top Stories",
+   "why": "Oregon Supreme Court upholds gun magazine limits.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03nat-oregon-guncontrol-1-hvkl/03nat-oregon-guncontrol-1-hvkl-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-03T17:13:19.959601-06:00"
+  },
+  {
+   "title": "WATCH: Senate Banking Committee votes to authorize Lutnick subpoena",
+   "link": "https://www.youtube.com/watch?v=zHUs3Ux1O5I",
+   "source": "PBS NewsHour",
+   "why": "Senate Banking Committee votes to authorize a Lutnick subpoena.",
+   "minutes": null,
+   "image": "https://i3.ytimg.com/vi/zHUs3Ux1O5I/hqdefault.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-03T17:13:19.959601-06:00"
+  },
+  {
+   "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+   "source": "The Verge",
+   "why": "OpenAI hit with a human rights complaint over climate pollution.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "ai",
+    "news"
+   ],
+   "_at": "2026-12-03T17:13:19.959601-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Swayanta: your birth-date night sky",
+   "link": "https://swayanta.com",
+   "why": "A free in-browser 3D piece showing the real sky (Moon phase, constellation, planets) on a date you pick; real star data, more short film than simulator.",
+   "found_via": "kottke.org",
+   "tags": [
+    "science",
+    "art"
+   ],
+   "image": "https://swayanta.com/static/images/og-home.92b836dd0caf.jpg",
+   "_at": "2026-12-03T17:13:19.959601-06:00"
+  },
+  {
+   "name": "Mona Chalabi's own site: art, data visualisation and video",
+   "link": "https://www.monachalabi.com",
+   "why": "Hand-drawn statistics by the new NYC artist in residence; browse her Art, Video and Data Visualisation sections.",
+   "found_via": "kottke.org post on her residency",
+   "tags": [
+    "art",
+    "design"
+   ],
+   "_at": "2026-12-03T17:13:19.959601-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Bitter Films: Don Hertzfeldt's own site",
+  "link": "https://www.bitterfilms.com",
+  "why": "The animator's home on the web: where his films stream and rent (World of Tomorrow, It's Such a Beautiful Day). Sci-fi and sadness drawn with stick figures.",
+  "found_via": "kottke.org",
+  "tags": [
+   "film-tv",
+   "indie-web"
+  ],
+  "_at": "2026-12-03T17:13:19.959601-06:00"
+ },
+ "skipped": 30
+}
