@@ -1,0 +1,127 @@
+{
+ "at": "2026-12-02T21:13:26.785051-06:00",
+ "notes": "Moderate day. Reddit skipped. Daring Fireball item links to Gruber's own post.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "Tiny SFO is a live, pixel-art model of San Francisco airport",
+   "link": "https://kottke.org/26/12/0050084-tiny-sfo",
+   "source": "kottke.org",
+   "why": "A little indie-web toy: real flights, trains and tower chatter drawn as a pixel diorama by one person.",
+   "minutes": [
+    "indie-web",
+    "design"
+   ],
+   "image": "https://kottke.org/images/unfurls/thumb-50084-e0791aaa.jpg",
+   "tags": null
+  },
+  {
+   "title": "The Digicam: an archive of almost 2,500 vintage digital cameras",
+   "link": "https://kottke.org/26/12/0050085-the-digicam",
+   "source": "kottke.org",
+   "why": "A loving catalogue of old digicams with sample photos from each; the 'every camera has its own colour' idea is good for a filmmaker.",
+   "minutes": [
+    "cameras",
+    "indie-web"
+   ],
+   "image": "https://kottke.org/images/unfurls/thumb-50085-23d0a5f2.jpg",
+   "tags": null
+  }
+ ],
+ "watch": [
+  {
+   "title": "Today in \"JD Vance has neither shame nor rizz\"",
+   "link": "https://www.youtube.com/watch?v=KOSKqMj8lRk",
+   "source": "Takes\u2122 by Jamelle Bouie",
+   "why": "Jamelle Bouie's short political take, one of your favorite voices.",
+   "minutes": [
+    "us-politics"
+   ],
+   "image": "https://i4.ytimg.com/vi/KOSKqMj8lRk/hqdefault.jpg",
+   "tags": null
+  },
+  {
+   "title": "Congress Grills Jensen Huang for 12 Hours & John Wayne's Name Stripped from Airport",
+   "link": "https://www.youtube.com/watch?v=cHkVk4y0kR8",
+   "source": "The Daily Show",
+   "why": "The Daily Show on the day's big Nvidia hearing, with a funny second story.",
+   "minutes": [
+    "comedy",
+    "us-politics"
+   ],
+   "image": "https://i4.ytimg.com/vi/cHkVk4y0kR8/hqdefault.jpg",
+   "tags": null
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Jensen Huang's prepared statement for lawmakers (Gruber: 'dubious about points 2 and 3')",
+   "link": "https://daringfireball.net/linked/2026/12/02/huang-statement",
+   "source": "Daring Fireball",
+   "why": "Gruber's short take on Huang's denial about chip diversion and his relationship with Alice Huang, linking the PBS full text.",
+   "minutes": [
+    "tech",
+    "ai",
+    "us-politics"
+   ],
+   "image": "https://daringfireball.net/graphics/df-wide-card.png",
+   "tags": null
+  },
+  {
+   "title": "Court overturns decision to delay execution of Nidal Hasan, Fort Hood shooter",
+   "link": "https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html",
+   "source": "NYT",
+   "why": "Major US legal news.",
+   "minutes": [
+    "news"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/02/multimedia/00dc-hasan-HFO-lqzc/00dc-hasan-HFO-lqzc-mediumSquareAt3X.jpg",
+   "tags": null
+  },
+  {
+   "title": "Congress approves bill to force release of more Epstein records",
+   "link": "https://www.youtube.com/watch?v=r9lhDip9eFM",
+   "source": "PBS NewsHour",
+   "why": "Big US politics story of the day.",
+   "minutes": [
+    "us-politics"
+   ],
+   "image": "https://i3.ytimg.com/vi/r9lhDip9eFM/hqdefault.jpg",
+   "tags": null
+  }
+ ],
+ "discover": [
+  {
+   "name": "Flower Face: 'Better The Devil' (Kill The Muse, Feb 2027)",
+   "link": "https://flowerface.bandcamp.com/album/kill-the-muse",
+   "why": "Montreal goth/dream-pop songwriter Ruby McKinnon; whisper-quiet and dark, in the lane of Mitski, Weyes Blood and Phoebe Bridgers. One track streams free on Bandcamp now.",
+   "found_via": "Web search on new art-pop albums",
+   "tags": [
+    "music"
+   ]
+  },
+  {
+   "name": "Tishan Hsu: Digital Flesh (Art21, 12 min)",
+   "link": "https://art21.org/watch/extended-play/tishan-hsu-digital-flesh/",
+   "why": "Short film on an artist who has made work about bodies merging with screens since the 1980s. Watchable now on Art21.",
+   "found_via": "Web search on new Art21 films",
+   "tags": [
+    "art",
+    "tech"
+   ],
+   "image": "https://art21.org/wp-content/uploads/2026/10/TishanHsu_TEXTLESS_H264.00_01_07_10-1400x788.jpeg"
+  }
+ ],
+ "wildcard": {
+  "name": "Tiny SFO's maker, Eliot Hertenstein: tinysfo.com",
+  "link": "https://tinysfo.com",
+  "why": "Open the live airport model itself and explore its easter eggs and liveries; a one-person data-art project.",
+  "found_via": "kottke.org",
+  "tags": [
+   "indie-web",
+   "art"
+  ],
+  "image": "https://tinysfo.com/og-takeoff.jpg"
+ },
+ "skipped": 13
+}
