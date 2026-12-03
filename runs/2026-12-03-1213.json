@@ -1,0 +1,167 @@
+{
+ "at": "2026-12-03T12:13:58.372471-06:00",
+ "notes": "Quiet afternoon after a big news morning. Daring Fireball's post-quantum link had no commentary, so skipped. Reddit skipped.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "Republicans Unleash on Nvidia CEO Jensen Huang, Deepening a Rift With Trump",
+   "link": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-gop-trump.html",
+   "source": "NYT",
+   "why": "The Senate hearing turned on Huang from both parties. This is the NYT wrap-up of the day's biggest tech and politics story.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03dc-gop-nvidia-01-ktgf/03dc-gop-nvidia-01-ktgf-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "tech",
+    "ai"
+   ],
+   "_at": "2026-12-03T12:13:58.372471-06:00"
+  },
+  {
+   "title": "Apple's Former Software Design Chief Alan Dye on Why He Joined Meta",
+   "link": "https://www.macrumors.com/2026/12/03/alan-dye-on-why-he-left-apple-for-meta/",
+   "source": "MacRumors",
+   "why": "Dye says he wanted to shape hardware and software together at Meta. It is a design-leadership story, not an exec shuffle.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/12/Alan-Dye-WWDC-2025.jpg",
+   "tags": [
+    "apple",
+    "design",
+    "tech"
+   ],
+   "_at": "2026-12-03T12:13:58.372471-06:00"
+  },
+  {
+   "title": "Snap's $2,195 augmented reality glasses are here \u2014 who wants some Specs?",
+   "link": "https://www.theverge.com/gadgets/1049387/snap-specs-ar-smart-glasses-shipping",
+   "source": "The Verge",
+   "why": "Snap's AR glasses start shipping. A truly new product in the space headsets and glasses are heading to.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SPECS_CORE_267693.avif?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "tech",
+    "vr180"
+   ],
+   "_at": "2026-12-03T12:13:58.372471-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "Artist Mounira Al Solh: How Do You Breathe Again",
+   "link": "https://www.youtube.com/watch?v=fWorW1YFk4Y",
+   "source": "Louisiana Channel",
+   "why": "A Beirut-born artist on how to make art about war when it is the last thing she wants to talk about.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "art"
+   ],
+   "_at": "2026-12-03T12:13:58.372471-06:00"
+  },
+  {
+   "title": "This AI Company Is Ripping Us Off",
+   "link": "https://www.youtube.com/watch?v=_Jm620Z6wyo",
+   "source": "Kurzgesagt \u2013 In a Nutshell",
+   "why": "Kurzgesagt on AI slop and what it means for research-heavy, human-made work like theirs.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "ai",
+    "science"
+   ],
+   "_at": "2026-12-03T12:13:58.372471-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Apple Announces 'The Morning Show' Season 5 Release Date",
+   "link": "https://www.macrumors.com/2026/12/03/apple-tv-the-morning-show-season-5-release-date/",
+   "source": "MacRumors",
+   "why": "The final season of the Apple TV drama now has a date.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/07/The-Morning-Show-Hero.jpg",
+   "tags": [
+    "film-tv",
+    "apple"
+   ],
+   "_at": "2026-12-03T12:13:58.372471-06:00"
+  },
+  {
+   "title": "EA shows off first trailer for Iron Man, launching in 2027",
+   "link": "https://www.theverge.com/games/1048807/ea-marvels-iron-man-reveal-trailer",
+   "source": "The Verge",
+   "why": "First reveal trailer for the single-player Marvel game.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_30457.png?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "games"
+   ],
+   "_at": "2026-12-03T12:13:58.372471-06:00"
+  },
+  {
+   "title": "Xbox's next Halo game is being built by Fortnite and Call of Duty veterans",
+   "link": "https://www.theverge.com/news/1049267/activision-next-halo-game-methodical-games-xbox",
+   "source": "The Verge",
+   "why": "Activision's Methodical Games will lead the next Halo.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-155038075.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "games"
+   ],
+   "_at": "2026-12-03T12:13:58.372471-06:00"
+  },
+  {
+   "title": "Google tapped the studio behind Monument Valley for its new AI game-making tool",
+   "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+   "source": "The Verge",
+   "why": "Ustwo, the Monument Valley studio, is working with Google on an experimental AI game tool.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "ai",
+    "games",
+    "design"
+   ],
+   "_at": "2026-12-03T12:13:58.372471-06:00"
+  },
+  {
+   "title": "This Art Scammer's Latest Con Was for the F.B.I.",
+   "link": "https://www.nytimes.com/2026/12/03/arts/design/leslie-roberts-warhol-art-fraud.html",
+   "source": "NYT",
+   "why": "A Warhol fraud story with a twist ending.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/11/12/arts/00cul-art-fraud-promo/00cul-art-fraud-promo-mediumSquareAt3X.jpg",
+   "tags": [
+    "art",
+    "news"
+   ],
+   "_at": "2026-12-03T12:13:58.372471-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Louis Fratino: Louisiana Channel interview",
+   "link": "https://www.davidzwirner.com/news/2026/louis-fratino-louisiana-channel",
+   "why": "A painter talks in his Brooklyn studio about keeping it a 'sacred space' to stay open and unembarrassed. Same channel you voted up for the Kitamura interview.",
+   "found_via": "Web search on Louisiana Channel",
+   "tags": [
+    "art"
+   ],
+   "image": "https://cdn.sanity.io/images/juzvn5an/release-adp/f72aaba3eae9b73fd18f7146f9356b4cb02de466-1758x988.jpg?bg=ffffff&w=1200&h=630&fit=fill&crop=entropy&auto=format",
+   "_at": "2026-12-03T12:13:58.372471-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "KiWear Ring",
+  "link": "https://www.uploadvr.com/kiwear-ring-is-an-intriguing-answer-to-xrs-portable-input-problem",
+  "why": "A smart ring that turns finger gestures into taps and air-mouse control for glasses and headsets. UploadVR finds it easy to use but not a keyboard replacement.",
+  "found_via": "UploadVR",
+  "tags": [
+   "tech",
+   "vr180"
+  ],
+  "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/size/w1200/2026/11/PXL_20261005_200426152.MP.jpg",
+  "_at": "2026-12-03T12:13:58.372471-06:00"
+ },
+ "skipped": 38
+}
