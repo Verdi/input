@@ -64,7 +64,16 @@ font-family:var(--mono);font-weight:700;font-size:16px;text-transform:uppercase}
 .votes{display:flex;gap:6px;flex:none}
 .saved-note{margin-top:10px;font-style:italic}
 .saved-rm{display:inline-block;margin-top:10px;font-family:var(--mono);font-size:11px;text-transform:uppercase}
-.vote{display:grid;place-items:center;width:30px;height:26px;border:1.5px solid currentColor;font-family:var(--mono);font-weight:700;font-size:15px;line-height:1;text-decoration:none}
+.vote{display:grid;place-items:center;width:30px;height:26px;padding:0;background:none;color:inherit;border:1.5px solid currentColor;font-family:var(--mono);font-weight:700;font-size:15px;line-height:1;text-decoration:none;cursor:pointer}
+.vote.done{background:var(--ink,#f2f2f2);color:var(--page,#090909);border-color:var(--ink,#f2f2f2)}
+.why{display:flex;gap:6px;margin-top:8px}.why input{flex:1;min-width:0;padding:5px 8px;background:transparent;color:inherit;border:1.5px solid currentColor;font:13px var(--mono)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:9;padding:10px 16px;background:#f2f2f2;color:#090909;font:700 13px var(--mono);text-transform:uppercase}
+.toast a{color:inherit}
+.saved-tools{display:flex;flex-wrap:wrap;gap:8px;margin:32px 0 0}.saved-tools .chip{cursor:pointer;background:none;color:inherit}
+.saved-tools .chip[aria-pressed=true]{background:var(--ink,#f2f2f2);color:var(--page,#090909)}
+.saved-add{display:flex;gap:8px;margin-top:20px;max-width:640px}.saved-add input{flex:1;min-width:0;padding:9px 12px;background:transparent;color:inherit;border:1.5px solid currentColor;font:14px var(--mono)}
+.saved-add button,.saved-act{padding:0 14px;background:none;color:inherit;border:1.5px solid currentColor;font:700 12px var(--mono);text-transform:uppercase;cursor:pointer}
+.saved-act{padding:3px 8px;font-size:11px}
 .vote:hover,.vote:focus-visible{background:var(--dark);color:#fff;border-color:var(--dark);outline:none}
 .heads{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 28px}
 .head{padding:10px;margin:0 -10px}
@@ -91,4 +100,38 @@ font-family:var(--mono);font-weight:700;font-size:16px;text-transform:uppercase}
 <nav class="site-nav" aria-label="Site"><a class="btn" href="/input/">Latest</a><a class="btn" href="/input/tags/" aria-current="page">Tags</a><a class="btn" href="/input/saved/">Saved</a><a class="btn" href="/input/search/">Search</a></nav>
 <main class="page"><div class="top"><h1 class="page-title">Tags</h1><form class="search" action="/input/search/" role="search"><input type="search" name="q" value="" placeholder="Search everything" aria-label="Search everything" autocomplete="off"></form></div><div class="tag-cloud"><a class="btn" href="/input/tags/news/">News <span class="count">65</span></a><a class="btn" href="/input/tags/us-politics/">US politics <span class="count">55</span></a><a class="btn" href="/input/tags/ai/">AI <span class="count">52</span></a><a class="btn" href="/input/tags/tech/">Tech <span class="count">45</span></a><a class="btn" href="/input/tags/film-tv/">Film &amp; TV <span class="count">39</span></a><a class="btn" href="/input/tags/art/">Art <span class="count">37</span></a><a class="btn" href="/input/tags/world/">World <span class="count">36</span></a><a class="btn" href="/input/tags/indie-web/">Indie web <span class="count">33</span></a><a class="btn" href="/input/tags/music/">Music <span class="count">31</span></a><a class="btn" href="/input/tags/apple/">Apple <span class="count">25</span></a><a class="btn" href="/input/tags/vr180/">VR180 &amp; spatial <span class="count">20</span></a><a class="btn" href="/input/tags/design/">Design <span class="count">19</span></a><a class="btn" href="/input/tags/books/">Books <span class="count">16</span></a><a class="btn" href="/input/tags/science/">Science &amp; space <span class="count">15</span></a><a class="btn" href="/input/tags/games/">Games <span class="count">14</span></a><a class="btn" href="/input/tags/filmmaking/">Filmmaking <span class="count">11</span></a><a class="btn" href="/input/tags/small-spaces/">Small spaces <span class="count">10</span></a><a class="btn" href="/input/tags/comedy/">Comedy <span class="count">8</span></a><a class="btn" href="/input/tags/cameras/">Cameras <span class="count">2</span></a></div></main>
 <img class="colorbars bottom" src="https://verdi.github.io/input/assets/colorbar-strip.svg" alt="">
-</div></body></html>
+</div><script>
+(() => {
+const API = 'https://input.michaelverdi.com/api.php', KEY = localStorage.getItem('inputKey');
+const toast = (html, ms = 2200) => { const t = document.createElement('div'); t.className = 'toast'; t.innerHTML = html;
+  document.body.appendChild(t); setTimeout(() => t.remove(), ms); };
+const call = (a, data) => fetch(API + '?a=' + a, {method: 'POST', headers: {'Content-Type': 'application/json', 'X-Input-Key': KEY},
+  body: JSON.stringify(data)}).then(r => r.json().then(j => r.ok ? j : Promise.reject(j.error || r.status)));
+window.inputCall = call;
+document.addEventListener('click', ev => {
+  const b = ev.target.closest('[data-act]'); if (!b) return;
+  ev.preventDefault();
+  if (!KEY) { toast('This browser is not set up. Open your setup link.', 3500); return; }
+  const box = b.closest('[data-i]'), it = JSON.parse(box.dataset.i), act = b.dataset.act;
+  b.disabled = true;
+  if (act === 'save') {
+    call('save', {url: it.link, title: it.title, source: it.source, tags: it.tags, image: it.image, date: it.date, from: 'input'})
+      .then(() => { b.classList.add('done'); toast('Saved ✓ <a href="/input/saved/">See saves</a>'); })
+      .catch(err => { b.disabled = false; toast('Could not save: ' + err, 3500); });
+  } else {
+    call('vote', {dir: act, title: it.title, link: it.link, source: it.source, tags: it.tags})
+      .then(v => {
+        b.classList.add('done'); box.querySelectorAll('[data-act=more],[data-act=less]').forEach(x => x.disabled = true);
+        const f = document.createElement('form'); f.className = 'why';
+        f.innerHTML = '<input placeholder="Why? (optional, press Enter)" aria-label="Why">';
+        box.closest('.card, .head').appendChild(f); f.querySelector('input').focus({preventScroll: true});
+        f.onsubmit = e => { e.preventDefault(); const w = f.querySelector('input').value.trim();
+          if (!w) { f.remove(); return; }
+          call('why', {id: v.id, why: w}).then(() => { f.remove(); toast('Thanks ✓'); }).catch(err => toast('Could not send: ' + err, 3500)); };
+        toast((act === 'more' ? 'More' : 'Less') + ' like this ✓');
+      })
+      .catch(err => { b.disabled = false; toast('Could not send: ' + err, 3500); });
+  }
+});
+})();
+</script></body></html>

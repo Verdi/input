@@ -64,7 +64,16 @@ font-family:var(--mono);font-weight:700;font-size:16px;text-transform:uppercase}
 .votes{display:flex;gap:6px;flex:none}
 .saved-note{margin-top:10px;font-style:italic}
 .saved-rm{display:inline-block;margin-top:10px;font-family:var(--mono);font-size:11px;text-transform:uppercase}
-.vote{display:grid;place-items:center;width:30px;height:26px;border:1.5px solid currentColor;font-family:var(--mono);font-weight:700;font-size:15px;line-height:1;text-decoration:none}
+.vote{display:grid;place-items:center;width:30px;height:26px;padding:0;background:none;color:inherit;border:1.5px solid currentColor;font-family:var(--mono);font-weight:700;font-size:15px;line-height:1;text-decoration:none;cursor:pointer}
+.vote.done{background:var(--ink,#f2f2f2);color:var(--page,#090909);border-color:var(--ink,#f2f2f2)}
+.why{display:flex;gap:6px;margin-top:8px}.why input{flex:1;min-width:0;padding:5px 8px;background:transparent;color:inherit;border:1.5px solid currentColor;font:13px var(--mono)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:9;padding:10px 16px;background:#f2f2f2;color:#090909;font:700 13px var(--mono);text-transform:uppercase}
+.toast a{color:inherit}
+.saved-tools{display:flex;flex-wrap:wrap;gap:8px;margin:32px 0 0}.saved-tools .chip{cursor:pointer;background:none;color:inherit}
+.saved-tools .chip[aria-pressed=true]{background:var(--ink,#f2f2f2);color:var(--page,#090909)}
+.saved-add{display:flex;gap:8px;margin-top:20px;max-width:640px}.saved-add input{flex:1;min-width:0;padding:9px 12px;background:transparent;color:inherit;border:1.5px solid currentColor;font:14px var(--mono)}
+.saved-add button,.saved-act{padding:0 14px;background:none;color:inherit;border:1.5px solid currentColor;font:700 12px var(--mono);text-transform:uppercase;cursor:pointer}
+.saved-act{padding:3px 8px;font-size:11px}
 .vote:hover,.vote:focus-visible{background:var(--dark);color:#fff;border-color:var(--dark);outline:none}
 .heads{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 28px}
 .head{padding:10px;margin:0 -10px}
@@ -89,34 +98,102 @@ font-family:var(--mono);font-weight:700;font-size:16px;text-transform:uppercase}
 <div class="sheet">
 <img class="colorbars" src="https://verdi.github.io/input/assets/colorbar-strip.svg" alt="">
 <nav class="site-nav" aria-label="Site"><a class="btn" href="/input/">Latest</a><a class="btn" href="/input/tags/">Tags</a><a class="btn" href="/input/saved/" aria-current="page">Saved</a><a class="btn" href="/input/search/">Search</a></nav>
-<main class="page"><div class="top"><div><h1 class="page-title">Saved</h1><p class="run-date" id="note">Loading…</p></div><form class="search" action="/input/search/" role="search"><input type="search" name="q" value="" placeholder="Search everything" aria-label="Search everything" autocomplete="off"></form></div><div class="cards" id="results" style="margin-top:48px"></div><script>
-const out = document.getElementById('results'), note = document.getElementById('note');
-const norm = u => (u || '').replace(/^https?:\/\/(www\.)?/, '').replace(/#.*$/, '').replace(/\/$/, '');
+<main class="page"><div class="top"><div><h1 class="page-title">Saved</h1><p class="run-date" id="note">Loading…</p></div><form class="search" role="search" onsubmit="return false"><input type="search" id="q" placeholder="Search saves" aria-label="Search saves" autocomplete="off"></form></div><form class="saved-add" id="add"><input name="url" type="url" placeholder="Paste a link to save" aria-label="Link to save"><button type="submit">Save</button></form><div class="saved-tools" id="tools"></div><div class="cards" id="results" style="margin-top:40px"></div><script>
+(() => {
+const API = 'https://input.michaelverdi.com/api.php', KEY = localStorage.getItem('inputKey');
+const out = document.getElementById('results'), note = document.getElementById('note'), tools = document.getElementById('tools');
+const q = document.getElementById('q'), add = document.getElementById('add');
 const esc = s => String(s || '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-Promise.all([
-  fetch('/input/search.json', {cache: 'no-cache'}).then(r => r.json()),
-  fetch('https://api.github.com/repos/Verdi/input/issues?labels=saved&state=open&per_page=100').then(r => r.ok ? r.json() : Promise.reject(r.status))
-]).then(([items, issues]) => {
-  const byLink = {}, tmp = document.createElement('div');
-  for (const it of items) {
-    tmp.innerHTML = it.h;
-    const a = tmp.querySelector('.card-link');
-    if (a) { const k = norm(a.getAttribute('href')); if (!(k in byLink)) byLink[k] = it; }
+const fmt = d => { const t = new Date(d); return isNaN(t) ? '' : t.toLocaleDateString('en-US', {month: 'short', day: 'numeric', year: t.getFullYear() === new Date().getFullYear() ? undefined : 'numeric'}); };
+let saves = [], tag = new URLSearchParams(location.search).get('tag') || '';
+if (!KEY) { note.innerHTML = 'This browser is not set up. Open your setup link first.'; add.hidden = true; return; }
+const get = () => fetch(API + '?a=saves', {headers: {'X-Input-Key': KEY}, cache: 'no-store'})
+  .then(r => r.ok ? r.json() : Promise.reject(r.status));
+function card(x) {
+  const img = x.image ? '<span class="card-img"><img src="' + esc(x.image) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></span>' : '';
+  const when = fmt(x.date || x.saved), src = x.source ? ' · ' + esc(x.source) : '';
+  const text = x.note ? '✎ ' + esc(x.note) : esc(x.excerpt || '');
+  const chips = (x.tags || []).map(t => '<button type="button" class="chip" data-tag="' + esc(t) + '">' + esc(t) + '</button>').join('');
+  return '<article class="card' + (img ? ' has-img' : '') + '"><a class="card-link" href="' + esc(x.url) + '">' + img +
+    '<span class="card-text"><span class="card-date">' + when + src + '</span><span class="card-title">' + esc(x.title) + '</span>' +
+    '<span class="card-excerpt">' + text + '</span></span></a>' +
+    '<div class="card-foot"><div class="chips">' + chips + '</div><div class="votes">' +
+    '<button type="button" class="saved-act" data-edit="' + esc(x.id) + '">Edit</button>' +
+    '<button type="button" class="saved-act" data-rm="' + esc(x.id) + '">Remove</button></div></div></article>';
+}
+function show() {
+  const words = q.value.toLowerCase().split(/\s+/).filter(Boolean);
+  const list = saves.filter(x => (!tag || (x.tags || []).includes(tag)) &&
+    words.every(w => [x.title, x.note, x.source, x.url, x.excerpt, (x.tags || []).join(' ')].join(' ').toLowerCase().includes(w)));
+  out.innerHTML = list.map(card).join('');
+  note.textContent = !saves.length ? 'Nothing saved yet. Tap 🔖 on any post, or add a link above.' : (!list.length ? 'No saves match.' : '');
+  const counts = {}; saves.forEach(x => (x.tags || []).forEach(t => counts[t] = (counts[t] || 0) + 1));
+  tools.innerHTML = Object.keys(counts).sort((a, b) => counts[b] - counts[a] || a.localeCompare(b)).map(t =>
+    '<button type="button" class="chip" data-tag="' + esc(t) + '" aria-pressed="' + (t === tag) + '">' + esc(t) + ' ' + counts[t] + '</button>').join('');
+}
+function load() {
+  return get().then(d => {
+    saves = d.sort((a, b) => (Date.parse(b.date || b.saved) || 0) - (Date.parse(a.date || a.saved) || 0)); show();
+  }).catch(err => { note.textContent = 'Could not load saves (' + err + ').'; });
+}
+document.addEventListener('click', ev => {
+  const t = ev.target.closest('[data-tag]');
+  if (t) { tag = tag === t.dataset.tag ? '' : t.dataset.tag;
+    history.replaceState(null, '', tag ? '?tag=' + encodeURIComponent(tag) : location.pathname); show(); return; }
+  const rm = ev.target.closest('[data-rm]');
+  if (rm) { inputCall('unsave', {id: rm.dataset.rm}).then(() => { saves = saves.filter(x => x.id !== rm.dataset.rm); show(); }); return; }
+  const ed = ev.target.closest('[data-edit]');
+  if (ed) {
+    const x = saves.find(s => s.id === ed.dataset.edit); if (!x) return;
+    const n = prompt('Note:', x.note || ''); if (n === null) return;
+    const tg = prompt('Tags (commas):', (x.tags || []).join(', ')); if (tg === null) return;
+    inputCall('edit', {id: x.id, note: n, tags: tg}).then(y => { Object.assign(x, y); show(); });
   }
-  const cards = issues.map(is => {
-    const m = (is.body || '').match(/Link:\s*(\S+)/), link = m ? m[1] : '';
-    const n = (is.body || '').split(/Note \(optional\):/)[1];
-    const noteTxt = n && n.trim() ? '<p class="card-excerpt saved-note">✎ ' + esc(n.trim()) + '</p>' : '';
-    const rm = '<a class="saved-rm" href="' + esc(is.html_url) + '" target="_blank" rel="noopener">Remove (close issue)</a>';
-    const hit = byLink[norm(link)], t = hit ? Date.parse(hit.d) || 0 : 0;
-    let h = hit && hit.h;
-    if (!h) h = '<article class="card"><a class="card-link" href="' + esc(link) + '"><span class="card-title">' +
-                esc(is.title.replace(/^🔖\s*/, '')) + '</span></a></article>';
-    return {t, h: h.replace(/<\/article>$/, noteTxt + rm + '</article>')};
-  }).sort((a, b) => b.t - a.t).map(c => c.h);
-  note.textContent = cards.length ? '' : 'Nothing saved yet. Tap 🔖 on any post.';
-  out.innerHTML = cards.join('');
-}).catch(err => { note.textContent = 'Could not load bookmarks (' + err + '). Try again in a minute.'; });
+});
+q.addEventListener('input', show);
+add.addEventListener('submit', ev => {
+  ev.preventDefault();
+  const url = add.url.value.trim(); if (!url) return;
+  add.querySelector('button').disabled = true;
+  inputCall('save', {url, from: 'web'}).then(() => { add.url.value = ''; return load(); })
+    .catch(err => alert('Could not save: ' + err)).finally(() => add.querySelector('button').disabled = false);
+});
+load();
+})();
 </script></main>
 <img class="colorbars bottom" src="https://verdi.github.io/input/assets/colorbar-strip.svg" alt="">
-</div></body></html>
+</div><script>
+(() => {
+const API = 'https://input.michaelverdi.com/api.php', KEY = localStorage.getItem('inputKey');
+const toast = (html, ms = 2200) => { const t = document.createElement('div'); t.className = 'toast'; t.innerHTML = html;
+  document.body.appendChild(t); setTimeout(() => t.remove(), ms); };
+const call = (a, data) => fetch(API + '?a=' + a, {method: 'POST', headers: {'Content-Type': 'application/json', 'X-Input-Key': KEY},
+  body: JSON.stringify(data)}).then(r => r.json().then(j => r.ok ? j : Promise.reject(j.error || r.status)));
+window.inputCall = call;
+document.addEventListener('click', ev => {
+  const b = ev.target.closest('[data-act]'); if (!b) return;
+  ev.preventDefault();
+  if (!KEY) { toast('This browser is not set up. Open your setup link.', 3500); return; }
+  const box = b.closest('[data-i]'), it = JSON.parse(box.dataset.i), act = b.dataset.act;
+  b.disabled = true;
+  if (act === 'save') {
+    call('save', {url: it.link, title: it.title, source: it.source, tags: it.tags, image: it.image, date: it.date, from: 'input'})
+      .then(() => { b.classList.add('done'); toast('Saved ✓ <a href="/input/saved/">See saves</a>'); })
+      .catch(err => { b.disabled = false; toast('Could not save: ' + err, 3500); });
+  } else {
+    call('vote', {dir: act, title: it.title, link: it.link, source: it.source, tags: it.tags})
+      .then(v => {
+        b.classList.add('done'); box.querySelectorAll('[data-act=more],[data-act=less]').forEach(x => x.disabled = true);
+        const f = document.createElement('form'); f.className = 'why';
+        f.innerHTML = '<input placeholder="Why? (optional, press Enter)" aria-label="Why">';
+        box.closest('.card, .head').appendChild(f); f.querySelector('input').focus({preventScroll: true});
+        f.onsubmit = e => { e.preventDefault(); const w = f.querySelector('input').value.trim();
+          if (!w) { f.remove(); return; }
+          call('why', {id: v.id, why: w}).then(() => { f.remove(); toast('Thanks ✓'); }).catch(err => toast('Could not send: ' + err, 3500)); };
+        toast((act === 'more' ? 'More' : 'Less') + ' like this ✓');
+      })
+      .catch(err => { b.disabled = false; toast('Could not send: ' + err, 3500); });
+  }
+});
+})();
+</script></body></html>
