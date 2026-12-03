@@ -1,0 +1,128 @@
+{
+ "at": "2026-12-03T07:14:24.775380-06:00",
+ "notes": "Quiet Thursday. Reddit skipped. Feeds all worked.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "Apple, Anthropic, Google and others urge a fast move to post-quantum encryption",
+   "link": "https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html",
+   "source": "NYT",
+   "why": "Rare joint statement from Apple, OpenAI, Anthropic, Google and Microsoft; Bitcoin dropped on the news. Original statement checked and live at anthropic.com.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03xp-encryption-02-lgtq/03xp-encryption-02-lgtq-mediumSquareAt3X.jpg",
+   "tags": [
+    "tech",
+    "ai",
+    "news"
+   ],
+   "_at": "2026-12-03T07:14:24.775380-06:00"
+  },
+  {
+   "title": "How Jensen Huang Operates as Silicon Valley's Most Powerful Deal Maker",
+   "link": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia.html",
+   "source": "NYT",
+   "why": "Profile ahead of his Senate testimony, as the Nvidia China chip scandal builds.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/02/multimedia/03biz-jensen-salesman-02-khwl/03biz-jensen-salesman-02-khwl-mediumSquareAt3X.jpg",
+   "tags": [
+    "tech",
+    "ai",
+    "us-politics"
+   ],
+   "_at": "2026-12-03T07:14:24.775380-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "Architect Turns a Derelict Workshop Into a Clever Small Home, London 39sqm/420sqft",
+   "link": "https://www.youtube.com/watch?v=gIozVS_3NfY",
+   "source": "Never Too Small",
+   "why": "A workshop turned into a 39 sqm home; classic Never Too Small design ideas.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "small-spaces",
+    "design"
+   ],
+   "_at": "2026-12-03T07:14:24.775380-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Josh Johnson riffs on Jensen Huang's House hearing ('AI visionary and HR nightmare')",
+   "link": "https://www.nytimes.com/2026/12/03/arts/television/josh-johnson-jensen-huang-foreign-affairs.html",
+   "source": "NYT",
+   "why": "The Daily Show's take on the Nvidia hearing.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "comedy",
+    "ai"
+   ],
+   "_at": "2026-12-03T07:14:24.775380-06:00"
+  },
+  {
+   "title": "Eisenkot clears a political snag in his effort to oust Netanyahu",
+   "link": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
+   "source": "NYT",
+   "why": "Israeli opposition moves toward forming a government.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/03/world/03int-israel-goverment-0001/03int-israel-goverment-0001-mediumSquareAt3X-v3.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-03T07:14:24.775380-06:00"
+  },
+  {
+   "title": "Nvidia scandal sharpens the debate on how to counter China in AI",
+   "link": "https://www.nytimes.com/2026/12/03/us/politics/nvidia-china-ai-huang.html",
+   "source": "NYT",
+   "why": "Policy fallout from the chip-smuggling story.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03dc-chips-top-glvm/03dc-chips-top-glvm-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "ai"
+   ],
+   "_at": "2026-12-03T07:14:24.775380-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Supercut.org",
+   "link": "https://supercut.org/",
+   "why": "Andy Baio's archive of 580+ video supercuts, just redesigned. A small, handmade web gem for film and video-art lovers.",
+   "found_via": "Waxy.org refresh posts",
+   "tags": [
+    "indie-web",
+    "film-tv"
+   ],
+   "image": "https://supercut.org/assets/images/generic_supercut_large.png",
+   "_at": "2026-12-03T07:14:24.775380-06:00"
+  },
+  {
+   "name": "Hugh Howey: The Next Anthology",
+   "link": "https://hughhowey.com/the-next-anthology/",
+   "why": "Howey on his plans to release a second short story anthology, with readers weighing in on how he should sell it.",
+   "found_via": "Web search on Hugh Howey",
+   "tags": [
+    "books"
+   ],
+   "image": "https://hughhowey.com/wp-content/uploads/2026/08/81hhcptEseL._SL1500_-681x1024.jpg",
+   "_at": "2026-12-03T07:14:24.775380-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Werwulf: Robert Eggers' new trailer and alternate reality game",
+  "link": "https://collider.com/robert-eggers-werwulf-trailer-aaron-taylor-johnson/",
+  "why": "Eggers' werewolf film (Taylor-Johnson, Dafoe, Lily-Rose Depp) opens Dec 25, with a game that runs over the full moons.",
+  "found_via": "Web search on Eggers trailers",
+  "tags": [
+   "film-tv"
+  ],
+  "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/screenshot-2026-09-26-072354.jpg?w=1600&h=900&fit=crop",
+  "_at": "2026-12-03T07:14:24.775380-06:00"
+ },
+ "skipped": 12
+}
