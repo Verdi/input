@@ -1,0 +1,179 @@
+{
+ "at": "2026-12-04T12:13:24.828610-06:00",
+ "notes": "Friday noon-ish run, light on feed picks. Reddit skipped. Deals and Adam Savage skipped.",
+ "must_see": [
+  {
+   "title": "Judge Allows Closure of Kennedy Center for Trump's Renovation Plan",
+   "link": "https://www.nytimes.com/2026/12/04/arts/kennedy-center-closure-renovation-allowed.html",
+   "source": "NYT > Top Stories",
+   "why": "A court clears the way to close a national arts landmark for a Trump renovation.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04cul-kennedy-closure-bwhk/04cul-kennedy-closure-bwhk-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news",
+    "art"
+   ],
+   "_at": "2026-12-04T12:13:24.828610-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "The Door Problem (Liz England, the original post kottke links to)",
+   "link": "https://lizengland.com/blog/the-door-problem",
+   "source": "kottke.org",
+   "why": "A classic, funny tour of everything a game designer must decide about one door. Good design thinking for any maker. Note: the post is from 2014; kottke is resurfacing it.",
+   "minutes": 8,
+   "image": null,
+   "tags": [
+    "games",
+    "design",
+    "indie-web"
+   ],
+   "_at": "2026-12-04T12:13:24.828610-06:00"
+  },
+  {
+   "title": "How Trump and Kennedy Have Overruled F.D.A. Scientists on Product Safety",
+   "link": "https://www.nytimes.com/2026/12/04/health/fda-trump-kennedy-interference.html",
+   "source": "NYT > Top Stories",
+   "why": "NYT investigation into political overrides of FDA scientists, a big policy story.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/10/07/multimedia/00dc-fda-interefence/00dc-fda-interefence-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "science"
+   ],
+   "_at": "2026-12-04T12:13:24.828610-06:00"
+  },
+  {
+   "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
+   "link": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
+   "source": "The Verge",
+   "why": "Brad Bird's first film in almost a decade is a retro sci-fi noir, a sci-fi title worth knowing before it lands on Netflix Dec 18.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Ray_Gunn_n_01_38_38_00.png?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "film-tv",
+    "art"
+   ],
+   "_at": "2026-12-04T12:13:24.828610-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "D.C. statehood should be at the top of the agenda",
+   "link": "https://www.youtube.com/watch?v=oDZZWxyQ57E",
+   "source": "Takes\u2122 by Jamelle Bouie",
+   "why": "Bouie's argument for statehood, in the week a judge also blocked Trump's arch plan in D.C.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-04T12:13:24.828610-06:00"
+  },
+  {
+   "title": "Could AI Actually Wipe Out Humanity? Here's Why I Don't Think So.",
+   "link": "https://www.youtube.com/watch?v=D5Ozt3W4CI0",
+   "source": "AI News & Strategy Daily | Nate B Jones",
+   "why": "A reasoned take on AI risk from a source you follow, not hype.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "ai"
+   ],
+   "_at": "2026-12-04T12:13:24.828610-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Siding With D.C. and Virginia, Judge Keeps Trump's Triumphal Arch on Hold",
+   "link": "https://www.nytimes.com/2026/12/04/us/politics/trump-arch-injunction.html",
+   "source": "NYT > Top Stories",
+   "why": "Court keeps the arch project paused.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-arch-zjqt/04dc-arch-zjqt-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-04T12:13:24.828610-06:00"
+  },
+  {
+   "title": "Apple Loses Early Appeal Bid in Apple Pay Fees Lawsuit",
+   "link": "https://www.macrumors.com/2026/12/04/apple-loses-early-appeal-in-apple-pay-fees-lawsuit/",
+   "source": "MacRumors",
+   "why": "Legal setback for Apple Pay fees.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2023/11/apple-pay-feature-dynamic-island.jpg",
+   "tags": [
+    "apple",
+    "tech"
+   ],
+   "_at": "2026-12-04T12:13:24.828610-06:00"
+  },
+  {
+   "title": "Jensen Huang's testimony does not compute",
+   "link": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+   "source": "The Verge",
+   "why": "The Verge on the Nvidia chief's testimony to Congress.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/VRG_VST_120426_Site.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "tech",
+    "ai"
+   ],
+   "_at": "2026-12-04T12:13:24.828610-06:00"
+  },
+  {
+   "title": "DoorDash systems were hacked using 'automated AI tools'",
+   "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+   "source": "The Verge",
+   "why": "An AI-driven attack behind a real data breach.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "tech",
+    "ai"
+   ],
+   "_at": "2026-12-04T12:13:24.828610-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Ray Gunn: Brad Bird on CG tactility, noir and Tom Waits (JoBlo interview)",
+   "link": "https://www.joblo.com/ray-gunn-brad-bird-interview/",
+   "why": "Bird on a 30-year passion project: hand-made feel in CG, a sci-fi noir with Tom Waits and a Giacchino jazz score.",
+   "found_via": "Web search on today's Ray Gunn review",
+   "tags": [
+    "film-tv",
+    "music"
+   ],
+   "_at": "2026-12-04T12:13:24.828610-06:00"
+  },
+  {
+   "name": "Phoebe Bridgers, Lost Weekend (The FADER review)",
+   "link": "https://www.thefader.com/2026/08/05/phoebe-bridgers-lost-weekend-album-review",
+   "why": "Her first album since 2020, a full review of the record behind her current tour (ends Dec 12). Not a new release, but a good way in.",
+   "found_via": "Web search on new releases from your most-played artists",
+   "tags": [
+    "music"
+   ],
+   "image": "https://thefader-res.cloudinary.com/private_images/c_limit,w_1024/c_crop,h_533,w_1024,x_0,y_101,f_auto,q_auto:eco/PHOEBE_BRIDGERS_LEAD_PRESS_BY_FRANK_OCKENFELS_ssmswr/PHOEBE_BRIDGERS_LEAD_PRESS_BY_FRANK_OCKENFELS_ssmswr.jpg",
+   "_at": "2026-12-04T12:13:24.828610-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "e-flux Video & Film: Images Across Generations (streaming through Dec 31)",
+  "link": "https://www.e-flux.com/video/online-programs/",
+  "why": "Four programs of artists' moving image from Videobrasil, free to stream this month. Several older series are archived there too.",
+  "found_via": "Web search on free online artist film programs",
+  "tags": [
+   "art",
+   "film-tv"
+  ],
+  "image": "https://www.e-flux.com/elements/_share_video.png",
+  "_at": "2026-12-04T12:13:24.828610-06:00"
+ },
+ "skipped": 18
+}
