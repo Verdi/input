@@ -1,0 +1,176 @@
+{
+ "at": "2026-12-04T17:12:32.729607-06:00",
+ "notes": "Friday evening. Quiet feeds, so a short run plus discoveries. Reddit skipped.",
+ "must_see": [
+  {
+   "title": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
+   "link": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
+   "source": "NYT > Top Stories",
+   "why": "Bolton gets six months in prison. A big moment in the Trump-era prosecutions of his critics.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/03/multimedia/dc-bolton-mjhp/dc-bolton-mjhp-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-04T17:12:32.729607-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies",
+   "link": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
+   "source": "NYT > Top Stories",
+   "why": "China is said to have used AI to break into the CIA, FBI and USDA networks. A real shift in how AI changes cyberattacks.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-china-cyber-kvzh/04dc-china-cyber-kvzh-mediumSquareAt3X.jpg",
+   "tags": [
+    "ai",
+    "world",
+    "tech"
+   ],
+   "_at": "2026-12-04T17:12:32.729607-06:00"
+  },
+  {
+   "title": "Democrats Keep Schumer and Jeffries, Showing the Clout of the Center",
+   "link": "https://www.nytimes.com/2026/12/04/us/politics/democrats-schumer-jeffries-centrism.html",
+   "source": "NYT > Top Stories",
+   "why": "Schumer and Jeffries keep their jobs by wide margins. NYT analysis of where the party's center of gravity really is.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-Democrats-wmcj/04dc-Democrats-wmcj-mediumSquareAt3X-v2.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-04T17:12:32.729607-06:00"
+  },
+  {
+   "title": "Computer History Museum Explores The Origins & Evolution Of XR",
+   "link": "https://www.uploadvr.com/computer-history-museum-explores-the-history-of-xr/",
+   "source": "UploadVR",
+   "why": "A new Computer History Museum exhibit traces XR from early headsets to AI glasses. Runs to March 2027, with demo days Dec 19 and Jan 2.",
+   "minutes": null,
+   "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/CHM-XR-with-Logo.png",
+   "tags": [
+    "vr180",
+    "tech"
+   ],
+   "_at": "2026-12-04T17:12:32.729607-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "Rescuing an Art Restoration Fail",
+   "link": "https://kottke.org/26/12/rescuing-an-art-restoration-fail",
+   "source": "kottke.org",
+   "why": "A 35-minute Baumgartner restoration where a conservator undoes an amateur's overpainting, signature and all. Slow, craft-heavy, satisfying.",
+   "minutes": 35,
+   "image": "https://i.ytimg.com/vi/EWsjGj4MPuA/maxresdefault.jpg",
+   "tags": [
+    "art",
+    "film-tv"
+   ],
+   "_at": "2026-12-04T17:12:32.729607-06:00"
+  },
+  {
+   "title": "Retired Adm. McRaven warns against politicizing America's military",
+   "link": "https://www.youtube.com/watch?v=FT1MeZoaFfQ",
+   "source": "PBS NewsHour",
+   "why": "Retired Adm. McRaven on keeping the military out of politics. A timely, serious interview.",
+   "minutes": null,
+   "image": "https://i3.ytimg.com/vi/FT1MeZoaFfQ/hqdefault.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-04T17:12:32.729607-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Trump Administration Vows to Save John Wayne\u2019s Name in Airport Standoff",
+   "link": "https://www.nytimes.com/2026/12/04/us/politics/john-wayne-airport-trump-administration.html",
+   "source": "NYT > Top Stories",
+   "why": "Trump vows to keep John Wayne's name on the Orange County airport.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-wayne-fmkg/04dc-wayne-fmkg-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-04T17:12:32.729607-06:00"
+  },
+  {
+   "title": "Supreme Court Allows Execution of Fort Hood Shooter, Nidal Malik Hasan",
+   "link": "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html",
+   "source": "NYT > Top Stories",
+   "why": "Supreme Court lets the Fort Hood shooter's execution go ahead.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/03/multimedia/00dc-scotus-hasan-tbmz/00dc-scotus-hasan-tbmz-mediumSquareAt3X.jpg",
+   "tags": [
+    "news"
+   ],
+   "_at": "2026-12-04T17:12:32.729607-06:00"
+  },
+  {
+   "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+   "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+   "source": "The Verge",
+   "why": "TSMC breaks ground on its fifth Arizona plant with Trump present.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "tech",
+    "news"
+   ],
+   "_at": "2026-12-04T17:12:32.729607-06:00"
+  },
+  {
+   "title": "Jensen Huang\u2019s Testimony Reveals Blind Spot on China",
+   "link": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html",
+   "source": "NYT > Top Stories",
+   "why": "Jensen Huang's Senate testimony showed a blind spot about China.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-HUANG-ASSESS-pgzf/04dc-HUANG-ASSESS-pgzf-mediumSquareAt3X.jpg",
+   "tags": [
+    "tech",
+    "us-politics"
+   ],
+   "_at": "2026-12-04T17:12:32.729607-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Art d'Ecco: Scheele's Green",
+   "link": "https://www.thelineofbestfit.com/news/art-decco-readies-new-lp-scheeles-green",
+   "why": "Glam, Bowie-lineage art rock from Vancouver. The new album's 7-minute single 'The Death of Indie' has a video mocking tech oligarchs.",
+   "found_via": "Web search on art-pop albums",
+   "tags": [
+    "music"
+   ],
+   "image": "https://cdn.craft.cloud/3747bbfe-07db-499d-aa3d-b239ba21c062/assets/images/Scheeles-Green-LP-artwork-scaled.jpg?fit=cover&format=webp&quality=100&width=1200&s=ak0KKlZM6xIX_KPzFiny_qql7FrZAjla5R6EYsY3d7Y",
+   "_at": "2026-12-04T17:12:32.729607-06:00"
+  },
+  {
+   "name": "Baumgartner Restoration (Colossal feature)",
+   "link": "https://www.thisiscolossal.com/2025/12/baumgartner-restoration-portrait-painting-video/",
+   "why": "Colossal's write-up of Julian Baumgartner's work. Chicago's oldest conservation studio, with a huge archive of long restoration videos.",
+   "found_via": "kottke.org post today",
+   "tags": [
+    "art"
+   ],
+   "image": "https://www.thisiscolossal.com/wp-content/uploads/2025/12/baumgartner-2-960x540.gif",
+   "_at": "2026-12-04T17:12:32.729607-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Charlotte Adig\u00e9ry & Bolis Pupul: From Healer To Dealer",
+  "link": "https://stereogum.com/2516425/charlotte-adigery-bolis-pupul-announce-new-album-mainland-madinina-hear-from-healer-to-dealer/music",
+  "why": "Belgian art-pop duo with an 8-minute jittery dance single from an album due Feb 5. Think LCD Soundsystem meets Cate Le Bon-style strangeness.",
+  "found_via": "Web search on art-pop albums",
+  "tags": [
+   "music"
+  ],
+  "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/11/Charlotte.jpg",
+  "_at": "2026-12-04T17:12:32.729607-06:00"
+ },
+ "skipped": 16
+}
