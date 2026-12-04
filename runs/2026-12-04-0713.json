@@ -1,0 +1,179 @@
+{
+ "at": "2026-12-04T07:13:15.435203-06:00",
+ "notes": "Fairly quiet Friday. Reddit paused. The Verge and NYT pages could not be opened to check, so only feed items are used from them.",
+ "must_see": [
+  {
+   "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+   "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
+   "source": "NYT",
+   "why": "Explosion at Sarov, Russia's main nuclear weapons lab. Biggest world story today.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-04T07:13:15.435203-06:00"
+  },
+  {
+   "title": "Trump\u2019s Super PAC Spent Nearly All Its Cash, $471 Million, on Midterm Losses",
+   "link": "https://www.nytimes.com/2026/12/03/us/politics/trump-maga-inc-midterm-elections-republican-party.html",
+   "source": "NYT",
+   "why": "The money story behind the midterm results: huge spending, little to show.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04pol-trump-cash-fwgp/04pol-trump-cash-fwgp-mediumSquareAt3X-v2.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-04T07:13:15.435203-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "What France\u2019s Current Political Moment Shares With Its Fascist Past",
+   "link": "https://www.nytimes.com/2026/12/04/magazine/vichy-france-national-rally.html",
+   "source": "NYT Magazine",
+   "why": "Long-form historical analysis of the National Rally and Vichy, the kind of smart political essay he likes.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/13/magazine/13mag-context-PROMO/13mag-context-PROMO-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "us-politics"
+   ],
+   "_at": "2026-12-04T07:13:15.435203-06:00"
+  },
+  {
+   "title": "Apple and Amazon Want to Help Us Remember Everything. Is This a Good Idea?",
+   "link": "https://www.nytimes.com/2026/12/04/technology/personaltech/apple-watch-amazon-bee-recorded-conversations.html",
+   "source": "NYT",
+   "why": "Wearables that record your conversations: a real product and privacy question that touches Apple.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "tech",
+    "apple"
+   ],
+   "_at": "2026-12-04T07:13:15.435203-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "Robert Greene Taught Us Power, Seduction, & War. Now He\u2019s Onto the Sublime",
+   "link": "https://www.youtube.com/watch?v=OphVPcseXh8",
+   "source": "The Daily Show",
+   "why": "Long interview with a well-known author about his new book on awe and art.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "books",
+    "comedy"
+   ],
+   "_at": "2026-12-04T07:13:15.435203-06:00"
+  },
+  {
+   "title": "Three Page Challenge! (featuring Hacks showrunners)",
+   "link": "https://www.youtube.com/watch?v=oCSHiFDBqRM",
+   "source": "Scriptnotes",
+   "why": "The Hacks showrunners critique script pages live: a craft look at how a top TV comedy is written.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "film-tv",
+    "comedy"
+   ],
+   "_at": "2026-12-04T07:13:15.435203-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Ronny Chieng Cheers Jensen Huang for Repping the Culture",
+   "link": "https://www.nytimes.com/2026/12/04/arts/television/late-night-jensen-huang-affair.html",
+   "source": "NYT",
+   "why": "Late night jumps on the Nvidia CEO story.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "comedy",
+    "tech"
+   ],
+   "_at": "2026-12-04T07:13:15.435203-06:00"
+  },
+  {
+   "title": "Nvidia\u2019s Future Is One of Unrelenting Scrutiny",
+   "link": "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html",
+   "source": "NYT",
+   "why": "Where Nvidia and its CEO stand after the week's news.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/03/multimedia/00biz-nvidia-future-1-tcgb/00biz-nvidia-future-1-tcgb-mediumSquareAt3X-v2.jpg",
+   "tags": [
+    "tech",
+    "ai"
+   ],
+   "_at": "2026-12-04T07:13:15.435203-06:00"
+  },
+  {
+   "title": "iPhone 18 Delays Linked to Memory Costs and Ternus Decisions",
+   "link": "https://www.macrumors.com/2026/12/04/iphone-18-delays-memory-costs-ternus-decisions/",
+   "source": "MacRumors",
+   "why": "Possible schedule slip for the next iPhone.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2025/09/iphone-17-ceramic-shield.jpg",
+   "tags": [
+    "apple"
+   ],
+   "_at": "2026-12-04T07:13:15.435203-06:00"
+  },
+  {
+   "title": "The House Of Da Vinci VR: The Apprentice's Path Coming To Quest, PC VR & PlayStation VR2",
+   "link": "https://www.uploadvr.com/the-house-of-da-vinci-vr-the-apprentices-path-coming-to-quest-pc-vr-playstation-vr2/",
+   "source": "UploadVR",
+   "why": "New entry in a well-regarded art-history VR series.",
+   "minutes": null,
+   "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/house-of-da-vinci-sequel-header.png",
+   "tags": [
+    "games",
+    "art"
+   ],
+   "_at": "2026-12-04T07:13:15.435203-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Pollstar: Phoebe Bridgers delivers memories on The Lost Tour",
+   "link": "https://news.pollstar.com/2026/11/02/phoebe-bridgers-delivers-memories-on-the-lost-tour-live-review/",
+   "why": "A full live review of her phone-free Lost Tour (UFO-themed staging, a surprise Billie Eilish duet). Lost Weekend came out in August, so this is not new, but it is the most detailed account of the show.",
+   "found_via": "Web search on Phoebe Bridgers",
+   "tags": [
+    "music"
+   ],
+   "image": "https://static.pollstar.com/wp-content/uploads/2026/11/PhoebeBridgers_LA1_1.jpg",
+   "_at": "2026-12-04T07:13:15.435203-06:00"
+  },
+  {
+   "name": "DOSENMUTTER: filming inside a giant coffee can with Gaussian splats",
+   "link": "https://blog.siggraph.org/2026/07/gaussian-splatting-in-virtual-production-how-we-put-a-human-sized-can-into-a-childhood-bedroom.html/",
+   "why": "Film students built a giant-world set from splats, a rotating set and an LED wall. A hands-on look at the new volumetric tools, next to what The Verge covers today. The article is the only thing to view; the film itself is not linked.",
+   "found_via": "Web search on Gaussian splat filmmaking",
+   "tags": [
+    "filmmaking",
+    "art"
+   ],
+   "image": "https://blog.siggraph.org/wp-content/uploads/2026/07/Animationsinstitut3.png",
+   "_at": "2026-12-04T07:13:15.435203-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "The EPA is quietly killing its web archive",
+  "link": "https://grist.org/accountability/the-epa-is-quietly-killing-its-web-archive/",
+  "why": "Tens of thousands of environmental documents are set to vanish at the end of 2026. A web-preservation story for someone who cares about the open web.",
+  "found_via": "Web search on online archives",
+  "tags": [
+   "indie-web",
+   "science"
+  ],
+  "image": "https://grist.org/wp-content/uploads/2026/10/EPAwebsite.jpg",
+  "_at": "2026-12-04T07:13:15.435203-06:00"
+ },
+ "skipped": 18
+}
