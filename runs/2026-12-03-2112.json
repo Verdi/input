@@ -1,0 +1,150 @@
+{
+ "at": "2026-12-03T21:12:53.800824-06:00",
+ "notes": "Quiet evening, mostly follow-ups to the Nvidia hearing. Reddit skipped. Music search found nothing verifiable.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "AI and the Necessary Pain of Creation",
+   "link": "https://kottke.org/26/12/ai-and-the-necessary-pain-of-creation",
+   "source": "kottke.org",
+   "why": "Kurzgesagt answers the AI look-alike channels copying their style, and argues the struggle is how creators get good.",
+   "minutes": null,
+   "image": "https://i.ytimg.com/vi/_Jm620Z6wyo/maxresdefault.jpg",
+   "tags": [
+    "ai",
+    "science"
+   ],
+   "_at": "2026-12-03T21:12:53.800824-06:00"
+  },
+  {
+   "title": "Silicon Valley, is this your king?",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+   "source": "The Verge",
+   "why": "The sharpest take on how badly the Huang hearing went for the AI industry's favorite genius.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194812.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "ai",
+    "tech"
+   ],
+   "_at": "2026-12-03T21:12:53.800824-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "Jensen Huang Gets Roasted on Capitol Hill & Nvidia Needs an HR Department",
+   "link": "https://www.youtube.com/watch?v=0hPeVoH_GKU",
+   "source": "The Daily Show",
+   "why": "The comedy take on the hearing everyone is talking about.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "comedy",
+    "ai"
+   ],
+   "_at": "2026-12-03T21:12:53.800824-06:00"
+  },
+  {
+   "title": "The Europa Concept (Full Documentary)",
+   "link": "https://www.youtube.com/watch?v=Lbnb_HZP9io",
+   "source": "NASA",
+   "why": "Full NASA documentary on how Europa Clipper will look for conditions for life under the ice.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "science"
+   ],
+   "_at": "2026-12-03T21:12:53.800824-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Democrats Reach 260 House Seats as Jake Johnson Wins Minnesota Recount",
+   "link": "https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html",
+   "source": "NYT",
+   "why": "Final House math after the recount.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/11/25/multimedia/00pol-dems-house-260-gbmz/00pol-dems-house-260-gbmz-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-03T21:12:53.800824-06:00"
+  },
+  {
+   "title": "After U.S. Arrests Russian Journalist, Moscow Warns of Payback",
+   "link": "https://www.nytimes.com/2026/12/03/us/politics/russian-journalist-arrest-payback.html",
+   "source": "NYT",
+   "why": "A new US-Russia escalation.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03dc-russia-arrest-vwhb/03dc-russia-arrest-vwhb-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-03T21:12:53.800824-06:00"
+  },
+  {
+   "title": "In Kyiv's Cultural Heart, Shattered Windows and Broken Lives",
+   "link": "https://www.nytimes.com/2026/12/03/arts/music/kyiv-ukraine-russia-airstrikes-opera-house.html",
+   "source": "NYT",
+   "why": "Airstrikes hit Kyiv's opera house district.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03cul-ukraine-opera-mvpw/03cul-ukraine-opera-mvpw-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "art"
+   ],
+   "_at": "2026-12-03T21:12:53.800824-06:00"
+  },
+  {
+   "title": "Democrats' 2028 Presidential Primary Has a Wild-Card State",
+   "link": "https://www.nytimes.com/2026/12/03/us/politics/new-hampshire-democratic-2028-primary-election.html",
+   "source": "NYT",
+   "why": "New Hampshire may scramble the 2028 calendar.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03pol-onpolitics01-photo-jkwf/03pol-onpolitics01-photo-jkwf-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-03T21:12:53.800824-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Public Reason (Zack Beauchamp)",
+   "link": "https://www.public-reason.com/p/the-new-consensus-about-trump-and",
+   "why": "Beauchamp argues the post-midterm view that Trump's threat to democracy was overstated is wrong. Smart political analysis in his own newsletter.",
+   "found_via": "kottke.org",
+   "tags": [
+    "us-politics"
+   ],
+   "image": "https://substackcdn.com/image/fetch/$s_!ePXY!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6e4fb173-315b-46a2-a582-f6c7d17c0336_2048x1365.jpeg",
+   "_at": "2026-12-03T21:12:53.800824-06:00"
+  },
+  {
+   "name": "Find My Audio Twin",
+   "link": "https://findmyaudiotwin.com",
+   "why": "A small fan-made site that matches your Spotify Wrapped with a stranger who listens like you.",
+   "found_via": "kottke.org",
+   "tags": [
+    "music",
+    "indie-web"
+   ],
+   "image": "https://findmyaudiotwin.com/og.png?v=2",
+   "_at": "2026-12-03T21:12:53.800824-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "The world's largest wildlife crossing opens over Highway 101",
+  "link": "https://kottke.org/26/12/0050104-the-largest-wildlife-cros",
+  "why": "A huge piece of design and engineering built for mountain lions and lizards. Far from your usual feeds, and it just opened near LA.",
+  "found_via": "kottke.org",
+  "tags": [
+   "design",
+   "science"
+  ],
+  "image": "https://kottke.org/images/unfurls/thumb-50104-6d253939.jpg",
+  "_at": "2026-12-03T21:12:53.800824-06:00"
+ },
+ "skipped": 50
+}
