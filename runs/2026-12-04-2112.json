@@ -1,0 +1,128 @@
+{
+ "at": "2026-12-04T21:12:53.403016-06:00",
+ "notes": "Quiet evening. Huang's Congress week is the story; the rest is light. Reddit skipped.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "Jensen Huang's Week Before Congress Went Terribly",
+   "link": "https://daringfireball.net/linked/2026/12/04/huang-testimony",
+   "source": "Daring Fireball",
+   "why": "Gruber's take: Huang's claim he didn't know about Trump's and Lutnick's Nvidia stakes isn't credible, and Nvidia also missed its filing deadline.",
+   "minutes": null,
+   "image": "https://daringfireball.net/graphics/df-wide-card.png",
+   "tags": [
+    "tech",
+    "us-politics"
+   ],
+   "_at": "2026-12-04T21:12:53.403016-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "Ava DuVernay explores the history and meaning of the 14th Amendment in new film",
+   "link": "https://www.youtube.com/watch?v=8BW3-dwm_ds",
+   "source": "PBS NewsHour",
+   "why": "DuVernay on her new documentary '14th', which hit Netflix today. Reviews praise its scope; critics dislike its AI-animated archival images.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "film-tv",
+    "us-politics"
+   ],
+   "_at": "2026-12-04T21:12:53.403016-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz",
+   "link": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html",
+   "source": "NYT",
+   "why": "",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-pilot-lwcp/04dc-pilot-lwcp-mediumSquareAt3X.jpg",
+   "tags": [
+    "news",
+    "world"
+   ],
+   "_at": "2026-12-04T21:12:53.403016-06:00"
+  },
+  {
+   "title": "Huang's Security Clearance Was Revoked After His Resignation From Nvidia",
+   "link": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-security-clearance-nvidia.html",
+   "source": "NYT",
+   "why": "",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-huang-clearance-vmtz/04dc-huang-clearance-vmtz-mediumSquareAt3X.jpg",
+   "tags": [
+    "tech",
+    "us-politics"
+   ],
+   "_at": "2026-12-04T21:12:53.403016-06:00"
+  },
+  {
+   "title": "Nvidia Lays Out Internal Failures in Communications and Controls",
+   "link": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
+   "source": "NYT",
+   "why": "",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04jensen-huang-nvidia-live-missed-results1-gjpk/04jensen-huang-nvidia-live-missed-results1-gjpk-mediumSquareAt3X.jpg",
+   "tags": [
+    "tech",
+    "news"
+   ],
+   "_at": "2026-12-04T21:12:53.403016-06:00"
+  },
+  {
+   "title": "ICE Agent Shoots a Man in San Antonio, the Police Say",
+   "link": "https://www.nytimes.com/2026/12/04/us/ice-shooting-san-antonio.html",
+   "source": "NYT",
+   "why": "",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04nat-ICE-sanantonio-sub-glbj/04nat-ICE-sanantonio-sub-glbj-mediumSquareAt3X.jpg",
+   "tags": [
+    "news",
+    "us-politics"
+   ],
+   "_at": "2026-12-04T21:12:53.403016-06:00"
+  },
+  {
+   "title": "John Bolton sentenced to 6 months for mishandling classified information",
+   "link": "https://www.youtube.com/watch?v=FH3pLXrcG_c",
+   "source": "PBS NewsHour",
+   "why": "",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "news",
+    "us-politics"
+   ],
+   "_at": "2026-12-04T21:12:53.403016-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "SOAK: decembers",
+   "link": "https://www.clashmusic.com/news/soak-announces-new-album-decembers",
+   "why": "Fourth album, out today on Rough Trade, written while an autoimmune illness kept Bridie Monds-Watson from singing. Intimate indie songwriting in the Julia Jacklin / Phoebe Bridgers vein.",
+   "found_via": "Web search on new indie albums",
+   "tags": [
+    "music"
+   ],
+   "image": "https://www.clashmusic.com/wp-content/uploads/2026/09/000004490013-scaled.jpg",
+   "_at": "2026-12-04T21:12:53.403016-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Sony Future Filmmaker Awards: Immersive category",
+  "link": "https://www.sonyfuturefilmmakerawards.com/news/3-immersive-live-action-films-you-should-watch",
+  "why": "Three live-action immersive films to watch, from a competition that takes VR180 shorts of 5 to 20 minutes. Entries close Dec 15 if you want to enter. (Article is from September, but the films are still worth a look.)",
+  "found_via": "Web search on new VR180 shorts",
+  "tags": [
+   "vr180",
+   "filmmaking"
+  ],
+  "image": "https://www.sonyfuturefilmmakerawards.com/sites/default/files/styles/social_share/public/2026-09/Watchlist%20-%20Immersive%20Live%20Actio-5.png?itok=JJrEe5Sq",
+  "_at": "2026-12-04T21:12:53.403016-06:00"
+ },
+ "skipped": 9
+}
