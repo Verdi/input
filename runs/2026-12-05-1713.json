@@ -1,0 +1,101 @@
+{
+ "at": "2026-12-05T17:13:12.134920-06:00",
+ "notes": "Quiet Saturday evening. Few new feed items; votes sync failed. Reddit skipped.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "Artists and publishers pull work from Pioneer Works after Palantir holiday party",
+   "link": "https://hyperallergic.com/artists-withdraw-work-from-pioneer-works-in-protest-of-palantir-party/",
+   "source": "Hyperallergic (via The Verge)",
+   "why": "A Brooklyn art venue hosted Palantir without telling its resident artists, and they walked. The Verge covers it; this is the art-world report with more detail.",
+   "minutes": null,
+   "image": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/size/w1200/2026/12/Photo-Dec-04-2026--12-15-38-AM--1---1-.jpg",
+   "tags": [
+    "art",
+    "tech"
+   ],
+   "_at": "2026-12-05T17:13:12.134920-06:00"
+  },
+  {
+   "title": "OpenAI and Anthropic found 'weaknesses' in internet cryptography",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "source": "The Verge",
+   "why": "Two rival AI labs jointly disclosed flaws in the math underneath internet security, and told the US government first. A real shift, not hype.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "ai",
+    "tech"
+   ],
+   "_at": "2026-12-05T17:13:12.134920-06:00"
+  }
+ ],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "Nidal Hasan, Fort Hood shooter, is executed by firing squad",
+   "link": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
+   "source": "NYT",
+   "why": "The first military execution in decades, carried out at Fort Hood.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-hasan-HFO-topart-01-cjlz/05dc-hasan-HFO-topart-01-cjlz-mediumSquareAt3X.jpg",
+   "tags": [
+    "news",
+    "us-politics"
+   ],
+   "_at": "2026-12-05T17:13:12.134920-06:00"
+  },
+  {
+   "title": "Luigi Mangione asks for 25-year sentence, says he is 'not a hero'",
+   "link": "https://www.nytimes.com/2026/12/05/nyregion/luigi-mangione-sentence-unitedhealthcare-ceo-killing.html",
+   "source": "NYT",
+   "why": "His lawyers' sentencing filing in the UnitedHealthcare CEO killing.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05met-mangione-memo-topart-01-fjwb/05met-mangione-memo-topart-01-fjwb-mediumSquareAt3X.jpg",
+   "tags": [
+    "news",
+    "us-politics"
+   ],
+   "_at": "2026-12-05T17:13:12.134920-06:00"
+  },
+  {
+   "title": "Fortnite launches 'Fortnite Infinite' with a new way to play",
+   "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+   "source": "The Verge",
+   "why": "Epic's big reboot: winners carry their loadout into a new live match.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_67633.png?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "games"
+   ],
+   "_at": "2026-12-05T17:13:12.134920-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Voices of VR #1788: Venice Immersive 2026, 10th anniversary selection",
+   "link": "https://voicesofvr.com/?p=17385",
+   "why": "A podcast tour of this year's Venice Immersive program from its two curators. Good way to learn which immersive works to track down.",
+   "found_via": "Web search on Venice Immersive 2026",
+   "tags": [
+    "vr180",
+    "art"
+   ],
+   "image": "https://voicesofvr.com/wp-content/uploads/2026/08/Venice-Immersive-2026-1280x720.jpg",
+   "_at": "2026-12-05T17:13:12.134920-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "The Public Domain Review: Film collection",
+  "link": "https://publicdomainreview.org/collections/film/",
+  "why": "Free early cinema (Nanook of the North, A Corner in Wheat, Coney Island at Night) with essays. Old film as found art.",
+  "found_via": "Web search on public domain film essays",
+  "tags": [
+   "film-tv",
+   "art"
+  ],
+  "image": "https://publicdomainreview.org/static/pdr-circles-66b0b7b42092975f0d5502ab646d9fa8.png",
+  "_at": "2026-12-05T17:13:12.134920-06:00"
+ },
+ "skipped": 6
+}
