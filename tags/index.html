@@ -72,8 +72,8 @@ font-family:var(--mono);font-weight:700;font-size:16px;text-transform:uppercase}
 .why{display:flex;gap:6px;margin-top:8px}.why input{flex:1;min-width:0;padding:5px 8px;background:transparent;color:inherit;border:1.5px solid currentColor;font:13px var(--mono)}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:9;padding:10px 16px;background:#f2f2f2;color:#090909;font:700 13px var(--mono);text-transform:uppercase}
 .toast a{color:inherit}
-.saved-tools{display:flex;flex-wrap:wrap;gap:8px;margin:32px 0 0}.saved-tools .chip{cursor:pointer;background:none;color:inherit}
-.saved-tools .chip[aria-pressed=true]{background:var(--ink,#f2f2f2);color:var(--page,#090909)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:32px 0 0}.filters .chip{cursor:pointer;background:none;color:inherit}
+.filters .chip[aria-pressed=true]{background:var(--ink,#f2f2f2);color:var(--page,#090909)}
 .saved-add{display:flex;gap:8px;margin-top:20px;max-width:640px}.saved-add input{flex:1;min-width:0;padding:9px 12px;background:transparent;color:inherit;border:1.5px solid currentColor;font:14px var(--mono)}
 .saved-add button,.saved-act{padding:0 14px;background:none;color:inherit;border:1.5px solid currentColor;font:700 12px var(--mono);text-transform:uppercase;cursor:pointer}
 .saved-act{padding:3px 8px;font-size:11px}
@@ -93,7 +93,7 @@ font-family:var(--mono);font-weight:700;font-size:16px;text-transform:uppercase}
 .tag-cloud .count{font-family:var(--mono);font-size:12px}
 .empty{margin-top:40px;font-family:var(--mono);font-size:14px;text-transform:uppercase}
 @media (max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:560px){.cards,.heads{grid-template-columns:1fr}.head-link{grid-template-columns:96px 1fr}.page-title{font-size:36px}
+@media (max-width:560px){.cards,.heads{grid-template-columns:minmax(0,1fr)}.head-link{grid-template-columns:96px 1fr}.page-title{font-size:36px}
 .cards:not(.must) .card.has-img .card-link{display:grid;grid-template-columns:128px 1fr;gap:14px}
 .cards:not(.must) .card.has-img .card-img{margin:0}.cards:not(.must) .card .card-img.ph span{font-size:36px}.site-header{font-size:13px}.search input{width:100%}.search{width:100%}}
 </style></head><body>
@@ -101,7 +101,96 @@ font-family:var(--mono);font-weight:700;font-size:16px;text-transform:uppercase}
 <div class="sheet">
 <img class="colorbars" src="https://verdi.github.io/input/assets/colorbar-strip.svg" alt="">
 <nav class="site-nav" aria-label="Site"><a class="btn" href="/input/">Latest</a><a class="btn" href="/input/tags/" aria-current="page">Tags</a><a class="btn" href="/input/saved/">Saved</a><a class="btn" href="/input/search/">Search</a></nav>
-<main class="page"><div class="top"><h1 class="page-title">Tags</h1><form class="search" action="/input/search/" role="search"><input type="search" name="q" value="" placeholder="Search everything" aria-label="Search everything" autocomplete="off"></form></div><div class="tag-cloud"><a class="btn" href="/input/tags/us-politics/">US politics <span class="count">95</span></a><a class="btn" href="/input/tags/news/">News <span class="count">92</span></a><a class="btn" href="/input/tags/tech/">Tech <span class="count">72</span></a><a class="btn" href="/input/tags/ai/">AI <span class="count">71</span></a><a class="btn" href="/input/tags/art/">Art <span class="count">58</span></a><a class="btn" href="/input/tags/film-tv/">Film &amp; TV <span class="count">54</span></a><a class="btn" href="/input/tags/world/">World <span class="count">45</span></a><a class="btn" href="/input/tags/indie-web/">Indie web <span class="count">42</span></a><a class="btn" href="/input/tags/music/">Music <span class="count">41</span></a><a class="btn" href="/input/tags/apple/">Apple <span class="count">31</span></a><a class="btn" href="/input/tags/design/">Design <span class="count">26</span></a><a class="btn" href="/input/tags/science/">Science &amp; space <span class="count">26</span></a><a class="btn" href="/input/tags/vr180/">VR180 &amp; spatial <span class="count">25</span></a><a class="btn" href="/input/tags/books/">Books <span class="count">21</span></a><a class="btn" href="/input/tags/games/">Games <span class="count">21</span></a><a class="btn" href="/input/tags/filmmaking/">Filmmaking <span class="count">14</span></a><a class="btn" href="/input/tags/comedy/">Comedy <span class="count">14</span></a><a class="btn" href="/input/tags/small-spaces/">Small spaces <span class="count">11</span></a><a class="btn" href="/input/tags/cameras/">Cameras <span class="count">3</span></a></div></main>
+<main class="page"><div class="top"><div><h1 class="page-title">Tags</h1><p class="run-date" id="note">Loading…</p></div><form class="search" action="/input/search/" role="search"><input type="search" name="q" value="" placeholder="Search everything" aria-label="Search everything" autocomplete="off"></form></div><div class="tag-cloud" id="cloud"></div><div class="filters" id="kinds"></div><div class="cards" id="results" style="margin-top:40px"></div><script>
+(() => {
+const API = 'https://input.michaelverdi.com/api.php', BASE = '/input/', KEY = localStorage.getItem('inputKey');
+const ICONS = {"news": "📰", "us-politics": "🏛️", "world": "🌍", "apple": "🍎", "ai": "🤖", "tech": "💻", "indie-web": "🌐", "design": "📐", "film-tv": "🎬", "books": "📚", "art": "🎨", "music": "🎵", "vr180": "🥽", "filmmaking": "🎥", "cameras": "📷", "games": "🎮", "science": "🔭", "small-spaces": "🏠", "comedy": "😂"}, LABELS = {"news": "News", "us-politics": "US politics", "world": "World", "apple": "Apple", "ai": "AI", "tech": "Tech", "indie-web": "Indie web", "design": "Design", "film-tv": "Film & TV", "books": "Books", "art": "Art", "music": "Music", "vr180": "VR180 & spatial", "filmmaking": "Filmmaking", "cameras": "Cameras", "games": "Games", "science": "Science & space", "small-spaces": "Small spaces", "comedy": "Comedy"};
+const esc = s => String(s || '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt = d => { const t = new Date(d); return isNaN(t) ? '' : t.toLocaleDateString('en-US', {month: 'short', day: 'numeric', year: t.getFullYear() === new Date().getFullYear() ? undefined : 'numeric'}); };
+const norm = u => String(u || '').replace(/#.*$/, '').replace(/^http:/, 'https:').replace(/\/+$/, '').toLowerCase();
+const label = t => LABELS[t] || String(t).replace(/-/g, ' ');
+const tagHref = t => BASE + 'tags/?t=' + encodeURIComponent(t);
+const byId = {};
+function saveCard(x) {
+  byId[x.id] = x;
+  const ico = (ICONS[(x.tags || []).find(t => ICONS[t])] || '🔖');
+  const img = x.image ? '<span class="card-img" data-ph="' + ico + '"><img src="' + esc(x.image) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var p=this.parentNode;p.classList.add(\'ph\');p.innerHTML=\'<span>\'+p.dataset.ph+\'</span>\'"></span>'
+                      : '<span class="card-img ph" aria-hidden="true"><span>' + ico + '</span></span>';
+  const when = fmt(x.date || x.saved), src = x.source ? ' · ' + esc(x.source) : '';
+  const text = x.note ? '✎ ' + esc(x.note) : esc(x.excerpt || '');
+  const chips = (x.tags || []).map(t => '<a class="chip" href="' + tagHref(t) + '">' + esc(label(t)) + '</a>').join('');
+  return '<article class="card has-img" data-save="' + esc(x.id) + '"><a class="card-link" href="' + esc(x.url) + '">' + img +
+    '<span class="card-text"><span class="card-date">🔖 ' + when + src + '</span><span class="card-title">' + esc(x.title) + '</span>' +
+    '<span class="card-excerpt">' + text + '</span></span></a>' +
+    '<div class="card-foot"><div class="chips">' + chips + '</div><div class="votes">' +
+    '<button type="button" class="saved-act" data-edit="' + esc(x.id) + '">Edit</button>' +
+    '<button type="button" class="saved-act" data-rm="' + esc(x.id) + '">Remove</button></div></div></article>';
+}
+let posts = null, saves = null;
+const Input = window.Input = {
+  KEY, esc, label, tagHref, saveCard,
+  posts: () => posts || (posts = fetch(BASE + 'search.json', {cache: 'no-cache'}).then(r => r.json())),
+  saves: () => !KEY ? Promise.resolve(null) : (saves || (saves = fetch(API + '?a=saves', {headers: {'X-Input-Key': KEY}, cache: 'no-store'})
+    .then(r => r.ok ? r.json() : Promise.reject(r.status)))),
+  reload: () => { saves = null; return Input.saves(); },
+  // Posts and saves in one list, newest first. A post you saved shows once, as your save.
+  all: () => Promise.all([Input.posts(), Input.saves().catch(() => null)]).then(([p, s]) => {
+    const sv = (s || []).map(x => ({kind: 'saved', u: norm(x.url), d: x.date || x.saved, g: x.tags || [], x,
+      t: [x.title, x.note, x.source, x.url, x.excerpt, (x.tags || []).map(label).join(' ')].join(' ').toLowerCase()}));
+    const have = new Set(sv.map(y => y.u));
+    const ps = p.filter(y => !have.has(norm(y.u))).map(y => ({...y, kind: 'post'}));
+    return {list: ps.concat(sv).sort((a, b) => (Date.parse(b.d) || 0) - (Date.parse(a.d) || 0)), hasSaves: s !== null};
+  }),
+  html: y => y.kind === 'saved' ? saveCard(y.x) : y.h,
+  // The All / Posts / Saved buttons. Shown only when this browser can see saves.
+  filters: (box, items, cur, hasSaves, pick) => {
+    if (!hasSaves) { box.innerHTML = ''; return items; }
+    const n = {all: items.length, post: items.filter(y => y.kind === 'post').length, saved: items.filter(y => y.kind === 'saved').length};
+    box.innerHTML = [['all', 'All'], ['post', 'Posts'], ['saved', 'Saved']].map(([k, l]) =>
+      '<button type="button" class="chip" data-kind="' + k + '" aria-pressed="' + (k === cur) + '">' + l + ' ' + n[k] + '</button>').join('');
+    box.onclick = ev => { const b = ev.target.closest('[data-kind]'); if (b) pick(b.dataset.kind); };
+    return cur === 'all' ? items : items.filter(y => y.kind === cur);
+  },
+};
+// Edit and Remove work on every save card, on every page.
+document.addEventListener('click', ev => {
+  const rm = ev.target.closest('[data-rm]');
+  if (rm) { inputCall('unsave', {id: rm.dataset.rm}).then(() => { saves = null; rm.closest('article').remove(); }); return; }
+  const ed = ev.target.closest('[data-edit]');
+  if (ed) {
+    const x = byId[ed.dataset.edit]; if (!x) return;
+    const n = prompt('Note:', x.note || ''); if (n === null) return;
+    const tg = prompt('Tags (commas):', (x.tags || []).join(', ')); if (tg === null) return;
+    inputCall('edit', {id: x.id, note: n, tags: tg}).then(y => { Object.assign(x, y); saves = null; ed.closest('article').outerHTML = saveCard(x); });
+  }
+});
+})();
+</script><script>
+(() => {
+const P = new URLSearchParams(location.search), t = P.get('t');
+const out = document.getElementById('results'), note = document.getElementById('note'), kinds = document.getElementById('kinds');
+const cloud = document.getElementById('cloud'), h1 = document.querySelector('.page-title');
+let kind = P.get('in') || 'all';
+Input.all().then(d => {
+  if (!t) {
+    const n = {}; d.list.forEach(y => y.g.forEach(g => n[g] = (n[g] || 0) + 1));
+    cloud.innerHTML = Object.keys(n).sort((a, b) => n[b] - n[a] || a.localeCompare(b)).map(g =>
+      '<a class="btn" href="' + Input.tagHref(g) + '">' + Input.esc(Input.label(g)) + ' <span class="count">' + n[g] + '</span></a>').join('');
+    note.textContent = Object.keys(n).length + ' tags' + (d.hasSaves ? ' in posts and saves' : '');
+    return;
+  }
+  h1.textContent = Input.label(t); document.title = 'Input · ' + Input.label(t);
+  const items = d.list.filter(y => y.g.includes(t));
+  const show = () => {
+    const shown = Input.filters(kinds, items, kind, d.hasSaves, k => { kind = k;
+      history.replaceState(null, '', '?t=' + encodeURIComponent(t) + (k === 'all' ? '' : '&in=' + k)); show(); });
+    note.innerHTML = shown.length + (shown.length === 1 ? ' item' : ' items') + ' · <a href="' + location.pathname + '">All tags</a>';
+    out.innerHTML = shown.map(Input.html).join('');
+  };
+  show();
+});
+})();
+</script></main>
 <img class="colorbars bottom" src="https://verdi.github.io/input/assets/colorbar-strip.svg" alt="">
 </div><script>
 (() => {
