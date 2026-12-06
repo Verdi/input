@@ -1,0 +1,101 @@
+{
+ "at": "2026-12-06T07:12:46.828435-06:00",
+ "notes": "Quiet Sunday. Reddit paused. One feed (Pyragraph) returned 503. NYT and Verge pages could not be opened by the fetch tool, so NYT picks are from the feed only.",
+ "must_see": [
+  {
+   "title": "Schumer Will Retire in 2028, Ending a Nearly Half-Century Run",
+   "link": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html",
+   "source": "NYT",
+   "why": "Big US politics: the Senate Democratic leader sets his exit date, days after Democrats kept him in place.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06dc-schumer-print1-hvzm/06dc-schumer-print1-hvzm-mediumSquareAt3X-v3.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-06T07:12:46.828435-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "Trump Waived the Pollution Rules at a Texas Plant. It\u2019s Spewing Carcinogens.",
+   "link": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+   "source": "NYT",
+   "why": "Test results show what a presidential waiver of pollution rules does at one Texas chemical plant.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/03/multimedia/2026-eto-results-index/2026-eto-results-index-mediumSquareAt3X-v8.png",
+   "tags": [
+    "us-politics",
+    "science"
+   ],
+   "_at": "2026-12-06T07:12:46.828435-06:00"
+  },
+  {
+   "title": "Court Packing Is a Terrible Idea",
+   "link": "https://www.nytimes.com/2026/12/06/opinion/supreme-court-packing-blumenthal-gorsuch.html",
+   "source": "NYT Opinion",
+   "why": "A sharp argument inside the live Democratic debate over how to answer the Supreme Court.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06French-mbgv/06French-mbgv-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-06T07:12:46.828435-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "What It\u2019s Actually Like Wearing Snap SPECS",
+   "link": "https://www.youtube.com/watch?v=Zjsk8Me-kbc",
+   "source": "Spatial Insider",
+   "why": "A hands-on look at Snap's AR glasses from a spatial-media channel he follows.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "tech",
+    "vr180"
+   ],
+   "_at": "2026-12-06T07:12:46.828435-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Israel\u2019s Eisenkot Pushes to Form a Government as Deadline Looms",
+   "link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
+   "source": "NYT",
+   "why": "Israeli coalition deadline.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-Israel-Deadline-01-tqfp/06int-Israel-Deadline-01-tqfp-mediumSquareAt3X.jpg",
+   "tags": [
+    "world"
+   ],
+   "_at": "2026-12-06T07:12:46.828435-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Mitski on 'Nothing's About to Happen to Me' (The Current interview, March 2026)",
+   "link": "https://www.thecurrent.org/feature/2026/03/03/interview-mitski-talks-nothings-about-to-happen-to-me-cats-being-trapped-in-own-mind",
+   "why": "A full-transcript interview about the album's Victorian 'Tansy House' concept, orchestral and choral arrangements and small tour venues. Not new (March), but a good read if you missed it.",
+   "found_via": "Web search on Mitski",
+   "tags": [
+    "music"
+   ],
+   "image": "https://img.apmcdn.org/727f6d0167f78542e26872c617f5062ad4bcebd6/uncropped/aad72c-20260224-mitski-press-photo-credit-lexi-alley-01-webp2000.webp",
+   "_at": "2026-12-06T07:12:46.828435-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "SFPC: Long Live Weird Websites",
+  "link": "https://sfpc.study/blog/long-live-weird-websites",
+  "why": "The School for Poetic Computation shows six experimental student sites that break commercial web conventions. From March 2026.",
+  "found_via": "Web search on weird personal websites",
+  "tags": [
+   "indie-web",
+   "art"
+  ],
+  "image": "https://sfpc.study/images/sessions/meta.jpg",
+  "_at": "2026-12-06T07:12:46.828435-06:00"
+ },
+ "skipped": 9
+}
