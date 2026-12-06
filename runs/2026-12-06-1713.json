@@ -1,0 +1,127 @@
+{
+ "at": "2026-12-06T17:13:26.879330-06:00",
+ "notes": "Quiet Sunday evening: mostly Schumer fallout. Reddit skipped. Discoveries come from web search.",
+ "must_see": [
+  {
+   "title": "Chuck Schumer Announces Retirement After Recent Criticisms From Democrats",
+   "link": "https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html",
+   "source": "NYT",
+   "why": "The day's big political story, with the progressive criticism of Israel and health care stances that led up to it.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/01/05/multimedia/05politics-schumer-dem-criticism-03-pblk/05politics-schumer-dem-criticism-03-pblk-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-06T17:13:26.879330-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "Winners of the 2026 App Store Awards (Daring Fireball)",
+   "link": "https://daringfireball.net/linked/2026/12/06/winners-of-the-2026-app-store-awards",
+   "source": "Daring Fireball",
+   "why": "Gruber's take: he loves Things and Letterboxd's wins and has shot almost 2,000 photos with Not Boring Camera, the iPhone App of the Year.",
+   "minutes": null,
+   "image": "https://daringfireball.net/graphics/df-wide-card.png",
+   "tags": [
+    "apple",
+    "design"
+   ],
+   "_at": "2026-12-06T17:13:26.879330-06:00"
+  },
+  {
+   "title": "Schumer's Retirement Sharpens a Dilemma for Ocasio-Cortez: Run for Senate or President?",
+   "link": "https://www.nytimes.com/2026/12/06/us/politics/schumer-retirement-ocasio-cortez-senate-president-2028.html",
+   "source": "NYT",
+   "why": "The sharpest look at what Schumer leaving means for 2028 Democratic politics.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06pol-aoc-seat-top-02-fglh/06pol-aoc-seat-top-02-fglh-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-06T17:13:26.879330-06:00"
+  }
+ ],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "U.S. to Buy Delaney Hall Detention Center in Newark, Records Show",
+   "link": "https://www.nytimes.com/2026/12/06/nyregion/newark-nj-delaney-hall-detention-center-sale.html",
+   "source": "NYT",
+   "why": "Federal government makes its immigration detention site in Newark permanent.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06met-delaney-kvlp/06met-delaney-kvlp-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-06T17:13:26.879330-06:00"
+  },
+  {
+   "title": "Trump Posts Renderings of a Transformed Kennedy Center to Truth Social",
+   "link": "https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html",
+   "source": "NYT",
+   "why": "Big architecture and arts story: what he wants the Kennedy Center to look like.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06cul-kencen-images-gbfz/06cul-kencen-images-gbfz-mediumSquareAt3X.jpg",
+   "tags": [
+    "design",
+    "us-politics"
+   ],
+   "_at": "2026-12-06T17:13:26.879330-06:00"
+  },
+  {
+   "title": "For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality",
+   "link": "https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html",
+   "source": "NYT",
+   "why": "Political fallout over the Nvidia chief, at the tech and politics crossover.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06dc-trump-assess-vltw/06dc-trump-assess-vltw-mediumSquareAt3X-v2.jpg",
+   "tags": [
+    "us-politics",
+    "tech"
+   ],
+   "_at": "2026-12-06T17:13:26.879330-06:00"
+  },
+  {
+   "title": "Here are 5 things to know about Gadi Eisenkot",
+   "link": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/here-are-5-things-to-know-about-gadi-eisenkot",
+   "source": "NYT",
+   "why": "Quick explainer on the man leading Israel's possible new government.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/01/multimedia/00israel-blog-who-is-eisenkot-cpmv/00israel-blog-who-is-eisenkot-cpmv-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-06T17:13:26.879330-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Mouchette (Martine Neddam)",
+   "link": "https://mouchette.org/",
+   "why": "A net art classic since 1996: a fictional 13-year-old girl invites you into strange, unsettling interactive pages. The site still runs, in an old-style frameset.",
+   "found_via": "Web search on net art personal sites (weirdnet visual arts directory)",
+   "tags": [
+    "art",
+    "indie-web"
+   ],
+   "_at": "2026-12-06T17:13:26.879330-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "000000book: a database of graffiti tags",
+  "link": "https://000000book.com/",
+  "why": "An open archive of 75,000+ graffiti tags stored as motion data (Graffiti Markup Language), with a player so you can watch each tag being drawn. Part archive, part art.",
+  "found_via": "Web search on net art personal sites (weirdnet visual arts directory)",
+  "tags": [
+   "art",
+   "tech"
+  ],
+  "image": "https://000000book.com/images/social-card.jpg",
+  "_at": "2026-12-06T17:13:26.879330-06:00"
+ },
+ "skipped": 4
+}
