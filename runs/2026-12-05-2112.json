@@ -1,0 +1,100 @@
+{
+ "at": "2026-12-05T21:12:49.695452-06:00",
+ "notes": "Quiet Sunday. Reddit skipped. 1 feed (Pyragraph) was down.",
+ "must_see": [],
+ "read": [],
+ "watch": [
+  {
+   "title": "A Firmware Update Fixed* My DWARFLAB Draco!",
+   "link": "https://www.youtube.com/watch?v=R-IpUDL2SKU",
+   "source": "Cuiv, The Lazy Geek",
+   "why": "Smart-telescope firmware news, the kind of Cuiv video you follow for.",
+   "minutes": [
+    "science",
+    "cameras"
+   ],
+   "image": null,
+   "tags": null,
+   "_at": "2026-12-05T21:12:49.695452-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "China Tested a Space-Based Weapon, U.S. Official Says",
+   "link": "https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html",
+   "source": "NYT",
+   "why": "Major world story on space weapons.",
+   "minutes": [
+    "world",
+    "news"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-china-space-weapon-gftz/05dc-china-space-weapon-gftz-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-05T21:12:49.695452-06:00"
+  },
+  {
+   "title": "The Firing Squad Execution of the Fort Hood Killer",
+   "link": "https://www.nytimes.com/2026/12/05/us/nadil-hasan-execution-how-it-happened.html",
+   "source": "NYT",
+   "why": "The first military execution in decades, a big US story.",
+   "minutes": [
+    "us-politics",
+    "news"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-hasan-HFO-topart-01-cjlz/05dc-hasan-HFO-topart-01-cjlz-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-05T21:12:49.695452-06:00"
+  },
+  {
+   "title": "Casino Executive and Seller of Military Arms Among Trump's Recent Pardon Recipients",
+   "link": "https://www.nytimes.com/2026/12/05/us/politics/trump-pardon-recipients-casino-executive-arms-seller.html",
+   "source": "NYT",
+   "why": "Who got pardoned this week.",
+   "minutes": [
+    "us-politics"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-pardons-topart-01-tzlf/05dc-pardons-topart-01-tzlf-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-05T21:12:49.695452-06:00"
+  },
+  {
+   "title": "Wisconsin G.O.P. Votes Out Chairman After Dismal Midterm Election",
+   "link": "https://www.nytimes.com/2026/12/05/us/politics/wisconsin-republican-party-chairman-midterms.html",
+   "source": "NYT",
+   "why": "Fallout from the midterms.",
+   "minutes": [
+    "us-politics"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05pol-wisconsin-gop-kzhc/05pol-wisconsin-gop-kzhc-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-05T21:12:49.695452-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Images Across Generations: Video Art from the Global South (e-flux)",
+   "link": "https://www.e-flux.com/film/series/6392005/images-across-generations/",
+   "why": "Free online video art program with eight works from the Videobrasil collection, released in weekly pairs through Dec 31. This week's pair is Rita Moreira and Rosana Paulino.",
+   "found_via": "Web search on free video art",
+   "tags": [
+    "art"
+   ],
+   "image": "https://images.e-flux.com/test/fc377e51-cb39-4427-bd55-d0b5e11b4dba?width=1200&height=630",
+   "_at": "2026-12-05T21:12:49.695452-06:00"
+  },
+  {
+   "name": "Dig Archive by Lee Tusman",
+   "link": "https://leetusman.com/projects/dig-archive",
+   "why": "One artist's personal, browsable archive of media art, zines, videos and writing he has collected. A handmade web project, not a directory.",
+   "found_via": "Web search on personal archives and zines",
+   "tags": [
+    "indie-web",
+    "art"
+   ],
+   "image": "https://leetusman.com/assets/img/projects/dig-archive/1.webp",
+   "_at": "2026-12-05T21:12:49.695452-06:00"
+  }
+ ],
+ "wildcard": {},
+ "skipped": 3
+}
