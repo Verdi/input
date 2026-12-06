@@ -1,0 +1,73 @@
+{
+ "at": "2026-12-06T12:13:09.450506-06:00",
+ "notes": "Quiet Sunday afternoon. Few new feed items; Reddit skipped.",
+ "must_see": [],
+ "read": [],
+ "watch": [
+  {
+   "title": "Leopold Aschenbrenner's 2027 Predictions Miss How Companies Actually Change.",
+   "link": "https://www.youtube.com/watch?v=lPizO6OsJv0",
+   "source": "Nate B Jones",
+   "why": "A practical take on why AI adoption inside companies is slower than the 'smarter models fix it' story.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "ai"
+   ],
+   "_at": "2026-12-06T12:13:09.450506-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "GOP lawmakers press Lutnick to answer on Nvidia chip exports to China",
+   "link": "https://www.nytimes.com/2026/12/06/us/politics/howard-lutnick-republicans.html",
+   "source": "NYT",
+   "why": "Republicans, including Sen. Tillis, are now pushing the commerce secretary.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06dc-lutnick-01-tbmc/06dc-lutnick-01-tbmc-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "tech"
+   ],
+   "_at": "2026-12-06T12:13:09.450506-06:00"
+  },
+  {
+   "title": "YouTube will exclude fully AI-made music from payouts and label AI songs",
+   "link": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+   "source": "YouTube blog (via The Verge, paywalled)",
+   "why": "Free primary source: voice-imitation removal tool, AI tracks cut from subscription payouts.",
+   "minutes": null,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/youtube-logo.width-1600.format-webp.max-1440x810.png",
+   "tags": [
+    "tech",
+    "music"
+   ],
+   "_at": "2026-12-06T12:13:09.450506-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Vital Capacities 2026 online exhibition",
+   "link": "https://vitalcapacities.com/exhibition/",
+   "why": "Free online show by Helen Stratford, Mariette Moor and Sophie Hoyle: moving image, sound, drawing and textiles about illness, care and the body. Runs to 31 Jan 2027.",
+   "found_via": "Web search on free online video art",
+   "tags": [
+    "art"
+   ],
+   "_at": "2026-12-06T12:13:09.450506-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "The Pigeon Ring: Venice Immersive 2026 Grand Prize",
+  "link": "https://www.thestar.com.my/news/world/2026/09/13/china039s-short-film-the-pigeon-ring-wins-venice-immersive-grand-prize",
+  "why": "A 35-minute VR work about a childhood in a family home won the top immersive prize out of 30 works. This is the winner report only; no public viewing link found.",
+  "found_via": "Web search on Venice Immersive",
+  "tags": [
+   "vr180",
+   "film-tv"
+  ],
+  "image": "https://cdn.thestar.com.my/Themes/img/newTsol_logo_socmedia.png",
+  "_at": "2026-12-06T12:13:09.450506-06:00"
+ },
+ "skipped": 9
+}
