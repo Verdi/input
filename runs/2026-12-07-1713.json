@@ -1,0 +1,136 @@
+{
+ "at": "2026-12-07T17:13:03.418175-06:00",
+ "notes": "Quiet Monday evening. Reddit skipped. One feed (Pyragraph) returned 503.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "Trump Threatens to Halt Ukraine Aid if Government Shuts Down",
+   "link": "https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine",
+   "source": "NYT",
+   "why": "Funding runs out in days, and Trump is now tying Ukraine aid to the shutdown fight.",
+   "minutes": [
+    "us-politics",
+    "world"
+   ],
+   "image": null,
+   "tags": null,
+   "_at": "2026-12-07T17:13:03.418175-06:00"
+  },
+  {
+   "title": "Housing Is Expensive. Red Tape Makes It Worse. Could A.I. Help?",
+   "link": "https://www.nytimes.com/2026/12/07/business/economy/ai-home-building-permits.html",
+   "source": "NYT",
+   "why": "A concrete, non-hype look at AI doing real work: speeding up building permits.",
+   "minutes": [
+    "ai",
+    "news"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01biz-AIPermit-hqzf/01biz-AIPermit-hqzf-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-07T17:13:03.418175-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "My Wind Instruments Just FAILED Before the Southern Ocean",
+   "link": "https://www.youtube.com/watch?v=hYVzvZ1r3lQ",
+   "source": "Sailing With Phoenix | Oliver",
+   "why": "Oliver is two months into a solo nonstop circumnavigation, and his wind gear just broke before the Southern Ocean.",
+   "minutes": [
+    "small-spaces"
+   ],
+   "image": "https://i1.ytimg.com/vi/hYVzvZ1r3lQ/hqdefault.jpg",
+   "tags": null,
+   "_at": "2026-12-07T17:13:03.418175-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Vance Defends Jensen Huang and Calls on Congress to Strengthen Export Controls",
+   "link": "https://www.nytimes.com/2026/12/07/us/politics/jd-vance-jensen-huang.html",
+   "source": "NYT",
+   "why": "The Nvidia chip export fight continues.",
+   "minutes": [
+    "us-politics",
+    "ai"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07dc-vance-kclp/07dc-vance-kclp-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-07T17:13:03.418175-06:00"
+  },
+  {
+   "title": "Haley Stevens, Democratic Outcast, Plans to Meet With Trump",
+   "link": "https://www.nytimes.com/2026/12/07/us/politics/haley-stevens-trump-meeting.html",
+   "source": "NYT",
+   "why": "A Michigan Democrat the party is angry with is going to the White House.",
+   "minutes": [
+    "us-politics"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/07/us/07pol-stevens-trump/07pol-stevens-trump-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-07T17:13:03.418175-06:00"
+  },
+  {
+   "title": "Key Lawmakers Agree on New Aviation Rules After 2025 Midair Collision",
+   "link": "https://www.nytimes.com/2026/12/07/us/politics/congress-air-safety-deal.html",
+   "source": "NYT",
+   "why": "A bipartisan air safety deal after the 2025 crash.",
+   "minutes": [
+    "news"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-air-safety-mvqg/04dc-air-safety-mvqg-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-07T17:13:03.418175-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "artport: A History of Internet Art (Whitney Museum)",
+   "link": "https://whitney.org/exhibitions/artport-25",
+   "why": "25 years of net art commissions, 100+ works, all viewable online in the browser. The show runs through March 2027.",
+   "found_via": "Web search on net art",
+   "tags": [
+    "art",
+    "indie-web"
+   ],
+   "image": "https://whitneymedia.org/assets/image/833830/26_Artport_Collage_0713.jpg",
+   "_at": "2026-12-07T17:13:03.418175-06:00"
+  },
+  {
+   "name": "Le Random: Generative Art Living Timeline",
+   "link": "https://timeline.lerandom.art/",
+   "why": "An interactive history of generative art from ochre marks in a cave to now, with playable machines. By Peter Bauman.",
+   "found_via": "Web search on generative art",
+   "tags": [
+    "art",
+    "design"
+   ],
+   "image": "https://timeline.lerandom.art/assets/share-living-timeline-2026-10b.jpg",
+   "_at": "2026-12-07T17:13:03.418175-06:00"
+  },
+  {
+   "name": "Dr. Drang: 'Down the Drain' (leancrew.com)",
+   "link": "https://leancrew.com/all-this/2026/12/down-the-drain/",
+   "why": "A long-running personal blog on data graphics and Apple tech. This post praises a beautiful spiral chart from a 1973 economics book. Daring Fireball linked it today.",
+   "found_via": "Daring Fireball",
+   "tags": [
+    "design",
+    "indie-web"
+   ],
+   "image": "https://leancrew.com/all-this/images2026/20261203-Kindleberger%20depression%20spiral.jpg",
+   "_at": "2026-12-07T17:13:03.418175-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Brian Eno on relaunching Opal Records (AP Q&A, from October)",
+  "link": "https://www.clickondetroit.com/entertainment/2026/10/13/qa-brian-eno-on-relaunching-opal-records-music-for-airports-ai-and-palestine/",
+  "why": "Not new (it ran in October). A full interview about reviving his 1988 label, re-releasing two lost albums and a planned 12-album set of functional music.",
+  "found_via": "Web search on Eno",
+  "tags": [
+   "music"
+  ],
+  "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/ARDZMB4HJBAJXHZ7ZJJNPEFEX4.jpg?api_key=clickondetroit_06f87fefb2123598",
+  "_at": "2026-12-07T17:13:03.418175-06:00"
+ },
+ "skipped": 38
+}
