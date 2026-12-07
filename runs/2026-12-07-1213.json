@@ -1,0 +1,148 @@
+{
+ "at": "2026-12-07T12:13:02.090912-06:00",
+ "notes": "Quiet Monday. Feeds mostly deals and rumors, so a short page. One feed failed (Pyragraph 503).",
+ "must_see": [],
+ "read": [
+  {
+   "title": "Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America",
+   "link": "https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html",
+   "source": "NYT",
+   "why": "She is set to chair Senate Banking and plans to dig into AI risk and the Trump administration's finance ties.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07dc-warren-01-lvbc/07dc-warren-01-lvbc-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "ai"
+   ],
+   "_at": "2026-12-07T12:13:02.090912-06:00"
+  },
+  {
+   "title": "Notre-Dame Cathedral's Stained-Glass Windows Are Unveiled",
+   "link": "https://www.nytimes.com/2026/12/07/arts/notre-dame-paris-stained-glass-windows.html",
+   "source": "NYT",
+   "why": "Seven years after the fire, the replacement windows are finally shown, after a tense fight over modern versus 19th-century designs.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07cul-notre-dame-promo-bmzk/07cul-notre-dame-promo-bmzk-mediumSquareAt3X.jpg",
+   "tags": [
+    "art",
+    "design"
+   ],
+   "_at": "2026-12-07T12:13:02.090912-06:00"
+  },
+  {
+   "title": "Apple's SF Symbols App Can Find Icons From Your Sketches",
+   "link": "https://www.macrumors.com/2026/12/07/sf-symbols-can-find-icons-from-sketches/",
+   "source": "MacRumors",
+   "why": "A small but real tool change for anyone designing apps: draw a shape and it finds the matching icon.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/12/draw-sf-symbols.jpg",
+   "tags": [
+    "apple",
+    "design"
+   ],
+   "_at": "2026-12-07T12:13:02.090912-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "Robert Eggers Shares His Werwulf Watchlist",
+   "link": "https://www.youtube.com/watch?v=ubFHK33vOVQ",
+   "source": "Letterboxd",
+   "why": "Eggers lists the films behind Werwulf, from Angst to The Devils to Lost Highway. This is a fresh watchlist, not the old trailer.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "film-tv"
+   ],
+   "_at": "2026-12-07T12:13:02.090912-06:00"
+  },
+  {
+   "title": "A Lifetime Caring for Picasso, Monet, Van Gogh and More",
+   "link": "https://www.youtube.com/watch?v=jhw4BsnShCM",
+   "source": "The Museum of Modern Art",
+   "why": "A conservator looks back on 53 years of hands-on work with the world's best-known paintings.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "art"
+   ],
+   "_at": "2026-12-07T12:13:02.090912-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Trailer for Spider-Man: Beyond the Spider-Verse",
+   "link": "https://kottke.org/26/12/trailer-for-spider-man-beyond-the-spider-verse",
+   "source": "kottke.org",
+   "why": "Third Spider-Verse film, out June 18, 2027.",
+   "minutes": null,
+   "image": "https://i.ytimg.com/vi/uYv-MicAJn8/maxresdefault.jpg",
+   "tags": [
+    "film-tv"
+   ],
+   "_at": "2026-12-07T12:13:02.090912-06:00"
+  },
+  {
+   "title": "'The Odyssey' Leads Golden Globe Nominations",
+   "link": "https://www.nytimes.com/2026/12/07/movies/golden-globes-nominations-odyssey-matt-damon.html",
+   "source": "NYT",
+   "why": "Nolan's film got nine nods.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "film-tv"
+   ],
+   "_at": "2026-12-07T12:13:02.090912-06:00"
+  },
+  {
+   "title": "Hochul Seeks to Raise Taxes on Corporations and the Rich to Help Fund Free Child Care",
+   "link": "https://www.nytimes.com/2026/12/07/nyregion/hochul-corporate-tax-universal-child-care.html",
+   "source": "NYT",
+   "why": "Big New York budget fight starts.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07met-hochul-tax-top-01-tlbk/07met-hochul-tax-top-01-tlbk-mediumSquareAt3X-v2.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-07T12:13:02.090912-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "The Public Domain Review: Soldiers of Misfortune, the Drawings of Urs Graf the Elder",
+   "link": "https://publicdomainreview.org/essay/soldiers-of-misfortune",
+   "why": "Miya Tokumitsu on a 16th-century Swiss artist whose pen drawings of mercenaries and camp life are sharp and darkly funny. The site is a long-running home for odd out-of-copyright art and writing.",
+   "found_via": "Web search on art and indie publications",
+   "tags": [
+    "art"
+   ],
+   "image": "https://pdr-assets.b-cdn.net/essays/soldiers-of-misfortune/urs-graf-thumb.jpg",
+   "_at": "2026-12-07T12:13:02.090912-06:00"
+  },
+  {
+   "name": "The Public Domain Review: Bickering Buildings, a Dialogue Between the Churches of Athens in 1854",
+   "link": "https://publicdomainreview.org/essay/bickering-buildings",
+   "why": "A satirical newspaper piece where church belfries argue over what Greek architecture should be. A strange little window on how a new nation argued about design.",
+   "found_via": "Web search on art and indie publications",
+   "tags": [
+    "design",
+    "art"
+   ],
+   "image": "https://pdr-assets.b-cdn.net/essays/bickering-buildings/athens-churches-thumb.jpg",
+   "_at": "2026-12-07T12:13:02.090912-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Julien Offray de La Mettrie, Man a Machine (1749 edition), Public Domain Review collection",
+  "link": "https://publicdomainreview.org/collection/man-a-machine",
+  "why": "An 18th-century argument that people are machines, scanned in full. A fun old counterpart to today's AI talk.",
+  "found_via": "Public Domain Review front page",
+  "tags": [
+   "books",
+   "ai"
+  ],
+  "image": "https://pdr-assets.b-cdn.net/collections/man-a-machine/mia_SlideScan_006065_thumb.jpg",
+  "_at": "2026-12-07T12:13:02.090912-06:00"
+ },
+ "skipped": 29
+}
