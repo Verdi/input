@@ -1,0 +1,99 @@
+{
+ "at": "2026-12-06T21:13:01.448778-06:00",
+ "notes": "Quiet Sunday night. Reddit skipped. Pyragraph feed was down (503).",
+ "must_see": [],
+ "read": [
+  {
+   "title": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
+   "link": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html",
+   "source": "NYT > Top Stories",
+   "why": "The new Times investigation behind the arch and ballroom projects: settlement money from federal lawsuits is being steered into the president's D.C. building plans.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07dc-tiktok-mgjz/07dc-tiktok-mgjz-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-06T21:13:01.448778-06:00"
+  }
+ ],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "Venezuela's Delcy Rodr\u00edguez Aims to Avoid Confrontation With U.S.",
+   "link": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
+   "source": "NYT > Top Stories",
+   "why": "The interim president tells the Times she wants to avoid a fight with the Trump administration.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-venezuela-delcy-fvtj/06int-venezuela-delcy-fvtj-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-06T21:13:01.448778-06:00"
+  },
+  {
+   "title": "Liang Jiecai's Fatal Beating on Brooklyn Subway Platform Rekindles Passengers' Fears",
+   "link": "https://www.nytimes.com/2026/12/06/nyregion/jacky-liang-jiecai-subway-attack-protest.html",
+   "source": "NYT > Top Stories",
+   "why": "Thousands marched across the Brooklyn Bridge after the killing of a 42-year-old man.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06met-subway-attack-htbk/06met-subway-attack-htbk-mediumSquareAt3X.jpg",
+   "tags": [
+    "news"
+   ],
+   "_at": "2026-12-06T21:13:01.448778-06:00"
+  },
+  {
+   "title": "Craig Federighi Has 'Pushed Back' on 'Fundamentally Rebuilding iOS'",
+   "link": "https://www.macrumors.com/2026/12/06/apple-not-fundamentally-rebuilding-ios/",
+   "source": "MacRumors",
+   "why": "Gurman says Apple's software chief resisted a ground-up iOS rewrite for AI agents; a sign of where Apple's OS strategy is heading.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/12/iOS-27-on-iPhones.jpg",
+   "tags": [
+    "apple",
+    "ai"
+   ],
+   "_at": "2026-12-06T21:13:01.448778-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Hypertext TV",
+   "link": "https://hypertext.tv",
+   "why": "A TV-guide-style front page that sorts handmade web projects into numbered channels (games, art, archives like UbuWeb). A browsable door into the weird, small web.",
+   "found_via": "Web search on handmade web projects",
+   "tags": [
+    "indie-web",
+    "art"
+   ],
+   "image": "https://hypertext.tv/assets/og.png",
+   "_at": "2026-12-06T21:13:01.448778-06:00"
+  },
+  {
+   "name": "CrowdXR: VR180 and spatial video in 8K",
+   "link": "https://crowdxr.com/",
+   "why": "A catalog of VR180 pieces you can actually play now, from studios VRO Films and ZeusXR (e.g. the 13-minute 'We Make Belonging'). Good for seeing how others handle pacing and stitching.",
+   "found_via": "Web search on new VR180 films",
+   "tags": [
+    "vr180",
+    "filmmaking"
+   ],
+   "image": "https://crowdxr.com/og/crowdxr.png",
+   "_at": "2026-12-06T21:13:01.448778-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "NASA's first images from the Roman Space Telescope",
+  "link": "https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/romans-first-images-to-be-revealed/",
+  "why": "The first deep wide-field images from Roman are revealed today at 3:30 pm ET (livestream on nasa.gov/live). The linked page is NASA's announcement; the images post on the Roman site at the same time.",
+  "found_via": "Web search on space image releases this week",
+  "tags": [
+   "science"
+  ],
+  "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/astro/programs/cosmic-origins/images/misc/news-thumbnail.png?w=594&h=516&fit=clip",
+  "_at": "2026-12-06T21:13:01.448778-06:00"
+ },
+ "skipped": 1
+}
