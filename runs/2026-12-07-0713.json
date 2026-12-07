@@ -1,0 +1,137 @@
+{
+ "at": "2026-12-07T07:13:00.843066-06:00",
+ "notes": "Quiet Monday morning. Reddit skipped. One feed (Pyragraph) returned 503.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "New York Times Co. to Buy Letterboxd for $330 Million",
+   "link": "https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html",
+   "source": "NYT",
+   "why": "The Times is buying the film-fan site you may use. It is a big deal for film culture online.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/03/multimedia/LETTERBOXD-nyt-kpgv/LETTERBOXD-nyt-kpgv-mediumSquareAt3X.jpg",
+   "tags": [
+    "film-tv",
+    "tech"
+   ],
+   "_at": "2026-12-07T07:13:00.843066-06:00"
+  },
+  {
+   "title": "Will Ocasio-Cortez Seek Schumer's Seat? Here's Who Else Might Run.",
+   "link": "https://www.nytimes.com/2026/12/07/us/politics/schumer-senate-seat-aoc-potential-candidates.html",
+   "source": "NYT",
+   "why": "The first look at who runs for the open New York Senate seat after Schumer's retirement news.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07pol-schumer-seat-bckw/07pol-schumer-seat-bckw-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-07T07:13:00.843066-06:00"
+  },
+  {
+   "title": "Apple Weighs an App Store for AI Agents, But Is It Thinking Big Enough?",
+   "link": "https://www.macrumors.com/2026/12/07/apple-ai-agent-app-store-considered/",
+   "source": "MacRumors",
+   "why": "A real platform question for app builders: where AI agents fit in Apple's store.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2025/12/Liquid-Glass-App-Store-Feature.jpg",
+   "tags": [
+    "apple",
+    "ai"
+   ],
+   "_at": "2026-12-07T07:13:00.843066-06:00"
+  }
+ ],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "Tesla and SpaceX Abandon Merger Talks",
+   "link": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
+   "source": "NYT",
+   "why": "",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/07/multimedia/biz-tesla-spacex-fmhc/biz-tesla-spacex-fmhc-mediumSquareAt3X.jpg",
+   "tags": [
+    "tech",
+    "news"
+   ],
+   "_at": "2026-12-07T07:13:00.843066-06:00"
+  },
+  {
+   "title": "Eisenkot Faces Battle to Get Israel's New Government Over the Line",
+   "link": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
+   "source": "NYT",
+   "why": "",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/07/multimedia/Israel-Eisenkot-ljkf/Israel-Eisenkot-ljkf-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-07T07:13:00.843066-06:00"
+  },
+  {
+   "title": "Golden Globes 2027 Nominations List: Live Updates",
+   "link": "https://www.nytimes.com/2026/12/07/movies/golden-globes-nominees-2027-list.html",
+   "source": "NYT",
+   "why": "",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/01/10/multimedia/07cul-globes-list/07cul-globes-list-mediumSquareAt3X.jpg",
+   "tags": [
+    "film-tv"
+   ],
+   "_at": "2026-12-07T07:13:00.843066-06:00"
+  },
+  {
+   "title": "Beshear and Pritzker Ignite a Feud, as 2028 Presidential Fights Begin",
+   "link": "https://www.nytimes.com/2026/12/07/us/politics/beshear-pritzker-clash-2028-presidential-race-democrats.html",
+   "source": "NYT",
+   "why": "",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/07/reader-center/07pol-dems-2028-promo/07pol-dems-2028-promo-mediumSquareAt3X.png",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-07T07:13:00.843066-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Rafa\u00ebl Rozendaal",
+   "link": "https://www.newrafael.com/",
+   "why": "An artist who treats the browser as the canvas: his 'Internet' section is a long run of single-page websites you can open and watch, next to shows from LACMA and others. Good if you like weird, beautiful websites made by someone with a real art career.",
+   "found_via": "Web search on artists' personal sites",
+   "tags": [
+    "art",
+    "indie-web"
+   ],
+   "image": "https://www.newrafael.com/content/pages/info/2018-rafael-rozendaal-by-shintaro-maki-1.jpg",
+   "_at": "2026-12-07T07:13:00.843066-06:00"
+  },
+  {
+   "name": "Marginalia Search",
+   "link": "https://marginalia-search.com/",
+   "why": "An open-source search engine that favors non-commercial sites and helps you find old and small personal websites. No tracking, no AI. A good way to wander the small web.",
+   "found_via": "Web search on small web tools",
+   "tags": [
+    "indie-web",
+    "tech"
+   ],
+   "_at": "2026-12-07T07:13:00.843066-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Are.na",
+  "link": "https://www.are.na/about",
+  "why": "A member-supported place to collect images, links and notes in channels. Beloved by artists and designers as a calm, ad-free alternative to Pinterest. Next door to your bookmarking habit.",
+  "found_via": "Web search on small web tools",
+  "tags": [
+   "design",
+   "indie-web"
+  ],
+  "image": "https://www.are.na/og-image.png",
+  "_at": "2026-12-07T07:13:00.843066-06:00"
+ },
+ "skipped": 18
+}
