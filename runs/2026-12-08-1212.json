@@ -1,0 +1,201 @@
+{
+ "at": "2026-12-08T12:12:57.371659-06:00",
+ "notes": "Busy politics/Nvidia day, light on craft. Reddit skipped. 1 feed failed (Pyragraph 503).",
+ "must_see": [
+  {
+   "title": "AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II",
+   "link": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
+   "source": "NYT > Top Stories",
+   "why": "Major world story: first far-right government in Germany since WWII.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-germany-afd-01-vkgj/08int-germany-afd-01-vkgj-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-08T12:12:57.371659-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+   "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+   "source": "NYT > Top Stories",
+   "why": "The Nvidia chip scandal now has criminal charges, which raises the stakes for Washington and the AI industry.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/08/multimedia/dc-justice-fkwm/dc-justice-fkwm-mediumSquareAt3X.jpg",
+   "tags": [
+    "tech",
+    "us-politics",
+    "ai"
+   ],
+   "_at": "2026-12-08T12:12:57.371659-06:00"
+  },
+  {
+   "title": "If This Planet Has Life, It May Be Close Enough to Visit",
+   "link": "https://www.nytimes.com/2026/12/08/science/proxima-b-habitable-exoplanet.html",
+   "source": "NYT > Top Stories",
+   "why": "A bit of wonder: new findings on whether Proxima b could be habitable.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "science"
+   ],
+   "_at": "2026-12-08T12:12:57.371659-06:00"
+  },
+  {
+   "title": "Shhhh! Ze Frank is slowly putting all of his eponymous website back online",
+   "link": "https://kottke.org/26/12/0050114-ze-frank",
+   "source": "kottke.org",
+   "why": "Old-web hero rebuilding his Flash-era toys in HTML. A short, good indie-web item.",
+   "minutes": null,
+   "image": "https://kottke.org/images/unfurls/thumb-new-1796677245-fdad4219.jpg",
+   "tags": [
+    "indie-web",
+    "art"
+   ],
+   "_at": "2026-12-08T12:12:57.371659-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "Add 2D Graphics to Canon VR Video \u2013 Free DaVinci Resolve Preset",
+   "link": "https://www.youtube.com/watch?v=IaJPwB-x4Fw",
+   "source": "Best Seat Immersive",
+   "why": "Directly useful to his Canon R5C plus Resolve VR180 workflow, with a free preset.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "vr180",
+    "filmmaking"
+   ],
+   "_at": "2026-12-08T12:12:57.371659-06:00"
+  },
+  {
+   "title": "Writer David Szalay: Leaving Things Unsaid",
+   "link": "https://www.youtube.com/watch?v=si6zPb1VukE",
+   "source": "Louisiana Channel",
+   "why": "Interview with the Booker-winning novelist, from a channel and kind of conversation he likes.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "books",
+    "art"
+   ],
+   "_at": "2026-12-08T12:12:57.371659-06:00"
+  },
+  {
+   "title": "7 AI Predictions For 2027 (And Why You Can Stop Chasing Every Release)",
+   "link": "https://www.youtube.com/watch?v=CbH_hTv5xfc",
+   "source": "Nate B Jones",
+   "why": "Strategy-level view of where AI is going, not release hype.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "ai"
+   ],
+   "_at": "2026-12-08T12:12:57.371659-06:00"
+  },
+  {
+   "title": "Inside the World's Oldest Christmas Market in VR180 | Dresden Striezelmarkt",
+   "link": "https://www.youtube.com/watch?v=L8nQdqcHENE",
+   "source": "Hugh Hou",
+   "why": "A new seasonal VR180 shoot from a creator he follows, good for seeing how others frame immersive scenes.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "vr180",
+    "filmmaking"
+   ],
+   "_at": "2026-12-08T12:12:57.371659-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
+   "link": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
+   "source": "NYT > Top Stories",
+   "why": "Israeli coalition politics.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-ISRAEL-POLITICS-ltgm/08int-ISRAEL-POLITICS-ltgm-mediumSquareAt3X.jpg",
+   "tags": [
+    "world"
+   ],
+   "_at": "2026-12-08T12:12:57.371659-06:00"
+  },
+  {
+   "title": "Apple Now Sells DIY Repair Parts for More Macs and Magic Accessories",
+   "link": "https://www.macrumors.com/2026/12/08/apple-repair-parts-for-macbook-proled-and-more/",
+   "source": "MacRumors",
+   "why": "Self-service repair expands to new MacBook Pros, iMac and accessories.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/10/MacBook-Pro-PROLED-XDR-Display.jpg",
+   "tags": [
+    "apple"
+   ],
+   "_at": "2026-12-08T12:12:57.371659-06:00"
+  },
+  {
+   "title": "Google's Nano Banana 3 AI image generator can match your custom style",
+   "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+   "source": "The Verge",
+   "why": "Style matching in image generation, of interest to designers.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "ai",
+    "design"
+   ],
+   "_at": "2026-12-08T12:12:57.371659-06:00"
+  },
+  {
+   "title": "NYPD Deploying 100 Officers to Patrol Subway After Deadly Attack",
+   "link": "https://www.nytimes.com/2026/12/08/nyregion/subway-attack-nypd-deploy-patrol.html",
+   "source": "NYT > Top Stories",
+   "why": "New York response to a deadly subway attack.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08met-nypd-subway-bphv/08met-nypd-subway-bphv-mediumSquareAt3X.jpg",
+   "tags": [
+    "news"
+   ],
+   "_at": "2026-12-08T12:12:57.371659-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Edward Sorel",
+   "link": "https://www.edwardsorel.net",
+   "why": "The veteran illustrator behind many New Yorker covers and political cartoons. His site is a full archive of posters, books and murals.",
+   "found_via": "kottke.org",
+   "tags": [
+    "art",
+    "design"
+   ],
+   "_at": "2026-12-08T12:12:57.371659-06:00"
+  },
+  {
+   "name": "Grimdark Magazine: review of The Fires of December",
+   "link": "https://www.grimdarkmagazine.com/review-the-fires-of-december-by-brandon-sanderson/",
+   "why": "Brandon Sanderson's new standalone (out today) is a short, charming Hoid story. This review tells you if it's worth your time.",
+   "found_via": "Web search on new December books",
+   "tags": [
+    "books"
+   ],
+   "image": "https://www.grimdarkmagazine.com/wp-content/uploads/2026/11/The-Fires-of-December-Header-Image.png",
+   "_at": "2026-12-08T12:12:57.371659-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Why Canva hit the brakes on its huge AI rollout",
+  "link": "https://www.creativebloq.com/design/design-software/why-canva-hit-the-brakes-on-its-huge-ai-rollout-and-what-other-brands-can-learn-from-it",
+  "why": "A designer's-eye look at an AI rollout that slowed down, next to today's Canva agent news.",
+  "found_via": "The Verge (outbound link)",
+  "tags": [
+   "design",
+   "ai"
+  ],
+  "image": "https://cdn.mos.cms.futurecdn.net/ssEfigFQsefZWDv82HaDdU-1920-80.jpg",
+  "_at": "2026-12-08T12:12:57.371659-06:00"
+ },
+ "skipped": 24
+}
