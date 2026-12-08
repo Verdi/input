@@ -1,0 +1,152 @@
+{
+ "at": "2026-12-08T17:13:17.863282-06:00",
+ "notes": "Quiet night. Reddit paused. 1 feed (Pyragraph) failed with 503.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "MacOS 27.3's Live Activity Indicator for 'System & App Protection Override'",
+   "link": "https://daringfireball.net/2026/12/macos_27-3_live_activity_protection_override",
+   "source": "Daring Fireball",
+   "why": "Gruber backs the new permission prompts but calls the always-on indicator maddening and half-baked. His full take is on the post.",
+   "minutes": null,
+   "image": "https://daringfireball.net/graphics/df-wide-card.png",
+   "tags": [
+    "apple",
+    "tech",
+    "design"
+   ],
+   "_at": "2026-12-08T17:13:17.863282-06:00"
+  },
+  {
+   "title": "\u201cIsn\u2019t It Amazing How We All Need Joy?\u201d",
+   "link": "https://kottke.org/26/12/isnt-it-amazing-how-we-all-need-joy",
+   "source": "kottke.org",
+   "why": "Maira Kalman's new book Joy, paintings and prose on finding bright moments in dark times. Kottke's best post of the day.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "books",
+    "art"
+   ],
+   "_at": "2026-12-08T17:13:17.863282-06:00"
+  },
+  {
+   "title": "JD Vance and Other 2028 Republican Hopefuls Splinter Over Nvidia Scandal",
+   "link": "https://www.nytimes.com/2026/12/08/us/politics/republican-senators-2028-nvidia.html",
+   "source": "NYT",
+   "why": "The Nvidia story now splits the 2028 Republican field. Follows the Huang hearing from yesterday.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08dc-gop-nvidia-bhjv/08dc-gop-nvidia-bhjv-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-08T17:13:17.863282-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "You Can See Everything | Behind the Score with Composer Ari Balouzian",
+   "link": "https://www.youtube.com/watch?v=J34X0TJA-OU",
+   "source": "A24",
+   "why": "A composer walks through the score of a new A24 film. Film craft and music in one short.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "film-tv",
+    "music"
+   ],
+   "_at": "2026-12-08T17:13:17.863282-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "AOC Made Her High-Stakes Senate Decision After Sharing Her Musings on Social Media",
+   "link": "https://www.nytimes.com/2026/12/08/us/politics/alexandria-ocasio-cortez-senate-decision.html",
+   "source": "NYT",
+   "why": "How the Ocasio-Cortez Senate decision came together.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08pol-aoc-ambivalence-whkg/08pol-aoc-ambivalence-whkg-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-08T17:13:17.863282-06:00"
+  },
+  {
+   "title": "Frank Miller, Comic Book Force Behind 'Sin City,' Batman and More, Has Died",
+   "link": "https://www.nytimes.com/2026/12/08/books/frank-miller-dead.html",
+   "source": "NYT",
+   "why": "Obituary for a major figure in comics and film noir style.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/10/multimedia/08obit-miller-frank-thkf-print1/08obit-miller-frank-thkf-mediumSquareAt3X.jpg",
+   "tags": [
+    "books",
+    "art"
+   ],
+   "_at": "2026-12-08T17:13:17.863282-06:00"
+  },
+  {
+   "title": "Steven Cheung, Trump's Communications Director, Will Leave the White House",
+   "link": "https://www.nytimes.com/2026/12/08/us/politics/steven-cheung-trump-communications-director-leaving.html",
+   "source": "NYT",
+   "why": "Key White House staff change.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08dc-cheung-twvg/08dc-cheung-twvg-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-08T17:13:17.863282-06:00"
+  },
+  {
+   "title": "Xbox brings GTA VI to Samsung's smart TVs, no console required",
+   "link": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
+   "source": "The Verge",
+   "why": "Brief note for a GTA VI player: cloud play comes to Samsung TVs.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gta6.png?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "games"
+   ],
+   "_at": "2026-12-08T17:13:17.863282-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Whitney artport: portal to internet art",
+   "link": "https://whitney.org/exhibitions/artport-25/guides",
+   "why": "The Whitney's online home for commissioned web art. You can launch 30-second pieces like Frank Wang Yefeng's The Levitating Perils #2 and hear audio guides.",
+   "found_via": "Web search on web art and museums",
+   "tags": [
+    "art",
+    "indie-web"
+   ],
+   "image": "https://whitneymedia.org/assets/image/833830/26_Artport_Collage_0713.jpg",
+   "_at": "2026-12-08T17:13:17.863282-06:00"
+  },
+  {
+   "name": "NPR: How painter Maira Kalman finds joy in darkness",
+   "link": "https://www.wamc.org/2026-11-07/how-painter-maira-kalman-finds-joy-in-darkness",
+   "why": "The full interview behind today's kottke post. Kalman on why you cannot be joyous without sorrow.",
+   "found_via": "kottke.org post on Joy",
+   "tags": [
+    "books",
+    "art"
+   ],
+   "_at": "2026-12-08T17:13:17.863282-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Holly Herndon & Mat Dryhurst: xhairymutantx",
+  "link": "https://whitney.org/exhibitions/xhairymutantx",
+  "why": "An art project that trained an AI image model on Herndon's own altered body and red hair. It sits where music, AI and net art meet. It is a 2024 work.",
+  "found_via": "Web search on Whitney web art",
+  "tags": [
+   "art",
+   "ai",
+   "music"
+  ],
+  "image": "https://whitneymedia.org/assets/image/830136/holly_herndon.jpg",
+  "_at": "2026-12-08T17:13:17.863282-06:00"
+ },
+ "skipped": 40
+}
