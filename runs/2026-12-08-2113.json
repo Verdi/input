@@ -1,0 +1,177 @@
+{
+ "at": "2026-12-08T21:13:41.245223-06:00",
+ "notes": "Quiet night. Reddit skipped. Votes could not be read.",
+ "must_see": [
+  {
+   "title": "Trump Steals Public Money for Arch, Dems Promise to Investigate, AOC Runs for Senate: A Closer Look",
+   "link": "https://www.youtube.com/watch?v=FxqCbKautFg",
+   "source": "Late Night with Seth Meyers",
+   "why": "Tonight's Closer Look covers the arch spending and AOC's Senate run.",
+   "minutes": [
+    "comedy",
+    "us-politics"
+   ],
+   "image": null,
+   "tags": null,
+   "_at": "2026-12-08T21:13:41.245223-06:00"
+  },
+  {
+   "title": "How AOC Decided to Run for Senate Instead of for President",
+   "link": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-president-decision-2028.html",
+   "source": "NYT",
+   "why": "The inside story of why she picked the Senate seat days after Schumer's retirement.",
+   "minutes": [
+    "us-politics",
+    "news"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08pol-AOC-decision-01-hklb/08pol-AOC-decision-01-hklb-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-08T21:13:41.245223-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "Britches Resizing",
+   "link": "https://daringfireball.net/2026/12/britches_resizing",
+   "source": "Daring Fireball",
+   "why": "Gruber calls Gurman's idea to replace iOS with an AI OS foolish, and defends Federighi.",
+   "minutes": [
+    "apple",
+    "ai"
+   ],
+   "image": "https://daringfireball.net/graphics/df-wide-card.png",
+   "tags": null,
+   "_at": "2026-12-08T21:13:41.245223-06:00"
+  },
+  {
+   "title": "Prosecutors Rescind Subpoenas to Key Witnesses in Trump Grand Conspiracy Case",
+   "link": "https://www.nytimes.com/2026/12/08/us/politics/prosecutors-rescind-subpoenas-trump-grand-conspiracy-case.html",
+   "source": "NYT",
+   "why": "Another stumble in the investigation of the president's accusers.",
+   "minutes": [
+    "us-politics"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08dc-conspiracy-plhm/08dc-conspiracy-plhm-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-08T21:13:41.245223-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "Craig Simons Is James Acaster",
+   "link": "https://kottke.org/26/12/craig-simons-is-james-acaster",
+   "source": "kottke.org",
+   "why": "Acaster's new stand-up special, free on YouTube. Kottke's one pick this week.",
+   "minutes": [
+    "comedy"
+   ],
+   "image": "https://i.ytimg.com/vi/HBCrihCHedM/maxresdefault.jpg",
+   "tags": null,
+   "_at": "2026-12-08T21:13:41.245223-06:00"
+  },
+  {
+   "title": "AOC Wants a Senate Seat, Trump Wants a Nobel & Paul Anka Wants His Song Title Back",
+   "link": "https://www.youtube.com/watch?v=_Z7bidue5QM",
+   "source": "The Daily Show",
+   "why": "Desi Lydic on the Kennedy Center Honors.",
+   "minutes": [
+    "comedy",
+    "us-politics"
+   ],
+   "image": null,
+   "tags": null,
+   "_at": "2026-12-08T21:13:41.245223-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13",
+   "link": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+   "source": "NYT",
+   "why": "Latest strike on Riyadh by Iran-backed rebels.",
+   "minutes": [
+    "world"
+   ],
+   "image": "https://static01.nyt.com/images/2026/01/08/multimedia/08int-saudi-tower-kqgw/08int-saudi-tower-kqgw-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-08T21:13:41.245223-06:00"
+  },
+  {
+   "title": "House and Senate Republicans at odds over how to avoid government shutdown",
+   "link": "https://www.youtube.com/watch?v=eqQW-TOTITY",
+   "source": "PBS NewsHour",
+   "why": "Days left before funding runs out.",
+   "minutes": [
+    "us-politics"
+   ],
+   "image": null,
+   "tags": null,
+   "_at": "2026-12-08T21:13:41.245223-06:00"
+  },
+  {
+   "title": "Pelosi's farewell speech to the House",
+   "link": "https://www.youtube.com/watch?v=894ktFUpnmI",
+   "source": "PBS NewsHour",
+   "why": "End of a long career in Congress.",
+   "minutes": [
+    "us-politics"
+   ],
+   "image": null,
+   "tags": null,
+   "_at": "2026-12-08T21:13:41.245223-06:00"
+  },
+  {
+   "title": "ChatGPT Dots Can Now Have Their Own Email Addresses",
+   "link": "https://www.macrumors.com/2026/12/08/chatgpt-dots-email-addresses/",
+   "source": "MacRumors",
+   "why": "OpenAI's agents can now take tasks by email.",
+   "minutes": [
+    "ai",
+    "tech"
+   ],
+   "image": "https://images.macrumors.com/article-new/2026/12/chatgpt-dot-email.jpg",
+   "tags": null,
+   "_at": "2026-12-08T21:13:41.245223-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Six Colors: Apple's fiscal 2026 in charts",
+   "link": "https://sixcolors.com/post/2026/11/apples-fiscal-2026-in-charts/",
+   "why": "Jason Snell's yearly charts: revenue up 15%, best growth since 2021, with iPhone and Services leading.",
+   "found_via": "Linked from Daring Fireball",
+   "tags": [
+    "apple",
+    "tech"
+   ],
+   "image": "https://sixcolors.com/wp-content/themes/sixcolors/images/6colors_og_image.png",
+   "_at": "2026-12-08T21:13:41.245223-06:00"
+  },
+  {
+   "name": "Art21: Camille Henrot, In Movement",
+   "link": "https://www.kpbs.org/news/2026/04/14/art21-camille-henrot-in-movement",
+   "why": "A free Art21 documentary (from April) on an artist working across film, sculpture and painting as she finishes a new film.",
+   "found_via": "Web search on Art21 films",
+   "tags": [
+    "art",
+    "film-tv"
+   ],
+   "image": "https://cdn.kpbs.org/dims4/default/6183a96/2147483647/strip/true/crop/480x270+0+45/resize/1200x675!/quality/90/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FOwLP6p6WLRA%2Fhqdefault.jpg",
+   "_at": "2026-12-08T21:13:41.245223-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Bitrig",
+  "link": "https://bitrig.com/",
+  "why": "A Mac app that turns plain-language descriptions into native Swift apps. Close to your own app building.",
+  "found_via": "Linked from Daring Fireball",
+  "tags": [
+   "tech",
+   "apple",
+   "ai"
+  ],
+  "image": "https://framerusercontent.com/assets/a4h0d6TvxTfmSkItYVxnhO3g9s.png",
+  "_at": "2026-12-08T21:13:41.245223-06:00"
+ },
+ "skipped": 8
+}
