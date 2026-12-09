@@ -1,0 +1,113 @@
+{
+ "at": "2026-12-09T12:13:34.584585-06:00",
+ "notes": "Quiet midday. Reddit skipped. Most Verge items are paywalled or deals, so skipped.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "Barack Obama\u2019s Advice to the Incoming Democrats",
+   "link": "https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama.html",
+   "source": "NYT > Top Stories",
+   "why": "Obama on how Democrats should use power, AI regulation and ending the filibuster, with Ezra Klein.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/09/opinion/09eks-obama-image01/09eks-obama-image01-mediumSquareAt3X.png",
+   "tags": [
+    "us-politics",
+    "ai"
+   ],
+   "_at": "2026-12-09T12:13:34.584585-06:00"
+  },
+  {
+   "title": "Kodak is bringing back microfilm",
+   "link": "https://kottke.org/26/12/0050129-kodak-is-bringing-back-mi",
+   "source": "kottke.org",
+   "why": "Kodak is selling analog microfilm again because digital storage is fragile. A neat film-company twist.",
+   "minutes": null,
+   "image": "https://kottke.org/images/unfurls/thumb-50129-feaf0ba5.jpg",
+   "tags": [
+    "tech",
+    "film-tv"
+   ],
+   "_at": "2026-12-09T12:13:34.584585-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "Slayground | Official Trailer | A24",
+   "link": "https://www.youtube.com/watch?v=J1rximt1bEQ",
+   "source": "A24",
+   "why": "New Jeremy Saulnier (Green Room, Blue Ruin) thriller about a scare actor on the run. Out Jan 29, 2027.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "film-tv"
+   ],
+   "_at": "2026-12-09T12:13:34.584585-06:00"
+  },
+  {
+   "title": "Adam Savage's Quest to Make This Prop Work For Real",
+   "link": "https://www.youtube.com/watch?v=2UJpkm-3KlY",
+   "source": "Adam Savage\u2019s Tested",
+   "why": "A standout build: making the dive helmet from James Cameron's The Abyss work for real underwater.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "filmmaking",
+    "science"
+   ],
+   "_at": "2026-12-09T12:13:34.584585-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Trump Wrote to Fed Officials Pushing for Lower Interest Rates Before December Meeting",
+   "link": "https://www.nytimes.com/2026/12/08/business/trump-federal-reserve-interest-rates.html",
+   "source": "NYT > Top Stories",
+   "why": "Presidential pressure on the Fed just before its rate meeting.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08DC-TRUMP-FED-cbhf/08DC-TRUMP-FED-cbhf-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-09T12:13:34.584585-06:00"
+  },
+  {
+   "title": "As Democrats Look to 2028, the Center Left Seems to Dominate Their Field",
+   "link": "https://www.nytimes.com/2026/12/09/us/politics/democrats-moderates-2028-presidential-race.html",
+   "source": "NYT > Top Stories",
+   "why": "AOC is out of the 2028 race, so the field leans moderate.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09pol-dem-moderates-01-bqcg/09pol-dem-moderates-01-bqcg-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-09T12:13:34.584585-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Art21: Ragini Bhow documentary",
+   "link": "https://art21.org/category/film-releases-premieres/",
+   "why": "Art21 posts new short artist films regularly. The latest, on Ragini Bhow, premiered Nov 18, so you can watch it now.",
+   "found_via": "Web search on art films",
+   "tags": [
+    "art"
+   ],
+   "image": "https://art21.org/wp-content/uploads/2026/11/Art21-Ragini-Bhow_Master-v1.00_10_10_19.Still341-1400x788.jpeg",
+   "_at": "2026-12-09T12:13:34.584585-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "NASA Roman Space Telescope wallpapers (9to5Mac)",
+  "link": "https://9to5mac.com/2026/12/08/nasa-roman-wallpapers-iphone-ipad-mac/",
+  "why": "Roman's first images came out Dec 7. Four Carina Nebula shots sized for iPhone, iPad and Mac, free to download.",
+  "found_via": "kottke.org post on Roman wallpapers",
+  "tags": [
+   "science",
+   "apple"
+  ],
+  "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/NASA-Nancy-Grace-Roman-Space-Telescope-wallpapers.webp?resize=1200,628",
+  "_at": "2026-12-09T12:13:34.584585-06:00"
+ },
+ "skipped": 26
+}
