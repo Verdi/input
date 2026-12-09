@@ -1,0 +1,191 @@
+{
+ "at": "2026-12-09T17:12:53.397664-06:00",
+ "notes": "Quiet evening, mostly news. Reddit skipped. Discoveries came from web search.",
+ "must_see": [
+  {
+   "title": "Top Commander Pushed for More Planning in Secret Message Before War",
+   "link": "https://www.nytimes.com/2026/12/09/us/politics/iran-war-memo.html",
+   "source": "NYT > Top Stories",
+   "why": "A top commander's secret warning about attacking Iran without a clearer plan. Big war-planning story.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-iran-planning-top-mtjb/09dc-iran-planning-top-mtjb-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "world"
+   ],
+   "_at": "2026-12-09T17:12:53.397664-06:00"
+  },
+  {
+   "title": "House Passes Bill to Avert Government Shutdown, but a Deal Is Elusive",
+   "link": "https://www.nytimes.com/2026/12/09/us/politics/house-spending-bill.html",
+   "source": "NYT > Top Stories",
+   "why": "House passes a funding bill to avoid a shutdown, but the Senate deal is still open.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-cong-2-mzhw/09dc-cong-2-mzhw-mediumSquareAt3X-v2.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-09T17:12:53.397664-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "How Anthropic\u2019s AI Discovery Ignited a Race to Protect the Internet",
+   "link": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html",
+   "source": "NYT > Top Stories",
+   "why": "NYT on how an AI security discovery set off a race to protect internet encryption. A real shift, not hype.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/09/multimedia/dc-encryption-wmgp/dc-encryption-wmgp-mediumSquareAt3X.jpg",
+   "tags": [
+    "ai",
+    "tech"
+   ],
+   "_at": "2026-12-09T17:12:53.397664-06:00"
+  },
+  {
+   "title": "Lego Partnership Explorer",
+   "link": "https://kottke.org/26/12/lego-partnership-explorer",
+   "source": "kottke.org",
+   "why": "Acquired built an explorer of Lego's brand partnerships to go with their deep Lego episode.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "design",
+    "tech"
+   ],
+   "_at": "2026-12-09T17:12:53.397664-06:00"
+  },
+  {
+   "title": "Little Kids\u2019 Drawings Become Holiday Decorations",
+   "link": "https://kottke.org/26/12/little-kids-drawings-become-holiday-decorations",
+   "source": "kottke.org",
+   "why": "Prague neighborhood lit up with children's drawings as holiday lights. A nice small thing.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "art",
+    "design"
+   ],
+   "_at": "2026-12-09T17:12:53.397664-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "What's ACTUALLY Illegal in GTA 6?",
+   "link": "https://www.youtube.com/watch?v=BG6G1pl7OVM",
+   "source": "Any Austin",
+   "why": "Any Austin on what you can really get away with in GTA 6. You are playing it now.",
+   "minutes": null,
+   "image": "https://i3.ytimg.com/vi/BG6G1pl7OVM/hqdefault.jpg",
+   "tags": [
+    "games"
+   ],
+   "_at": "2026-12-09T17:12:53.397664-06:00"
+  },
+  {
+   "title": "Prototype with intention | Agentic coding practice (Episode 2)",
+   "link": "https://www.youtube.com/watch?v=4aj51KwATDw",
+   "source": "Apple Developer",
+   "why": "Apple's own developer video on pushing coding agents toward unique app designs.",
+   "minutes": null,
+   "image": "https://i1.ytimg.com/vi/4aj51KwATDw/hqdefault.jpg",
+   "tags": [
+    "apple",
+    "ai",
+    "design"
+   ],
+   "_at": "2026-12-09T17:12:53.397664-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Fed Raises Rates as Officials Signal More Increases Ahead",
+   "link": "https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html",
+   "source": "NYT > Top Stories",
+   "why": "Fed raises rates and signals more to come.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/09/multimedia/2026-12-08-fed-rate-change-index/2026-12-08-fed-rate-change-index-mediumSquareAt3X-v4.png",
+   "tags": [
+    "news"
+   ],
+   "_at": "2026-12-09T17:12:53.397664-06:00"
+  },
+  {
+   "title": "House Votes to Ban Sales of Chinese Cars in the U.S.",
+   "link": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
+   "source": "NYT > Top Stories",
+   "why": "House votes to ban sales of Chinese cars in the US. Senate still to act.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09biz-china-car-ban-whqt/09biz-china-car-ban-whqt-mediumSquareAt3X.jpg",
+   "tags": [
+    "news",
+    "tech"
+   ],
+   "_at": "2026-12-09T17:12:53.397664-06:00"
+  },
+  {
+   "title": "VHS-Era Law May Protect Internet Privacy, Supreme Court Rules",
+   "link": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-privacy-video-streaming.html",
+   "source": "NYT > Top Stories",
+   "why": "Supreme Court unanimously says a VHS-era privacy law may protect streaming privacy.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-scotus-video-hbvt/09dc-scotus-video-hbvt-mediumSquareAt3X.jpg",
+   "tags": [
+    "tech",
+    "us-politics"
+   ],
+   "_at": "2026-12-09T17:12:53.397664-06:00"
+  },
+  {
+   "title": "Pelosi Departs Seeing \u2018Darkness\u2019 of Trump and Hope in a New Congress",
+   "link": "https://www.nytimes.com/2026/12/09/us/politics/nancy-pelosi-farewell-congress-trump.html",
+   "source": "NYT > Top Stories",
+   "why": "Pelosi's farewell rounds: 'darkness' of Trump, hope in a new Congress.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09vid-pelosi-farewell-cover/09vid-pelosi-farewell-cover-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-09T17:12:53.397664-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Jonathan Gray: 'Bring Your Own Website' at The Photographers' Gallery",
+   "link": "https://jonathangray.org/2026/05/01/bring-your-own-website",
+   "why": "A write-up of an evening in London where artists and writers showed each other their own personal websites, part of the Connection Established show on web craft. Right in your indie web and art overlap, and Gray's site is worth following.",
+   "found_via": "Web search on personal sites and zines",
+   "tags": [
+    "indie-web",
+    "art"
+   ],
+   "image": "https://jonathangray.org/image/byow-commons.webp",
+   "_at": "2026-12-09T17:12:53.397664-06:00"
+  },
+  {
+   "name": "Acquired: the full LEGO episode (transcript)",
+   "link": "https://www.acquired.fm/episodes/lego",
+   "why": "The long podcast behind the explorer Kottke linked. Lego history from Billund to the 1990s crisis, in a readable transcript. A good slow read about design and making.",
+   "found_via": "kottke.org Lego explorer post",
+   "tags": [
+    "design",
+    "tech"
+   ],
+   "image": "https://imagedelivery.net/4Iq_5OuN3Oq3QRRKSY6D4w/episodes_og_lego/main",
+   "_at": "2026-12-09T17:12:53.397664-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "GamesRadar: WandaVision creator brings Stargate back to TV",
+  "link": "https://www.gamesradar.com/entertainment/sci-fi-shows/wandavision-creator-is-bringing-stargate-back-to-tv-but-fans-arent-happy-after-previous-attempt-was-scrapped/",
+  "why": "Amazon is rebooting Stargate with Jac Schaeffer after scrapping an earlier version. The article is from October, so it is not breaking news, but it is the state of the franchise you follow.",
+  "found_via": "Web search on Stargate and Star Trek news",
+  "tags": [
+   "film-tv"
+  ],
+  "image": "https://cdn.mos.cms.futurecdn.net/5Z4HVnqGhPdAM5PR9qe6v8-1920-80.jpg",
+  "_at": "2026-12-09T17:12:53.397664-06:00"
+ },
+ "skipped": 43
+}
