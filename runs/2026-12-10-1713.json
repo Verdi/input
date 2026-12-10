@@ -1,0 +1,190 @@
+{
+ "at": "2026-12-10T17:13:45.697811-06:00",
+ "notes": "Evening run. Reddit skipped; Michael's votes/saves could not be read this run (API connection reset).",
+ "must_see": [
+  {
+   "title": "Israel's 'Evil Government' Is Gone",
+   "link": "https://www.nytimes.com/2026/12/10/opinion/israel-election-eisenkot-netanyahu.html",
+   "source": "NYT",
+   "why": "Netanyahu is out as prime minister; this is the big world story of the day.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10friedman-tlmv/10friedman-tlmv-mediumSquareAt3X-v4.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-10T17:13:45.697811-06:00"
+  },
+  {
+   "title": "Jensen Huang Pledges to Remake Nvidia's Chip Business to Prevent Smuggling",
+   "link": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
+   "source": "NYT",
+   "why": "The Nvidia smuggling scandal is now a congressional hearing and is reshaping the AI chip business.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10biz-huang-hearing-bhkp/10biz-huang-hearing-bhkp-mediumSquareAt3X.jpg",
+   "tags": [
+    "tech",
+    "ai",
+    "us-politics"
+   ],
+   "_at": "2026-12-10T17:13:45.697811-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M",
+   "link": "https://daringfireball.net/linked/2026/12/10/characterai",
+   "source": "Daring Fireball",
+   "why": "Gruber's point: imagine the same sale if OpenAI or Anthropic went bust. Includes his full commentary.",
+   "minutes": null,
+   "image": "https://daringfireball.net/graphics/df-wide-card.png",
+   "tags": [
+    "ai",
+    "tech"
+   ],
+   "_at": "2026-12-10T17:13:45.697811-06:00"
+  },
+  {
+   "title": "Flyrail: New (Pre-Release) Font by Dan Cederholm",
+   "link": "https://daringfireball.net/linked/2026/12/10/flyrail",
+   "source": "Daring Fireball",
+   "why": "A new display typeface inspired by vintage American Flyer train lettering, with Gruber's take.",
+   "minutes": null,
+   "image": "https://daringfireball.net/graphics/df-wide-card.png",
+   "tags": [
+    "design",
+    "indie-web"
+   ],
+   "_at": "2026-12-10T17:13:45.697811-06:00"
+  },
+  {
+   "title": "Magnified Sand",
+   "link": "https://kottke.org/26/12/magnified-sand",
+   "source": "kottke.org",
+   "why": "Microscope photos of single grains of sand: quartz crystals, volcanic glass, tiny shells. Lovely to look at.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "art",
+    "science"
+   ],
+   "_at": "2026-12-10T17:13:45.697811-06:00"
+  },
+  {
+   "title": "Senators Vent Frustration With the Iran War and Those Running It",
+   "link": "https://www.nytimes.com/2026/12/10/us/politics/senate-hearing-iran-war.html",
+   "source": "NYT",
+   "why": "Republicans and Democrats both criticize the war at a routine hearing, a sign the politics are shifting.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-senate-iran-wvpj/10dc-senate-iran-wvpj-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-10T17:13:45.697811-06:00"
+  }
+ ],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "Stocks Sink on Inflation Fears and Sign of A.I. Slowdown",
+   "link": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html",
+   "source": "NYT",
+   "why": "S&P 500 fell nearly 3 percent.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "news",
+    "ai"
+   ],
+   "_at": "2026-12-10T17:13:45.697811-06:00"
+  },
+  {
+   "title": "Don McLean, Singer-Songwriter Famed for 'American Pie,' Has Died",
+   "link": "https://www.nytimes.com/2026/12/10/arts/music/don-mclean-dead.html",
+   "source": "NYT",
+   "why": "The singer of 'American Pie' has died.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10obit-McLean-jzgc/10obit-McLean-jzgc-mediumSquareAt3X.jpg",
+   "tags": [
+    "music",
+    "news"
+   ],
+   "_at": "2026-12-10T17:13:45.697811-06:00"
+  },
+  {
+   "title": "HomeView 27.3 lets you chat with AI assistants like ChatGPT and Claude",
+   "link": "https://www.macrumors.com/2026/12/10/homeview-27-3-features/",
+   "source": "MacRumors",
+   "why": "Apple's home hub now supports third-party AI chatbots.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/12/HomeView-27.3-AI-Apps-Feature.jpg",
+   "tags": [
+    "apple",
+    "ai"
+   ],
+   "_at": "2026-12-10T17:13:45.697811-06:00"
+  },
+  {
+   "title": "Discord rolling out rebuilt app with faster performance",
+   "link": "https://www.macrumors.com/2026/12/10/discord-rebuilt-app/",
+   "source": "MacRumors",
+   "why": "Project Phoenix early access.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/12/discord-phoenix.jpg",
+   "tags": [
+    "tech"
+   ],
+   "_at": "2026-12-10T17:13:45.697811-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Kelsey Lu: So Help Me God",
+   "link": "https://www.pastemagazine.com/music/aoty/the-50-best-albums-of-2026",
+   "why": "Art-pop with classical cello, soul and orchestral folk; a reckoning of a record (#31 on Paste's 2026 list). Fits the Weyes Blood / Mitski / Cate Le Bon side of your library.",
+   "found_via": "Web search on 2026 art-pop albums",
+   "tags": [
+    "music"
+   ],
+   "image": "https://www.pastemagazine.com/wp-content/uploads/2026/11/30/AOTYwebsitev3-scaled-1.jpg",
+   "_at": "2026-12-10T17:13:45.697811-06:00"
+  },
+  {
+   "name": "Splendid Sands",
+   "link": "https://www.splendidsands.com",
+   "why": "A catalog of photographed, annotated sand samples, with notes on the minerals and organisms in each. Kottke followed a link from Magnified Sand to find it.",
+   "found_via": "kottke.org's Magnified Sand post",
+   "tags": [
+    "science",
+    "art"
+   ],
+   "image": "https://static.wixstatic.com/media/fb0f0c_b3d7d096c7fe4a0da564aa3be14c86b5~mv2.jpg/v1/fill/w_1000,h_667,al_c/fb0f0c_b3d7d096c7fe4a0da564aa3be14c86b5~mv2.jpg",
+   "_at": "2026-12-10T17:13:45.697811-06:00"
+  },
+  {
+   "name": "Seedance Space: ByteDance's AI model for 180\u00b0 stereoscopic video",
+   "link": "https://www.mindstudio.ai/blog/seedance-space-vr-video-model",
+   "why": "Launched with the PICO Space Pro on Dec 2. It generates VR180-style video from prompts. Specs are still unconfirmed, so read with care.",
+   "found_via": "Web search on new VR180 developments",
+   "tags": [
+    "vr180",
+    "ai"
+   ],
+   "image": "https://i.mscdn.ai/o/X7LmAgytByAzydLZ/a/vr8USgDvSGLCh23R/_published/generated-images/6728ab05-227f-4cd9-8845-f01b03db64a1.jpg?fm=auto&w=1200&h=630&fit=crop",
+   "_at": "2026-12-10T17:13:45.697811-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Magnified Sand (the project)",
+  "link": "https://magnifiedsand.com",
+  "why": "Robert Maronpot has photographed sand under a microscope since 1999. The site and his book 'The Hidden Beauty of Sand' are a slow, odd, beautiful rabbit hole.",
+  "found_via": "kottke.org",
+  "tags": [
+   "art",
+   "science"
+  ],
+  "image": "https://magnifiedsand.com/wp-content/uploads/2020/11/Syotenkyo-Kazuranohama-Beach-Kyoto-Japan-sand-under-microscope-4-square.jpg",
+  "_at": "2026-12-10T17:13:45.697811-06:00"
+ },
+ "skipped": 30
+}
