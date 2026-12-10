@@ -1,0 +1,175 @@
+{
+ "at": "2026-12-09T21:13:09.348693-06:00",
+ "notes": "Quiet Wednesday night. Reddit skipped. One feed (Pyragraph) failed with a 503.",
+ "must_see": [
+  {
+   "title": "FBI Director Kash Patel Stops in Russia for a Mystery Visit",
+   "link": "https://www.nytimes.com/2026/12/09/us/politics/kash-patel-fbi-russia-visit.html",
+   "source": "NYT",
+   "why": "First FBI director trip to Russia since Mueller in 2013, and nobody will say why he went.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/09/multimedia/dc-fbi-qmwg/dc-fbi-qmwg-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "world"
+   ],
+   "_at": "2026-12-09T21:13:09.348693-06:00"
+  },
+  {
+   "title": "Supreme Court weighs Trump's third-country deportations",
+   "link": "https://www.youtube.com/watch?v=WwGNo95XdY8",
+   "source": "PBS NewsHour",
+   "why": "Oral arguments on one of the administration's most contested immigration policies, with about 30,000 migrants already sent.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-09T21:13:09.348693-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "Barack Obama\u2019s Favorite Books for 2026",
+   "link": "https://kottke.org/26/12/barack-obamas-favorite-books-for-2026",
+   "source": "kottke.org",
+   "why": "Kottke links every title on the list, a ready reading pile for the holidays.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "books"
+   ],
+   "_at": "2026-12-09T21:13:09.348693-06:00"
+  },
+  {
+   "title": "Trump Administration Strips American Bar Association\u2019s Ability to Accredit Law Schools",
+   "link": "https://www.nytimes.com/2026/12/09/us/american-bar-association-accreditation.html",
+   "source": "NYT",
+   "why": "A big structural change to who gets to become a lawyer, and part of a wider push to reshape higher ed.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-law-schools-hwpg/09dc-law-schools-hwpg-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-09T21:13:09.348693-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "Begun, the Democratic primary has",
+   "link": "https://www.youtube.com/watch?v=ptl2Wlheiqc",
+   "source": "Takes\u2122 by Jamelle Bouie",
+   "why": "Bouie on what AOC's decision not to run means for the 2028 field.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-09T21:13:09.348693-06:00"
+  },
+  {
+   "title": "A Bathroomless Ballroom, Rising Interest Rates & Random S**t Called \u201cJohn Wayne\u201d",
+   "link": "https://www.youtube.com/watch?v=lcw8erRv3U4",
+   "source": "The Daily Show",
+   "why": "The Daily Show on the ballroom with no bathrooms and the Fed's rate hike.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "comedy",
+    "us-politics"
+   ],
+   "_at": "2026-12-09T21:13:09.348693-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Why the Fed raised interest rates despite White House pressure",
+   "link": "https://www.youtube.com/watch?v=u20_iS8b5ZQ",
+   "source": "PBS NewsHour",
+   "why": "Unanimous quarter-point hike, the second this year.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "news"
+   ],
+   "_at": "2026-12-09T21:13:09.348693-06:00"
+  },
+  {
+   "title": "Columns Begin to Go Up at President Trump\u2019s White House Ballroom",
+   "link": "https://www.nytimes.com/2026/12/09/us/politics/columns-trump-white-house-ballroom.html",
+   "source": "NYT",
+   "why": "The concrete skeleton is finally visible.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/09/multimedia/BALLROOM-01-lbpq/BALLROOM-01-lbpq-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-09T21:13:09.348693-06:00"
+  },
+  {
+   "title": "Waymos Clog a Miami Street, Blocking Driveways and Annoying Neighbors",
+   "link": "https://www.nytimes.com/2026/12/09/us/waymo-cars-miami-invasion.html",
+   "source": "NYT",
+   "why": "Two dozen driverless taxis parked in front of homes.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09xp-waymo-ckqv/09xp-waymo-ckqv-mediumSquareAt3X.jpg",
+   "tags": [
+    "tech"
+   ],
+   "_at": "2026-12-09T21:13:09.348693-06:00"
+  },
+  {
+   "title": "iOS 27.3 Launches Next Week: Here's What's New",
+   "link": "https://www.macrumors.com/2026/12/09/ios-27-3-whats-new/",
+   "source": "MacRumors",
+   "why": "The biggest update to iOS 27 so far, arriving in about a week.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/10/iOS-27.3-Feature.jpg",
+   "tags": [
+    "apple"
+   ],
+   "_at": "2026-12-09T21:13:09.348693-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "DaVinci Resolve 21: VR180 and VR360 immersive workflow",
+   "link": "https://www.blackmagicdesign.com/products/davinciresolve/whatsnew",
+   "why": "Resolve 21 adds a built-in immersive workflow: 1:1 VR180 timelines, mixed VR180/VR360, Quest and YouTube VR presets, and a Fusion Panomap tool. Check whether you need Studio for it.",
+   "found_via": "Web search on Resolve immersive workflow",
+   "tags": [
+    "vr180",
+    "filmmaking"
+   ],
+   "_at": "2026-12-09T21:13:09.348693-06:00"
+  },
+  {
+   "name": "A Book on Zines: New Aesthetics in Zine Design (Victionary)",
+   "link": "https://draw-down.com/products/a-book-on-zines-new-aesthetics-in-zine",
+   "why": "A 304-page book about zines as experimental print, with interviews with makers and publishers. The companion to A Book on Books.",
+   "found_via": "Web search on zines and artist books",
+   "tags": [
+    "art",
+    "design"
+   ],
+   "image": "https://draw-down.com/cdn/shop/files/ABookonZines.jpg?v=1784926912",
+   "_at": "2026-12-09T21:13:09.348693-06:00"
+  },
+  {
+   "name": "The Backroom: Kat Goffnett and Cary Loren on artist books and zines",
+   "link": "https://www.thebookbeat.com/backroom/2026/03/26/artist-books-zines/",
+   "why": "Detroit print culture, mail art, collage and Loren's Destroy All Monsters Magazine, from an artist who was there. It is from March.",
+   "found_via": "Web search on zines and artist books",
+   "tags": [
+    "art",
+    "books"
+   ],
+   "image": "https://www.thebookbeat.com/backroom/wp-content/uploads/2026/03/semina2.jpg",
+   "_at": "2026-12-09T21:13:09.348693-06:00"
+  }
+ ],
+ "wildcard": {},
+ "skipped": 14
+}
