@@ -1,0 +1,100 @@
+{
+ "at": "2026-12-11T17:13:09.281132-06:00",
+ "notes": "Quiet-ish evening. Votes API unreachable this run. Reddit skipped. Daring Fireball item skipped (links off-site, no commentary).",
+ "must_see": [
+  {
+   "title": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
+   "link": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+   "source": "NYT",
+   "why": "Biggest world story of the day: a announced holiday cease-fire in the Ukraine war.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-putin-trump-jhkl/11int-putin-trump-jhkl-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-11T17:13:09.281132-06:00"
+  }
+ ],
+ "read": [],
+ "watch": [
+  {
+   "title": "Teaser Trailer for Neuromancer",
+   "link": "https://kottke.org/26/12/teaser-trailer-for-neuromancer",
+   "source": "kottke.org",
+   "why": "New teaser for Apple TV's William Gibson adaptation, premiering Jan 22 with two episodes. Gibson shared it himself.",
+   "minutes": null,
+   "image": "https://i.ytimg.com/vi/jH0_d4i72WQ/maxresdefault.jpg",
+   "tags": [
+    "film-tv",
+    "books"
+   ],
+   "_at": "2026-12-11T17:13:09.281132-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Senate Moves Toward Passing Spending Bill to Avert Government Shutdown",
+   "link": "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html",
+   "source": "NYT",
+   "why": "Shutdown averted, or close to it.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11dc-cong-hpkf/11dc-cong-hpkf-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-11T17:13:09.281132-06:00"
+  },
+  {
+   "title": "Supreme Court Will Review Trump\u2019s U.S. Attorney Appointments",
+   "link": "https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html",
+   "source": "NYT",
+   "why": "The court takes up a big question on presidential appointment power.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/11/multimedia/00dc-scotus-usatty-pgmq/00dc-scotus-usatty-pgmq-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-11T17:13:09.281132-06:00"
+  },
+  {
+   "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+   "link": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
+   "source": "MacRumors",
+   "why": "New ChatGPT flagship model (free MacRumors source instead of The Verge).",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/12/gpt-6-3-astra.jpg",
+   "tags": [
+    "ai"
+   ],
+   "_at": "2026-12-11T17:13:09.281132-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Warpaint: ARTIFACT (live album, out today)",
+   "link": "https://www.silentradio.co.uk/12/11/album-review-warpaint-artifact/",
+   "why": "Warpaint's first full record since 2022, 16 live tracks from nine cities. Women-led art rock in the St. Vincent / Wolf Alice / Cocteau Twins neighborhood.",
+   "found_via": "Web search on December 2026 albums",
+   "tags": [
+    "music"
+   ],
+   "image": "https://www.silentradio.co.uk/wp-content/uploads/2026/12/Warpaint-540x540.jpg",
+   "_at": "2026-12-11T17:13:09.281132-06:00"
+  },
+  {
+   "name": "tridimensional.info: Apple is still building for Vision Pro",
+   "link": "https://tridimensional.info/blog/2026/apple-is-still-building-for-vision-pro/",
+   "why": "A 3D-focused news site (by Kano3D) covering Apple's developer event, new ways to find immersive films and a Blackmagic ambisonic mic. Useful for his VR180 work. Note: the site also runs a shop.",
+   "found_via": "Web search on Vision Pro immersive releases",
+   "tags": [
+    "vr180",
+    "apple"
+   ],
+   "image": "https://tridimensional.info/wp-content/uploads/2026/12/VisionProforcreators.jpeg",
+   "_at": "2026-12-11T17:13:09.281132-06:00"
+  }
+ ],
+ "wildcard": {},
+ "skipped": 22
+}
