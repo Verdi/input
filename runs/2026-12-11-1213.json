@@ -1,0 +1,174 @@
+{
+ "at": "2026-12-11T12:13:02.324340-06:00",
+ "notes": "Quiet Friday. Reddit skipped. Votes/saves API unreachable this run.",
+ "must_see": [
+  {
+   "title": "Pentagon\u2019s Efforts to Punish Mark Kelly Were Unlawful, Appeals Court Rules",
+   "link": "https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html",
+   "source": "NYT",
+   "why": "A 2-1 appeals ruling that the Pentagon's punishment of a senator over a message to troops was unlawful.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/07/24/multimedia/00dc-kelly-photo-gwkj/00dc-kelly-photo-gwkj-mediumSquareAt3X-v2.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-11T12:13:02.324340-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "The Pudding analyzes 52,109 letters to Santa",
+   "link": "https://pudding.cool/2026/12/santa/",
+   "source": "Waxy.org",
+   "why": "A data-driven, sweet and sad look at what children actually ask for, from a team known for great visual essays.",
+   "minutes": null,
+   "image": "https://pudding.cool/2026/12/santa/assets/custom/social.jpg",
+   "tags": [
+    "design",
+    "indie-web"
+   ],
+   "_at": "2026-12-11T12:13:02.324340-06:00"
+  },
+  {
+   "title": "Tool-assisted speedrun of Zork I for the Apple II",
+   "link": "https://blog.zarfhome.com/2026/12/zork-speedrun",
+   "source": "Waxy.org",
+   "why": "Andrew Plotkin explains how changing the capitalization of commands manipulates the game's random number generator.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "games",
+    "tech",
+    "indie-web"
+   ],
+   "_at": "2026-12-11T12:13:02.324340-06:00"
+  },
+  {
+   "title": "Matt Haughey on his experience as a rural mail carrier for USPS",
+   "link": "https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/",
+   "source": "Waxy.org",
+   "why": "The founder of MetaFilter writes on his own blog about an unexpected career pivot.",
+   "minutes": null,
+   "image": "https://storage.ghost.io/c/91/15/9115e440-4672-4090-9706-8335a7b154ee/content/images/size/w1200/2026/12/IMG_5738.jpeg",
+   "tags": [
+    "indie-web"
+   ],
+   "_at": "2026-12-11T12:13:02.324340-06:00"
+  }
+ ],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "Netflix is said to pay more than $3.5 billion for U.S. World Cup rights",
+   "link": "https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html",
+   "source": "NYT",
+   "why": "Streaming wins the 2030 and 2034 men's World Cups.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11Biz-Netflix-FIFA-02-lfck/11Biz-Netflix-FIFA-02-lfck-mediumSquareAt3X.jpg",
+   "tags": [
+    "news",
+    "tech"
+   ],
+   "_at": "2026-12-11T12:13:02.324340-06:00"
+  },
+  {
+   "title": "House passes farm bill; Congress works to avoid a shutdown",
+   "link": "https://www.nytimes.com/2026/12/11/us/politics/congress-farm-bill.html",
+   "source": "NYT",
+   "why": "Its fate in the Senate is still uncertain.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11dc-farmbill-gvpb/11dc-farmbill-gvpb-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-11T12:13:02.324340-06:00"
+  },
+  {
+   "title": "Democrats eye ways to repeal Trump\u2019s tariffs",
+   "link": "https://www.nytimes.com/2026/12/11/business/trump-tariffs-democrats.html",
+   "source": "NYT",
+   "why": "Moves to restrict the trade war as the administration seeks to lock in some duties.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11dc-trump-tariffs-01-bpcf/11dc-trump-tariffs-01-bpcf-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-11T12:13:02.324340-06:00"
+  },
+  {
+   "title": "Israel\u2019s new government vows to reinstate a tool to curb settler violence",
+   "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
+   "source": "NYT",
+   "why": "Administrative detention returns for settlers.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11israel-politics-bjtq/11israel-politics-bjtq-mediumSquareAt3X-v2.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-11T12:13:02.324340-06:00"
+  },
+  {
+   "title": "New Guggenheim Abu Dhabi museum opens",
+   "link": "https://www.nytimes.com/2026/12/11/arts/design/guggenheim-abu-dhabi-art-museum-united-arab-emirates-delayed.html",
+   "source": "NYT",
+   "why": "Frank Gehry's long-delayed museum is finally open.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/12/multimedia/11cul-guggenheim-abudhabi-06-wjmp/11cul-guggenheim-abudhabi-06-wjmp-mediumSquareAt3X.jpg",
+   "tags": [
+    "art",
+    "design"
+   ],
+   "_at": "2026-12-11T12:13:02.324340-06:00"
+  },
+  {
+   "title": "Repairing Snap\u2019s Specs AR glasses won\u2019t be easy, iFixit finds",
+   "link": "https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue",
+   "source": "The Verge",
+   "why": "Teardown of the new AR glasses.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ifixitsnap.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "tech"
+   ],
+   "_at": "2026-12-11T12:13:02.324340-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Web Curios",
+   "link": "https://webcurios.co.uk/webcurios-11-12-26/",
+   "why": "A weekly roundup of odd and delightful corners of the web; Waxy draws on it regularly.",
+   "found_via": "Waxy.org outbound link",
+   "tags": [
+    "indie-web"
+   ],
+   "_at": "2026-12-11T12:13:02.324340-06:00"
+  },
+  {
+   "name": "God Mode at the Border (Eaton Zveare)",
+   "link": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+   "why": "The researcher's own write-up of the immigration-system flaws that exposed world leaders' passport data.",
+   "found_via": "The Verge outbound link",
+   "tags": [
+    "tech",
+    "news"
+   ],
+   "image": "https://eaton-works.com/promo_gfx/god-mode-at-the-border.png",
+   "_at": "2026-12-11T12:13:02.324340-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Breen Studio: Bitcoin typefaces",
+  "link": "https://www.breen.studio/blog/bitcoin-typefaces",
+  "why": "A type designer's look at why most fonts lack a proper \u20bf glyph and what it takes to draw one.",
+  "found_via": "kottke.org",
+  "tags": [
+   "design"
+  ],
+  "image": "https://www.breen.studio/assets/blog/bitcoin-typefaces/bitcoin-typefaces-blog.webp",
+  "_at": "2026-12-11T12:13:02.324340-06:00"
+ },
+ "skipped": 30
+}
