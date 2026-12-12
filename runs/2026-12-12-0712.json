@@ -1,0 +1,100 @@
+{
+ "at": "2026-12-12T07:12:50.328873-06:00",
+ "notes": "Quiet Saturday: feeds were mostly NYT news. Votes sync failed (connection reset). Reddit skipped.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "Iran War Could Usher in a New Energy World Order",
+   "link": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
+   "source": "NYT",
+   "why": "The war's side effect: a push to EVs and solar. It is the one explainer today that goes past the headlines.",
+   "minutes": [
+    "world",
+    "science"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12biz-energy-outlook--01-bwml/12biz-energy-outlook--01-bwml-mediumSquareAt3X-v2.jpg",
+   "tags": null,
+   "_at": "2026-12-12T07:12:50.328873-06:00"
+  },
+  {
+   "title": "Sarah Huckabee Sanders Says MAGA Isn't Dead",
+   "link": "https://www.nytimes.com/2026/12/12/magazine/sarah-huckabee-sanders-interview.html",
+   "source": "NYT Magazine",
+   "why": "A Trump loyalist on what the party does after the midterms.",
+   "minutes": [
+    "us-politics"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/20/magazine/20mag-interview-sanders-04/20mag-interview-sanders-04-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-12T07:12:50.328873-06:00"
+  }
+ ],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "Strike on Yemen prison kills dozens, Houthis say",
+   "link": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
+   "source": "NYT",
+   "why": "Houthis blame Saudi Arabia.",
+   "minutes": [
+    "world",
+    "news"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-Yemen-prison-btpc/12int-Yemen-prison-btpc-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-12T07:12:50.328873-06:00"
+  },
+  {
+   "title": "Trump expands use of political appointees across federal agencies",
+   "link": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html",
+   "source": "NYT",
+   "why": "Allies in key posts who need no Senate confirmation.",
+   "minutes": [
+    "us-politics"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/10/us/dc-appointees-top/dc-appointees-top-mediumSquareAt3X.png",
+   "tags": null,
+   "_at": "2026-12-12T07:12:50.328873-06:00"
+  },
+  {
+   "title": "Netanyahu vows to fight Israel's new government",
+   "link": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
+   "source": "NYT",
+   "why": "Could be his last stand.",
+   "minutes": [
+    "world"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-israel-netanyahu-01-lvmw/12int-israel-netanyahu-01-lvmw-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-12T07:12:50.328873-06:00"
+  },
+  {
+   "title": "Abortion rights supporters see fresh openings after the midterms",
+   "link": "https://www.nytimes.com/2026/12/12/us/politics/abortion-rights-midterm-results.html",
+   "source": "NYT",
+   "why": "Democratic wins have advocates planning to roll back restrictions.",
+   "minutes": [
+    "us-politics"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12pol-abortion-01-cmfg/12pol-abortion-01-cmfg-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-12T07:12:50.328873-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Raindrop 7.0 beta",
+   "link": "https://blog.raindrop.io/v7/",
+   "why": "The bookmarking app he may use gets a full rebuild: full-page reader, highlights page, paste-to-save, Quick look. Relevant to his own saves tool.",
+   "found_via": "The Verge (outbound link)",
+   "tags": [
+    "tech",
+    "indie-web"
+   ],
+   "image": "https://storage.ghost.io/c/9b/6f/9b6f51b7-3044-44e3-8816-5736a3f7dd87/content/images/size/w1200/2026/12/bento-22.png",
+   "_at": "2026-12-12T07:12:50.328873-06:00"
+  }
+ ],
+ "wildcard": {},
+ "skipped": 9
+}
