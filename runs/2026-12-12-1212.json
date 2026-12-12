@@ -1,0 +1,104 @@
+{
+ "at": "2026-12-12T12:12:57.079965-06:00",
+ "notes": "Quiet Saturday. Votes API unreachable this run; Reddit skipped.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "Fears Loom Among American Muslims After Mosque Shooting in Milwaukee",
+   "link": "https://www.nytimes.com/2026/12/12/us/muslims-reaction-violence-milwaukee-shooting.html",
+   "source": "NYT",
+   "why": "Follow-up to last night's Milwaukee mosque shooting: how it lands in a community facing a wave of intimidation.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12nat-muslim-worries-lhqj/12nat-muslim-worries-lhqj-mediumSquareAt3X.jpg",
+   "tags": [
+    "news",
+    "us-politics"
+   ],
+   "_at": "2026-12-12T12:12:57.079965-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "Jon Stewart and The News Team on AOC's Senate Run, Lobster Salad-Gate & the AI Race",
+   "link": "https://www.youtube.com/watch?v=P-Ku8dZ9vpY",
+   "source": "The Daily Show",
+   "why": "Stewart on the Nvidia investigation and the profit-driven AI race, plus AOC's Senate run.",
+   "minutes": null,
+   "image": "https://i1.ytimg.com/vi/P-Ku8dZ9vpY/hqdefault.jpg",
+   "tags": [
+    "comedy",
+    "us-politics",
+    "ai"
+   ],
+   "_at": "2026-12-12T12:12:57.079965-06:00"
+  },
+  {
+   "title": "Denis Villeneuve on Adapting Dune, Robert Pattinson's Voice and Zendaya's Sandworm Dance",
+   "link": "https://www.youtube.com/watch?v=e-x8wpqrz6I",
+   "source": "Letterboxd",
+   "why": "Villeneuve on how he approached the Dune books, especially the female characters. Sci-fi from a director he follows.",
+   "minutes": null,
+   "image": "https://i2.ytimg.com/vi/e-x8wpqrz6I/hqdefault.jpg",
+   "tags": [
+    "film-tv",
+    "books"
+   ],
+   "_at": "2026-12-12T12:12:57.079965-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "ICE Claims Authority to Investigate Its Own Shootings",
+   "link": "https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html",
+   "source": "NYT",
+   "why": "DHS memo conflicts with DOJ and FBI over who investigates.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-ice-memo-bkwm/10dc-ice-memo-bkwm-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-12T12:12:57.079965-06:00"
+  },
+  {
+   "title": "Serbian Authorities Are Not Ruling Out Sabotage in Belgrade Explosion",
+   "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html",
+   "source": "NYT",
+   "why": "Cause of the fatal blast still unknown.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12serbia-explosion-europe-jcpl/12serbia-explosion-europe-jcpl-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-12T12:12:57.079965-06:00"
+  },
+  {
+   "title": "Top Stories: iOS 27.3 Next Week, Apple's Early 2027 Release Plans",
+   "link": "https://www.macrumors.com/2026/12/12/top-stories-ios-27-3-next-week/",
+   "source": "MacRumors",
+   "why": "One-stop look at Apple's coming updates.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/12/top-stories-2026-12-12.jpg",
+   "tags": [
+    "apple"
+   ],
+   "_at": "2026-12-12T12:12:57.079965-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Aldous Harding: Train on the Island (review)",
+   "link": "https://whynow.co.uk/read/aldous-harding-train-on-the-island-review",
+   "why": "4AD art-folk album produced by John Parish (PJ Harvey). Sits near Cate Le Bon and Weyes Blood; reviewer calls it her most personal and still hard to decode. Released in May, so not new.",
+   "found_via": "Time's best albums of 2026 (#5)",
+   "tags": [
+    "music"
+   ],
+   "image": "https://spaces.whynow.co.uk/2026/06/AldousHarding-trainontheisland.jpg",
+   "_at": "2026-12-12T12:12:57.079965-06:00"
+  }
+ ],
+ "wildcard": {},
+ "skipped": 12
+}
