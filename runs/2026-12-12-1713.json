@@ -1,0 +1,88 @@
+{
+ "at": "2026-12-12T17:13:16.338379-06:00",
+ "notes": "Quiet Saturday evening. Reddit skipped. Votes/saves sync was rate-limited, so this run used the earlier saves.",
+ "must_see": [],
+ "read": [],
+ "watch": [
+  {
+   "title": "Donald Trump versus the Declaration of Independence",
+   "link": "https://www.youtube.com/watch?v=4aK3E5k2P2E",
+   "source": "Takes\u2122 by Jamelle Bouie",
+   "why": "Bouie's argument that Trump is pushing one of the worst strands of American political tradition forward.",
+   "minutes": null,
+   "image": "https://i1.ytimg.com/vi/4aK3E5k2P2E/hqdefault.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-12T17:13:16.338379-06:00"
+  },
+  {
+   "title": "Is GTA6's Airport Realistic?",
+   "link": "https://www.youtube.com/watch?v=GC7B2ronOWE",
+   "source": "Any Austin",
+   "why": "An aviation nerd checks GTA VI's airport against the real thing, a fun one while you're playing.",
+   "minutes": null,
+   "image": "https://i4.ytimg.com/vi/GC7B2ronOWE/hqdefault.jpg",
+   "tags": [
+    "games"
+   ],
+   "_at": "2026-12-12T17:13:16.338379-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
+   "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
+   "source": "NYT",
+   "why": "Multiple explosions at a TNT plant near Belgrade; cause still unclear.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/13/multimedia/12serbia-explosion-live-header-carr/13serbia-explosion-live-header-start-pjhv-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-12T17:13:16.338379-06:00"
+  },
+  {
+   "title": "The Final Midterms: What to Know About Louisiana's House Runoffs",
+   "link": "https://www.nytimes.com/2026/12/12/us/politics/the-final-midterms-what-to-know-about-louisianas-house-runoffs-on-saturday.html",
+   "source": "NYT",
+   "why": "Last House races of the cycle, in districts Trump won by 30+ points.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/12/us/12pol-louisiana-wtw/12pol-louisiana-wtw-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-12T17:13:16.338379-06:00"
+  },
+  {
+   "title": "Milwaukee Muslims Mourn After Shooting at Mosque",
+   "link": "https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-dawah-center-grief.html",
+   "source": "NYT",
+   "why": "Follow-up: community gathers to pray as leaders call for action on Islamophobia.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12nat-mosque-folo-btfg/12nat-mosque-folo-btfg-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-12T17:13:16.338379-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Voices of VR #1830: The Pigeon Ring (Venice Immersive Grand Prize)",
+   "link": "https://voicesofvr.com/1830-the-pigeon-ring-wins-venice-immersive-top-prize-with-moving-personal-story-and-3d-4d-gaussian-splats",
+   "why": "Kent Bye interviews the directors of this year's Venice Immersive winner, a 35-minute family drama built partly with 4D Gaussian splats. Audio only and the work itself isn't online yet, so this is a way in to the scene.",
+   "found_via": "Web search on Venice Immersive 2026",
+   "tags": [
+    "vr180",
+    "film-tv"
+   ],
+   "image": "https://voicesofvr.com/wp-content/uploads/2026/11/pigeon-ring.jpg",
+   "_at": "2026-12-12T17:13:16.338379-06:00"
+  }
+ ],
+ "wildcard": {},
+ "skipped": 6
+}
