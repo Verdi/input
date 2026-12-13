@@ -1,0 +1,126 @@
+{
+ "at": "2026-12-13T12:13:27.615108-06:00",
+ "notes": "Quiet Sunday. Mostly deals and rumor churn in the feeds, so a short page. Votes/saves could not be synced this run.",
+ "must_see": [],
+ "read": [],
+ "watch": [
+  {
+   "title": "You Can't Vibe Code Your Business Rules Into Lean",
+   "link": "https://www.youtube.com/watch?v=AXOGHQcxBY0",
+   "source": "Nate B Jones",
+   "why": "Formal verification is the quiet shift behind AI-written code: from a Lean proof attempt on the Riemann hypothesis to AWS's own verification work. Useful if you build apps with AI.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "ai",
+    "tech"
+   ],
+   "_at": "2026-12-13T12:13:27.615108-06:00"
+  },
+  {
+   "title": "Why AI is letting us do dumb things faster | Jeff Patton",
+   "link": "https://www.youtube.com/watch?v=asPA1ke_c8c",
+   "source": "Lenny's Podcast",
+   "why": "Jeff Patton wrote User Story Mapping. He argues AI speeds up building the wrong thing, a good check for your own app projects.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "ai",
+    "design"
+   ],
+   "_at": "2026-12-13T12:13:27.615108-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Lee Majors, star of The Six Million Dollar Man and The Fall Guy, dies at 87",
+   "link": "https://www.nytimes.com/2026/12/13/obituaries/lee-majors-dead.html",
+   "source": "NYT",
+   "why": "He played Col. Steve Austin in the 70s sci-fi series.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/13/obituaries/13majors-lee/13majors-lee-mediumSquareAt3X.jpg",
+   "tags": [
+    "film-tv",
+    "news"
+   ],
+   "_at": "2026-12-13T12:13:27.615108-06:00"
+  },
+  {
+   "title": "Trump wants 'denuclearization'; China appears to seek the opposite",
+   "link": "https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html",
+   "source": "NYT",
+   "why": "Trump meets Xi again as China's nuclear arsenal grows.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/10/science/00DC-G20-CHINA-NUKES/00DC-G20-CHINA-NUKES-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "world"
+   ],
+   "_at": "2026-12-13T12:13:27.615108-06:00"
+  },
+  {
+   "title": "Nithya Raman is sworn in as Los Angeles mayor",
+   "link": "https://www.nytimes.com/2026/12/13/us/raman-mayor-los-angeles.html",
+   "source": "NYT",
+   "why": "A new mayor takes office with the same hard problems.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13nat-raman-inauguration-01-gmvb/13nat-raman-inauguration-01-gmvb-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-13T12:13:27.615108-06:00"
+  },
+  {
+   "title": "Dune: Part Three opens December 18",
+   "link": "https://thefilmstage.com/dune-part-three-trailer-denis-villeneuve-concludes-his-sci-fi-trilogy",
+   "source": "The Film Stage",
+   "why": "Villeneuve ends his sci-fi trilogy this Friday, with Linus Sandgren shooting. The page is the first-trailer post from March.",
+   "minutes": null,
+   "image": "https://thefilmstage.com/wp-content/uploads/2026/03/Dune-Part-Three-1.jpg",
+   "tags": [
+    "film-tv"
+   ],
+   "_at": "2026-12-13T12:13:27.615108-06:00"
+  },
+  {
+   "title": "Gurman: Apple's 2027 roadmap, from new Macs to an iOS 28 multitasking overhaul",
+   "link": "https://www.macrumors.com/2026/12/13/new-apple-products-by-march-report/",
+   "source": "MacRumors",
+   "why": "One look at what Apple plans by March: iPhone 18e, iPhone 18 and updated products.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/06/MacBook-Neo-on-Yellow-Feature.jpg",
+   "tags": [
+    "apple",
+    "tech"
+   ],
+   "_at": "2026-12-13T12:13:27.615108-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "disassociated.com: HTML is dead, Markdown is the new Markup",
+   "link": "https://disassociated.com/html-dead-markdown-new-markup/",
+   "why": "A personal blog running since 1997, covering the IndieWeb and small web. This post covers Dave Winer's proposed Markdown Web, where you publish plain .md files and the browser renders them. Reads as a nod to Gruber.",
+   "found_via": "Web search on indie web blogs",
+   "tags": [
+    "indie-web",
+    "tech"
+   ],
+   "_at": "2026-12-13T12:13:27.615108-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Art21: Jordan Strafer's True Stories",
+  "link": "https://art21.org/2026/08/17/jordan-strafers-true-stories-new-art21-film-to-premiere-august-19-2026/",
+  "why": "A video artist who stages surreal re-enactments of real court cases and 80s pop psychology. This is the film about making TALK SHOW, shown at the 2026 Whitney Biennial. It is from August; the film is free on Art21's YouTube.",
+  "found_via": "Web search on Art21 new films",
+  "tags": [
+   "art",
+   "film-tv"
+  ],
+  "image": "https://art21.org/wp-content/uploads/2026/08/JordanStrafer_080326_AC_Mastering.01_00_39_10.Still022-1400x788.jpeg",
+  "_at": "2026-12-13T12:13:27.615108-06:00"
+ },
+ "skipped": 20
+}
