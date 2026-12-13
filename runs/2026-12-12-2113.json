@@ -1,0 +1,71 @@
+{
+ "at": "2026-12-12T21:13:22.798465-06:00",
+ "notes": "Quiet night, 4 new items. Reddit skipped. Votes sync failed, so picks follow the last synced votes.",
+ "must_see": [],
+ "read": [],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "Canada and India Reach Sweeping Trade Deal",
+   "link": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
+   "source": "NYT > Top Stories",
+   "why": "Carney calls it historic: tariffs cut or removed on 95 percent of trade between the two countries.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-Canada-Modi-bjhl/12int-Canada-Modi-bjhl-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-12T21:13:22.798465-06:00"
+  },
+  {
+   "title": "New Yorkers Gather, With Candles and Song, for Liang Jiecai's Vigil",
+   "link": "https://www.nytimes.com/2026/12/12/nyregion/liang-jiecai-vigil-nyc.html",
+   "source": "NYT > Top Stories",
+   "why": "Vigils across the country to remember Mr. Liang and push back on anti-Asian hate.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12met-liang-vigil-topart-01-tzmk/12met-liang-vigil-topart-01-tzmk-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-12T21:13:22.798465-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Five Books: the best award-winning science fiction of 2026",
+   "link": "https://fivebooks.com/best-books/award-winning-science-fiction-of-2026-sylvia-bishop/",
+   "why": "A short, opinionated reading list (Dec 2026) that includes Nnedi Okorafor's Death of the Author and Solvej Balle's time-loop novel, Book 3. A good way into this year's sci-fi.",
+   "found_via": "Web search on new sci-fi books",
+   "tags": [
+    "books"
+   ],
+   "_at": "2026-12-12T21:13:22.798465-06:00"
+  },
+  {
+   "name": "Out of the Ashes (Rory Mitchell, Nonny de la Pe\u00f1a)",
+   "link": "https://radiancefields.com/out-of-the-ashes-joins-sundance-2027-new-frontier",
+   "why": "A 26-minute Gaussian-splat documentary about the LA fires. It won the Venice Immersive jury prize and is headed to Sundance 2027 New Frontier. No online viewing yet, so this is the story and context.",
+   "found_via": "Web search on Gaussian splat immersive films",
+   "tags": [
+    "vr180",
+    "art"
+   ],
+   "image": "https://framerusercontent.com/images/fafN7JFYsOPqzUnx07LkKmdz2k.jpg?width=970&height=647",
+   "_at": "2026-12-12T21:13:22.798465-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Through the Depths of Time by Marzena Milowska",
+  "link": "https://marzenamilowska.co.uk/gaussian-splats",
+  "why": "A student VR film where every scene is a Gaussian splat built from an AI-generated image. The page has stills and exhibition notes, not a playable version.",
+  "found_via": "Radiance Fields write-up of the project",
+  "tags": [
+   "art",
+   "ai"
+  ],
+  "_at": "2026-12-12T21:13:22.798465-06:00"
+ },
+ "skipped": 2
+}
