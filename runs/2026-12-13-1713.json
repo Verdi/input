@@ -1,0 +1,102 @@
+{
+ "at": "2026-12-13T17:13:24.495722-06:00",
+ "notes": "Quiet Sunday evening, mostly NYT politics. Votes/saves could not be synced this run (connection reset), so earlier saves were used.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "Rare Earth Shortages Raise the Stakes for Trump's Meeting With Xi",
+   "link": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
+   "source": "NYT",
+   "why": "Metal prices outside China are over 100 times higher, which threatens chip and Nvidia supply. This is the real leverage in the Xi meeting.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14Biz-China-RareEarths-01-zkph/14Biz-China-RareEarths-01-zkph-mediumSquareAt3X.jpg",
+   "tags": [
+    "news",
+    "tech",
+    "world"
+   ],
+   "_at": "2026-12-13T17:13:24.495722-06:00"
+  }
+ ],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "Serbian factory blasts fit a pattern of mayhem, with no cause found yet",
+   "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html",
+   "source": "NYT",
+   "why": "Investigators have no answers on the explosives site blast or the vehicle plant fire.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-serbia-explosions-cqpt/13int-serbia-explosions-cqpt-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-13T17:13:24.495722-06:00"
+  },
+  {
+   "title": "Johnson, set to leave leadership, suggests he could also leave Congress",
+   "link": "https://www.nytimes.com/2026/12/13/us/politics/mike-johnson-congress.html",
+   "source": "NYT",
+   "why": "The House speaker is noncommittal about serving out his term.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13dc-johnson-lzth/13dc-johnson-lzth-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-13T17:13:24.495722-06:00"
+  },
+  {
+   "title": "Philadelphia to host the 2028 Democratic National Convention",
+   "link": "https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html",
+   "source": "NYT",
+   "why": "Aug. 7-10, 2028, in a key battleground state.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/11/multimedia/00pol-dem-2028-convention-hfo-SWAP-jbtv/00pol-dem-2028-convention-hfo-SWAP-jbtv-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-13T17:13:24.495722-06:00"
+  },
+  {
+   "title": "Justice made more music for GTA VI than the rest of their albums combined",
+   "link": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+   "source": "The Verge",
+   "why": "A GTA VI soundtrack note from the French duo. The Verge may be paywalled, so this is a one-liner.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Justice-X-Grand-Theft-Auto-6-art.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "games",
+    "music"
+   ],
+   "_at": "2026-12-13T17:13:24.495722-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Right Click Save",
+   "link": "https://www.rightclicksave.com/",
+   "why": "An online magazine on digital art and art-and-technology. The front page has fresh pieces, from Gehry's final museum to the record digital art gift to LACMA.",
+   "found_via": "Web search on new digital art shows",
+   "tags": [
+    "art",
+    "tech"
+   ],
+   "image": "https://www.rightclicksave.com/rcs-logo-og.png",
+   "_at": "2026-12-13T17:13:24.495722-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Behind the Stack with Ray Nayler, on Where the Axe Is Buried",
+  "link": "https://www.youtube.com/watch?v=KkepNqCX8ik",
+  "why": "A 36-minute talk with a former diplomat turned sci-fi writer about AI prime ministers, body-hopping tyrants and parallels with today's politics.",
+  "found_via": "Web search on 2026 sci-fi worth reading",
+  "tags": [
+   "books",
+   "ai"
+  ],
+  "_at": "2026-12-13T17:13:24.495722-06:00"
+ },
+ "skipped": 3
+}
