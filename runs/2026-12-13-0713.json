@@ -1,0 +1,108 @@
+{
+ "at": "2026-12-13T07:13:13.541267-06:00",
+ "notes": "Quiet Sunday. Few feed items; votes could not be read this run (API connection reset).",
+ "must_see": [],
+ "read": [
+  {
+   "title": "After a $1 Billion Gamble in the Gulf, the Guggenheim Is Struggling at Home",
+   "link": "https://www.nytimes.com/2026/12/13/arts/design/guggenheim-finances-endowment-abu-dhabi.html",
+   "source": "NYT",
+   "why": "The money story behind a museum opening Abu Dhabi while the New York flagship strains.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11cul-new-guggenheim-finances-04-tlvw/11cul-new-guggenheim-finances-04-tlvw-mediumSquareAt3X.jpg",
+   "tags": [
+    "art",
+    "news"
+   ],
+   "_at": "2026-12-13T07:13:13.541267-06:00"
+  },
+  {
+   "title": "14 Numbers That Tell the Story of the 2026 Midterm Elections",
+   "link": "https://www.nytimes.com/2026/12/13/us/politics/midterm-elections-by-the-numbers.html",
+   "source": "NYT",
+   "why": "A quick, final tally of the midterms now that Louisiana is settled.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13pol-midterms-by-the-numbers-topart-01-kjwp/13pol-midterms-by-the-numbers-topart-01-kjwp-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-13T07:13:13.541267-06:00"
+  }
+ ],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "Midterms end with Republican wins in Louisiana House runoffs",
+   "link": "https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html",
+   "source": "NYT",
+   "why": "Closes out the 2026 House races.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-13T07:13:13.541267-06:00"
+  },
+  {
+   "title": "Judge indefinitely blocks Trump administration from closing D.C. golf course",
+   "link": "https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html",
+   "source": "NYT",
+   "why": "Court fight over East Potomac Park.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12dc-golf-bvkj/12dc-golf-bvkj-mediumSquareAt3X-v2.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-13T07:13:13.541267-06:00"
+  },
+  {
+   "title": "How Ukrainians seized the Russian research vessel Professor Molchanov",
+   "link": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
+   "source": "NYT",
+   "why": "Ukraine's move to recoup some of what Russia took.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13arctic-ship-01-lcjq/13arctic-ship-01-lcjq-mediumSquareAt3X.jpg",
+   "tags": [
+    "world"
+   ],
+   "_at": "2026-12-13T07:13:13.541267-06:00"
+  },
+  {
+   "title": "Pope Leo XIV to make Archbishop Ronald Hicks of New York a cardinal",
+   "link": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
+   "source": "NYT",
+   "why": "Among the first seven cardinals Leo has named.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-pope-cardinals-pbqm/13int-pope-cardinals-pbqm-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-13T07:13:13.541267-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Kim Gordon: Play Me (2026)",
+   "link": "https://en.wikipedia.org/wiki/Play_Me_(Kim_Gordon_album)",
+   "why": "Short (under 30 min), trip-hop and avant-rap record from the Sonic Youth co-founder; TIME ranks it No. 10 of 2026. Close to St. Vincent and PJ Harvey territory. Reviews are mixed to strong.",
+   "found_via": "TIME's best albums of 2026 list",
+   "tags": [
+    "music"
+   ],
+   "_at": "2026-12-13T07:13:13.541267-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Yoshi Sodeoka",
+  "link": "https://en.wikipedia.org/wiki/Yoshi_Sodeoka",
+  "why": "New York artist who makes glitchy video-feedback animation and sound. His site is sodeoka.com. A door into analog/digital video art.",
+  "found_via": "Web search on generative video art",
+  "tags": [
+   "art"
+  ],
+  "_at": "2026-12-13T07:13:13.541267-06:00"
+ },
+ "skipped": 1
+}
