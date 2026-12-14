@@ -1,0 +1,120 @@
+{
+ "at": "2026-12-14T07:13:58.756377-06:00",
+ "notes": "Quiet Monday. Votes could not be read (API connection reset). Reddit skipped.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "Xi Warns Europe Not to Try to Cut China Out",
+   "link": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html",
+   "source": "NYT",
+   "why": "The G20 trade fight is the biggest story of the day: China, Europe and the US all pulling at each other.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14int-china-g20-bkpf/14int-china-g20-bkpf-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-14T07:13:58.756377-06:00"
+  },
+  {
+   "title": "A.O.C. Isn't Running for President. Which Progressive Should Instead?",
+   "link": "https://www.nytimes.com/2026/12/14/opinion/aoc-presidential-campaign-candidates.html",
+   "source": "NYT",
+   "why": "Early 2028 Democratic field analysis, from a paper you subscribe to.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14sunkara1-qjkg/14sunkara1-qjkg-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-14T07:13:58.756377-06:00"
+  },
+  {
+   "title": "Horror Films Love a Possessed Woman. Yes, It's an Allegory.",
+   "link": "https://www.nytimes.com/2026/12/14/magazine/horror-possession-young-women.html",
+   "source": "NYT Magazine",
+   "why": "Film analysis in the vein of the Eggers and A24 horror you follow.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "film-tv"
+   ],
+   "_at": "2026-12-14T07:13:58.756377-06:00"
+  }
+ ],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "Arc browser for Mac stops working December 22; export your Spaces before then",
+   "link": "https://www.macrumors.com/2026/12/14/arc-browser-mac-will-stop-working-december-22/",
+   "source": "MacRumors",
+   "why": "Account data requests close December 15.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/12/arc-logo-hero-2560x1440-1.jpg",
+   "tags": [
+    "tech"
+   ],
+   "_at": "2026-12-14T07:13:58.756377-06:00"
+  },
+  {
+   "title": "Israel starts long-awaited inquiry into the Oct. 7 attacks",
+   "link": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
+   "source": "NYT",
+   "why": "",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14israel-enquiry-swap-vqtk/14israel-enquiry-swap-vqtk-mediumSquareAt3X.jpg",
+   "tags": [
+    "world"
+   ],
+   "_at": "2026-12-14T07:13:58.756377-06:00"
+  },
+  {
+   "title": "Xbox walks back profanity suspensions over a GTA 6 achievement",
+   "link": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
+   "source": "The Verge",
+   "why": "You are playing GTA VI.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS540_GTA_VI_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "games"
+   ],
+   "_at": "2026-12-14T07:13:58.756377-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "WEBSITES WEBSITES WEBSITES!",
+   "link": "https://websiteswebsiteswebsites.net",
+   "why": "Rhizome's 30th-anniversary show of 20 browser-based artworks you can open now, in four sections (Anarchy, Abstraction, Poetic Computing, Ghosts). It includes Rafael Rozendaal, Petra Cortright and Molly Soda.",
+   "found_via": "Web search on net art",
+   "tags": [
+    "art",
+    "indie-web"
+   ],
+   "image": "https://websiteswebsiteswebsites.net/og-image.png",
+   "_at": "2026-12-14T07:13:58.756377-06:00"
+  },
+  {
+   "name": "Hugh Howey confirms a new Silo trilogy set in Silo 40",
+   "link": "https://wisevoter.com/world/2026/12/14/silo-hugh-howey-new-trilogy",
+   "why": "Howey says on Reddit that the books come after Silo season 4. Wisevoter is a secondary report and I could not find the original post, so treat it as unconfirmed.",
+   "found_via": "Web search on Hugh Howey",
+   "tags": [
+    "books"
+   ],
+   "image": "https://images.highwise.com/stories/563453-1797213473151.jpg",
+   "_at": "2026-12-14T07:13:58.756377-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Webb finds newborn planets that flare like stars",
+  "link": "https://www.space.com/astronomy/exoplanets/james-webb-space-telescope-discovers-some-planets-might-flare-like-stars-were-seeing-a-lot-of-things-that-weve-never-seen-before",
+  "why": "Webb saw young planet-mass objects in Orion flaring like stars, which hints at very strong magnetic fields (Space.com, Dec 10).",
+  "found_via": "Web search on Webb",
+  "tags": [
+   "science"
+  ],
+  "image": "https://cdn.mos.cms.futurecdn.net/FpXSjrbzxdFoEyRqSPuYhM-2000-80.png",
+  "_at": "2026-12-14T07:13:58.756377-06:00"
+ },
+ "skipped": 9
+}
