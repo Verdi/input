@@ -1,0 +1,218 @@
+{
+ "at": "2026-12-15T12:13:22.952504-06:00",
+ "notes": "Quiet afternoon. Reddit skipped. Votes/saves sync failed (connection reset), used last saved votes and saves.",
+ "must_see": [
+  {
+   "title": "Rubio, Vance and Musk Party With Russia\u2019s Lavrov at G20 Dinner Hosted by Trump",
+   "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html",
+   "source": "NYT",
+   "why": "Top US officials and Musk dining with Russia\u2019s foreign minister is the G20 story that matters on a day Ukraine talks are in doubt.",
+   "minutes": [
+    "us-politics",
+    "world"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/15/us/15g20-live-russia-rubio/15g20-live-russia-rubio-mediumSquareAt3X.png",
+   "tags": null,
+   "_at": "2026-12-15T12:13:22.952504-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "With Each Pro-Russia Move by Trump, Ukrainians\u2019 Faith in Talks Evaporates",
+   "link": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html",
+   "source": "NYT",
+   "why": "The Ukrainian view of the G20 and the Christmas ceasefire push, a good pair with the Lavrov dinner.",
+   "minutes": [
+    "world",
+    "us-politics"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-ukraine-pressure-wbml/15int-ukraine-pressure-wbml-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-15T12:13:22.952504-06:00"
+  },
+  {
+   "title": "How Russian Operators Used AI to Lure Foreigners Into War in Ukraine",
+   "link": "https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html",
+   "source": "NYT",
+   "why": "A concrete, unhyped look at AI being used for recruitment in a real war.",
+   "minutes": [
+    "ai",
+    "world"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-ai-gfbw/15dc-ai-gfbw-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-15T12:13:22.952504-06:00"
+  },
+  {
+   "title": "The U.S. Has the Chips but China Controls the Robots",
+   "link": "https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html",
+   "source": "NYT",
+   "why": "Where the US-China tech race actually stands once you look past chips.",
+   "minutes": [
+    "tech",
+    "world"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16Biz-China-Tech-Controls-01-tqfz/16Biz-China-Tech-Controls-01-tqfz-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-15T12:13:22.952504-06:00"
+  },
+  {
+   "title": "The AIDS Stack: a HyperCard program from 1987",
+   "link": "https://kottke.org/26/12/0050163-the-aids-stack",
+   "source": "kottke.org",
+   "why": "A 1987 HyperCard work preserved by Rhizome. You voted up HyperCard last month, and this one is real history.",
+   "minutes": [
+    "art",
+    "indie-web"
+   ],
+   "image": "https://kottke.org/images/unfurls/thumb-50163-71a84894.jpg",
+   "tags": null,
+   "_at": "2026-12-15T12:13:22.952504-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "AirDrop Kept Failing on Apple Vision Pro, So I Built a Free Fix",
+   "link": "https://www.youtube.com/watch?v=tGJ7cYXBjUQ",
+   "source": "Hugh Hou",
+   "why": "Fixes moving big files to the Vision Pro, a pain point in a VR180 workflow.",
+   "minutes": [
+    "vr180",
+    "apple"
+   ],
+   "image": "https://i1.ytimg.com/vi/tGJ7cYXBjUQ/hqdefault.jpg",
+   "tags": null,
+   "_at": "2026-12-15T12:13:22.952504-06:00"
+  },
+  {
+   "title": "The Virus That Can\u2019t Be Defeated",
+   "link": "https://www.youtube.com/watch?v=h_eoe--f5Jk",
+   "source": "Kurzgesagt",
+   "why": "New Kurzgesagt explainer.",
+   "minutes": [
+    "science"
+   ],
+   "image": "https://i1.ytimg.com/vi/h_eoe--f5Jk/hqdefault.jpg",
+   "tags": null,
+   "_at": "2026-12-15T12:13:22.952504-06:00"
+  },
+  {
+   "title": "Writer Antonio Scurati: Why I Needed To Write About Mussolini",
+   "link": "https://www.youtube.com/watch?v=G8G3vfBShR4",
+   "source": "Louisiana Channel",
+   "why": "Louisiana Channel author interview. Timely, given your interest in the politics of the moment.",
+   "minutes": [
+    "books",
+    "world"
+   ],
+   "image": "https://i4.ytimg.com/vi/G8G3vfBShR4/hqdefault.jpg",
+   "tags": null,
+   "_at": "2026-12-15T12:13:22.952504-06:00"
+  },
+  {
+   "title": "How on earth does Google keep taking the AI lead?",
+   "link": "https://www.youtube.com/watch?v=fWtz2rP38vs",
+   "source": "Lenny's Podcast",
+   "why": "A strategy-level look at how the AI race shifted, not hype.",
+   "minutes": [
+    "ai",
+    "tech"
+   ],
+   "image": "https://i3.ytimg.com/vi/fWtz2rP38vs/hqdefault.jpg",
+   "tags": null,
+   "_at": "2026-12-15T12:13:22.952504-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
+   "link": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
+   "source": "NYT",
+   "why": "",
+   "minutes": [
+    "science",
+    "news"
+   ],
+   "image": "https://static01.nyt.com/images/2026/10/19/multimedia/SCI-CANCER-TEST-HFO-stillpromo/SCI-CANCER-TEST-HFO-stillpromo-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-15T12:13:22.952504-06:00"
+  },
+  {
+   "title": "First iOS 27.4 beta is out (Safari password check, new emoji expected)",
+   "link": "https://www.macrumors.com/2026/12/15/first-ios-27-4-beta-now-available/",
+   "source": "MacRumors",
+   "why": "",
+   "minutes": [
+    "apple"
+   ],
+   "image": "https://images.macrumors.com/article-new/2026/12/iOS-27.4-General-Feature.jpg",
+   "tags": null,
+   "_at": "2026-12-15T12:13:22.952504-06:00"
+  },
+  {
+   "title": "Wikimedia says its hardware costs have tripled, and AI bot traffic isn\u2019t helping",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+   "source": "The Verge",
+   "why": "",
+   "minutes": [
+    "tech",
+    "ai"
+   ],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/acastro_STK013_02.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": null,
+   "_at": "2026-12-15T12:13:22.952504-06:00"
+  },
+  {
+   "title": "Tesla gets the green light for FSD rollout in Europe",
+   "link": "https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout",
+   "source": "The Verge",
+   "why": "",
+   "minutes": [
+    "tech"
+   ],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/gettyimages-2233586805.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": null,
+   "_at": "2026-12-15T12:13:22.952504-06:00"
+  },
+  {
+   "title": "Apple promotes Creator Studio with new Final Cut Pro and Logic Pro tutorial videos",
+   "link": "https://www.macrumors.com/2026/12/15/apple-creator-studio-tutorial-videos/",
+   "source": "MacRumors",
+   "why": "",
+   "minutes": [
+    "apple",
+    "filmmaking"
+   ],
+   "image": "https://images.macrumors.com/article-new/2026/01/Apple-Creator-Studio.jpg",
+   "tags": null,
+   "_at": "2026-12-15T12:13:22.952504-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Spatial Interrogations, Or the Color of the Sky (Artur Neufeld)",
+   "link": "https://media.ccc.de/v/da83bd0a-bbbb-51e6-af01-9295ce0eebbb",
+   "why": "A 36-minute video essay that compares Gaussian splatting to how memory blurs at the edges. It's from 2024 but free to watch or download, and it sits next to your VR180 and spatial video work.",
+   "found_via": "Web search on Gaussian splat art",
+   "tags": [
+    "vr180",
+    "art"
+   ],
+   "image": "https://static.media.ccc.de/media/congress/2024/230-da83bd0a-bbbb-51e6-af01-9295ce0eebbb_preview.jpg",
+   "_at": "2026-12-15T12:13:22.952504-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Bullet Time (Online): The Matrix rooftop shot rebuilt as a Gaussian splat",
+  "link": "https://www.media.mit.edu/projects/bullet-time-online-gaussian-splat-reconsof-the/overview/",
+  "why": "MIT Media Lab's Yufeng Zhao rebuilt 237 frames of The Matrix bullet-time shot as a space you can orbit. Leave the original camera path and it falls apart on purpose.",
+  "found_via": "Web search on Gaussian splat film",
+  "tags": [
+   "film-tv",
+   "art"
+  ],
+  "image": "https://dam-prod.media.mit.edu/thumb/2026/04/13/browser-ui-optimised.mp4.gif.1400x1400.gif",
+  "_at": "2026-12-15T12:13:22.952504-06:00"
+ },
+ "skipped": 34
+}
