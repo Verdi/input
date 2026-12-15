@@ -1,0 +1,155 @@
+{
+ "at": "2026-12-15T17:13:06.236267-06:00",
+ "notes": "Quiet evening, G20 and Comey news. Votes could not be read (API connection reset). Reddit skipped.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "Before Judge Dismissed Charges, a Grand Jury Also Rejected Efforts to Indict Comey",
+   "link": "https://www.nytimes.com/2026/12/15/us/politics/doj-grand-jury-comey-indictment.html",
+   "source": "NYT",
+   "why": "New detail on a pattern of failed prosecutions by the Trump DOJ, beyond the dismissal headline.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/15/multimedia/dc-comey-gkhq/dc-comey-gkhq-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-15T17:13:06.236267-06:00"
+  },
+  {
+   "title": "Rubio and Witkoff Appear Split on Russia's Intentions for Ukraine",
+   "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-advisers-split-ukraine.html",
+   "source": "NYT",
+   "why": "Shows the open split inside the administration while Trump is at the G20.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-kushner-putin-mgwf/15dc-kushner-putin-mgwf-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "world"
+   ],
+   "_at": "2026-12-15T17:13:06.236267-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "I Built My Own DataCenter.",
+   "link": "https://www.youtube.com/watch?v=9Xr_KouJK38",
+   "source": "Space Design Warehouse",
+   "why": "A home-built data center in a small-space design channel you follow; a build, not a review.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "small-spaces",
+    "tech"
+   ],
+   "_at": "2026-12-15T17:13:06.236267-06:00"
+  },
+  {
+   "title": "Lost Footage From Star Wars: The Empire Strikes Back",
+   "link": "https://kottke.org/26/12/lost-footage-from-star-wars-the-empire-strikes-back",
+   "source": "kottke.org",
+   "why": "About 14 minutes of silent live shots and animated storyboards, rescued from a Lucasfilm dumpster; film-craft history.",
+   "minutes": 14,
+   "image": "https://i.ytimg.com/vi/YLASvQ2c4E0/maxresdefault.jpg",
+   "tags": [
+    "film-tv",
+    "filmmaking"
+   ],
+   "_at": "2026-12-15T17:13:06.236267-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Trump says he'll discuss AI 'guardrails' with Xi after G20",
+   "link": "https://www.youtube.com/watch?v=yYL5oES9Rg0",
+   "source": "PBS NewsHour",
+   "why": "AI policy meets the G20.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "ai",
+    "us-politics"
+   ],
+   "_at": "2026-12-15T17:13:06.236267-06:00"
+  },
+  {
+   "title": "Apple Begins Mac Mini Final Assembly in Houston",
+   "link": "https://daringfireball.net/linked/2026/12/15/mac-mini-houston",
+   "source": "Daring Fireball",
+   "why": "Gruber contrasts Ternus's X post with the fuller Newsroom statement.",
+   "minutes": null,
+   "image": "https://daringfireball.net/graphics/df-wide-card.png",
+   "tags": [
+    "apple",
+    "tech"
+   ],
+   "_at": "2026-12-15T17:13:06.236267-06:00"
+  },
+  {
+   "title": "The New York Times reaches AI licensing deal with Google",
+   "link": "https://www.nytco.com/press/the-new-york-times-and-google-expand-relationship-to-include-a-i-content-agreement/",
+   "source": "NYT Company",
+   "why": "Your paper licenses its content to Google's AI.",
+   "minutes": null,
+   "image": "https://nytco-assets.nytimes.com/2019/08/facebook-1200x630.png",
+   "tags": [
+    "ai",
+    "news"
+   ],
+   "_at": "2026-12-15T17:13:06.236267-06:00"
+  },
+  {
+   "title": "The F.D.A. Has Approved a Cancer-Detecting Blood Test. Should You Get One?",
+   "link": "https://www.nytimes.com/2026/12/15/well/fda-cancer-blood-test.html",
+   "source": "NYT",
+   "why": "Grail's Galleri test: what it can and can't do.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/15/well/WELL-HFO-MCED-GUIDANCE1/WELL-HFO-MCED-GUIDANCE1-mediumSquareAt3X.jpg",
+   "tags": [
+    "science",
+    "news"
+   ],
+   "_at": "2026-12-15T17:13:06.236267-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Marzena Milowska: Through the Depths of Time (Gaussian splat VR thesis film)",
+   "link": "https://radiancefields.com/stepping-inside-an-ai-generated-film-with-gaussian-splats",
+   "why": "Writeup of an MFA film built from AI images turned into Gaussian splats and animated in Unreal. The article has the workflow but no embedded demo.",
+   "found_via": "Web search on Gaussian splat art",
+   "tags": [
+    "vr180",
+    "filmmaking",
+    "art"
+   ],
+   "image": "https://framerusercontent.com/images/lbuS1QnQKW5dwVt0GIaGThDmg.jpg?width=2450&height=1368",
+   "_at": "2026-12-15T17:13:06.236267-06:00"
+  },
+  {
+   "name": "Disassembled Forms: New music for December 2026",
+   "link": "https://disassembledforms.substack.com/p/new-music-for-december-2026",
+   "why": "A monthly, one-person music roundup with a line on each record: ambient, folk and jazz-adjacent picks. Not the usual lists.",
+   "found_via": "Web search on December 2026 indie albums",
+   "tags": [
+    "music",
+    "indie-web"
+   ],
+   "image": "https://substackcdn.com/image/fetch/$s_!sVhP!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc42a2872-20d1-4422-b75b-4284132c4c60_1800x1000.jpeg",
+   "_at": "2026-12-15T17:13:06.236267-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Jay Wamsted: I solved the cell phone problem in my classroom",
+  "link": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+  "why": "A teacher's low-tech fix: he puts his own phone in the 'phone hotel' too. Free to read.",
+  "found_via": "kottke.org outbound link",
+  "tags": [
+   "design",
+   "tech"
+  ],
+  "image": "https://substackcdn.com/image/fetch/$s_!TsQk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.4937!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fde9006ee-aee8-4b13-87f7-2b70307edce2_2316x1853.jpeg",
+  "_at": "2026-12-15T17:13:06.236267-06:00"
+ },
+ "skipped": 36
+}
