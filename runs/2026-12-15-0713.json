@@ -1,0 +1,100 @@
+{
+ "at": "2026-12-15T07:13:24.024156-06:00",
+ "notes": "Quiet Tuesday morning. Reddit skipped. Votes/saves sync failed (connection reset), so used the last known saves.",
+ "must_see": [
+  {
+   "title": "Trump Says U.S. and China Will Extend Trade Agreement (monologue + A Closer Look)",
+   "link": "https://www.youtube.com/watch?v=H91ENYPs9nU",
+   "source": "Late Night with Seth Meyers",
+   "why": "Today's A Closer Look, with the China trade extension in the monologue.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "comedy",
+    "us-politics"
+   ],
+   "_at": "2026-12-15T07:13:24.024156-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel's Prime Minister",
+   "link": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
+   "source": "NYT",
+   "why": "The inside story of a major change of government in Israel; NYT, so no paywall for you.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/14/multimedia/00int-israel-eisenkot-ticktock-1-bfzj/00int-israel-eisenkot-ticktock-1-bfzj-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-15T07:13:24.024156-06:00"
+  }
+ ],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "Plane collision at JFK leaves at least 3 injured",
+   "link": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html",
+   "source": "NYT",
+   "why": "One plane backed into another on a terminal ramp.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15xp-plane-collision-handout/15xp-plane-collision-handout-mediumSquareAt3X-v2.jpg",
+   "tags": [
+    "news"
+   ],
+   "_at": "2026-12-15T07:13:24.024156-06:00"
+  },
+  {
+   "title": "Apple TV and Apple Arcade now bundled with iCloud+ in more countries",
+   "link": "https://www.macrumors.com/2026/12/15/apple-tv-arcade-bundled-with-icloud-more-countries/",
+   "source": "MacRumors",
+   "why": "Apple services bundle widens.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/07/General-iCloud-App-Feature.jpg",
+   "tags": [
+    "apple"
+   ],
+   "_at": "2026-12-15T07:13:24.024156-06:00"
+  },
+  {
+   "title": "Apple begins shipping Mac minis assembled in Texas",
+   "link": "https://www.macrumors.com/2026/12/15/apple-begins-shipping-mac-minis-assembled-in-texas/",
+   "source": "MacRumors",
+   "why": "First US-assembled Mac minis ship from Houston.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/08/mac-mini-2026-blue.jpg",
+   "tags": [
+    "apple",
+    "tech"
+   ],
+   "_at": "2026-12-15T07:13:24.024156-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Sylvan Esso: Ow \u221e (first album in four years)",
+   "link": "https://www.thelineofbestfit.com/news/sylvan-esso-announce-first-new-album-in-four-years-ow",
+   "why": "A band from your current rotation with a new self-released album (Sept 2026) and a tour into 2027. Not brand new, but easy to miss.",
+   "found_via": "Web search on new albums from artists you play",
+   "tags": [
+    "music"
+   ],
+   "image": "https://cdn.craft.cloud/3747bbfe-07db-499d-aa3d-b239ba21c062/assets/images/SYLVAN-ESSO-LEAD-PHOTO-By-Tonje-Thilesen.jpg?fit=cover&format=webp&quality=100&width=1200&s=faJbihYg80pa7uoPBlWZsLLW5HsifIHpZxvaEZqEACI",
+   "_at": "2026-12-15T07:13:24.024156-06:00"
+  },
+  {
+   "name": "Ryoji Ikeda",
+   "link": "https://www.ryojiikeda.com/?lang=en",
+   "why": "Data-driven audiovisual art. His data-cosm show runs in London until Jan 31. The site is mostly a project catalog and exhibition list, not playable works.",
+   "found_via": "Web search on video and sound artists",
+   "tags": [
+    "art",
+    "music"
+   ],
+   "_at": "2026-12-15T07:13:24.024156-06:00"
+  }
+ ],
+ "wildcard": {},
+ "skipped": 7
+}
