@@ -1,0 +1,129 @@
+{
+ "at": "2026-12-16T17:08:32.992682-06:00",
+ "notes": "Quiet Wednesday evening. Votes API unreachable. Few strong feed items, so a short page.",
+ "must_see": [
+  {
+   "title": "Murder Charges in Alex Pretti Shooting Signal Democrats' New Fight on Immigration",
+   "link": "https://www.nytimes.com/2026/12/16/us/jesus-ochoa-pretti-killing-democrats-immigration.html",
+   "source": "NYT",
+   "why": "A federal agent is charged with murder, and Democrats are using state power to hold the administration accountable.",
+   "minutes": [
+    "us-politics",
+    "news"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16nat-pretti-accountability-1-hcvm/16nat-pretti-accountability-1-hcvm-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-16T17:08:32.992682-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "Frank Lantz and Nate Morse on a Go champion vs. a superhuman AI (via kottke)",
+   "link": "https://franklantz.substack.com/p/go-lives",
+   "source": "Frank Lantz (via kottke.org)",
+   "why": "A game designer and a Go teacher on what a top human learned playing KataGo with a two-stone handicap.",
+   "minutes": [
+    "ai",
+    "games"
+   ],
+   "image": "https://substackcdn.com/image/fetch/$s_!_hlZ!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6dd28391-e36b-4fb5-90ad-e76cbb62517a_700x438.jpeg",
+   "tags": null,
+   "_at": "2026-12-16T17:08:32.992682-06:00"
+  },
+  {
+   "title": "No Trump Official Has Faced the Grilling Lutnick Is About to Get",
+   "link": "https://www.nytimes.com/2026/12/16/us/politics/lutnick-republicans-senate.html",
+   "source": "NYT",
+   "why": "Even Republicans are expected to press the commerce secretary, with Nvidia chip exports in the mix.",
+   "minutes": [
+    "us-politics",
+    "tech"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-lutnick-cbhz/16dc-lutnick-cbhz-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-16T17:08:32.992682-06:00"
+  }
+ ],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "Four states sue OpenAI, Anthropic and others over 'catastrophic' AI risks",
+   "link": "https://www.macrumors.com/2026/12/16/ai-risk-lawsuit-states/",
+   "source": "MacRumors",
+   "why": "Bipartisan attorneys general want high-risk training paused until models are shown safe.",
+   "minutes": [
+    "ai",
+    "news"
+   ],
+   "image": "https://images.macrumors.com/article-new/2025/12/openai-logo-orange.jpg",
+   "tags": null,
+   "_at": "2026-12-16T17:08:32.992682-06:00"
+  },
+  {
+   "title": "Apple Store employees say Vision Pro 'feels like a dead product'",
+   "link": "https://www.macrumors.com/2026/12/16/vision-pro-in-store-sales-dead/",
+   "source": "MacRumors",
+   "why": "In-store pickup is gone at most US stores; relevant to your spatial work.",
+   "minutes": [
+    "apple",
+    "vr180"
+   ],
+   "image": "https://images.macrumors.com/article-new/2023/11/Apple-WWCD23-Vision-Pro-EyeSight-230605.jpg",
+   "tags": null,
+   "_at": "2026-12-16T17:08:32.992682-06:00"
+  },
+  {
+   "title": "Anna's Archive shuts down after enforcement action",
+   "link": "https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/",
+   "source": "Waxy.org / TorrentFreak",
+   "why": "The huge volunteer shadow library may be gone for good.",
+   "minutes": [
+    "tech",
+    "books"
+   ],
+   "image": "https://torrentfreak.com/images/books-long.png",
+   "tags": null,
+   "_at": "2026-12-16T17:08:32.992682-06:00"
+  },
+  {
+   "title": "Thousands flee by sea as Haiti gang raid unravels",
+   "link": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
+   "source": "NYT",
+   "why": "A big anti-gang offensive failed to protect civilians.",
+   "minutes": [
+    "world",
+    "news"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-haiti-flee-kfgp/16int-haiti-flee-kfgp-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-16T17:08:32.992682-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Music Thing Modular: Goldfinger",
+   "link": "https://www.musicthing.co.uk/Goldfinger",
+   "why": "A gold touch-sensitive matrix mixer you play with your fingers, from a small synth-hardware maker. Page has patches, inspirations and videos.",
+   "found_via": "kottke.org",
+   "tags": [
+    "music",
+    "design"
+   ],
+   "image": "https://musicthing.co.uk/images/goldfinger-900.png",
+   "_at": "2026-12-16T17:08:32.992682-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "iPhone 1.0 (2007) simulator",
+  "link": "https://2007.mobile",
+  "why": "A browser emulator of the original iPhone OS. Nostalgia for the Apple design era you care about.",
+  "found_via": "kottke.org",
+  "tags": [
+   "apple",
+   "design"
+  ],
+  "image": "https://iphone.files.garden/releases/bc87c6b14984b0c9f72d37f8/og-image.png",
+  "_at": "2026-12-16T17:08:32.992682-06:00"
+ },
+ "skipped": 30
+}
