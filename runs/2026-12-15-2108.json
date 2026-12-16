@@ -1,0 +1,150 @@
+{
+ "at": "2026-12-15T21:08:24.482699-06:00",
+ "notes": "Quiet evening after the G20. Votes API unreachable. Kottke skipped (weekly cap used).",
+ "must_see": [
+  {
+   "title": "Trump Brings the G20 Into His World, on His Terms, and With His Brand",
+   "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-g20-host-properties.html",
+   "source": "NYT",
+   "why": "The G20 was held at Trump's own resorts. He says the money is 'peanuts'.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-trump-top-bpjz/15dc-trump-top-bpjz-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "world"
+   ],
+   "_at": "2026-12-15T21:08:24.482699-06:00"
+  },
+  {
+   "title": "G20 ends with divisions over Russia and Ukraine war on full display",
+   "link": "https://www.youtube.com/watch?v=qPvp8VwK_KA",
+   "source": "PBS NewsHour",
+   "why": "The wrap-up of the summit: Russia got a prominent role and the joint declaration shows the split.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-15T21:08:24.482699-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "Media Is Tech and Tech Is Media. Whether That's Good for You Is an Open Question.",
+   "link": "https://www.nytimes.com/2026/12/15/business/media/tech-media-consolidation.html",
+   "source": "NYT",
+   "why": "The new media columnist's first look at Silicon Valley taking over media.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/16/business/00biz-mediated/00biz-mediated-mediumSquareAt3X.jpg",
+   "tags": [
+    "tech",
+    "news"
+   ],
+   "_at": "2026-12-15T21:08:24.482699-06:00"
+  },
+  {
+   "title": "Everything New in iOS 27.4 Beta 1",
+   "link": "https://www.macrumors.com/guide/ios-27-4-beta-features/",
+   "source": "MacRumors",
+   "why": "Apple started the next OS beta right after 27.3. Here is what is in it.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/09/iOS-27.4-Next-to-iPhone.jpg",
+   "tags": [
+    "apple"
+   ],
+   "_at": "2026-12-15T21:08:24.482699-06:00"
+  }
+ ],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "Dashcam video shows the last moments of Olivia Kim Quinn, shot in San Francisco",
+   "link": "https://www.nytimes.com/2026/12/15/us/sf-road-rage-shooting-dashcam-olivia-quinn.html",
+   "source": "NYT",
+   "why": "",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15nat-sf-road-rage-bwjf/15nat-sf-road-rage-bwjf-mediumSquareAt3X.jpg",
+   "tags": [
+    "news"
+   ],
+   "_at": "2026-12-15T21:08:24.482699-06:00"
+  },
+  {
+   "title": "Immigration officer charged with second-degree murder in the death of Alex Pretti",
+   "link": "https://www.youtube.com/watch?v=MH0uT74F6zE",
+   "source": "PBS NewsHour",
+   "why": "",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-15T21:08:24.482699-06:00"
+  },
+  {
+   "title": "Gina Raimondo says Lutnick 'unwound' safeguards on AI chip exports to China",
+   "link": "https://www.youtube.com/watch?v=yg5JifCS_4g",
+   "source": "PBS NewsHour",
+   "why": "",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "ai",
+    "us-politics"
+   ],
+   "_at": "2026-12-15T21:08:24.482699-06:00"
+  },
+  {
+   "title": "Two air traffic controllers fired over the night of the deadly LaGuardia crash",
+   "link": "https://www.nytimes.com/2026/12/15/nyregion/laguardia-crash-air-traffic-controllers-fired.html",
+   "source": "NYT",
+   "why": "",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/03/23/multimedia/15met-laguardia-atc/15met-laguardia-atc-mediumSquareAt3X.jpg",
+   "tags": [
+    "news"
+   ],
+   "_at": "2026-12-15T21:08:24.482699-06:00"
+  },
+  {
+   "title": "Gemini's Mac computer use feature is now free",
+   "link": "https://www.macrumors.com/2026/12/15/gemini-mac-computer-use-free/",
+   "source": "MacRumors",
+   "why": "",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/04/gemini-for-mac-app-google.jpg",
+   "tags": [
+    "ai",
+    "apple"
+   ],
+   "_at": "2026-12-15T21:08:24.482699-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "SOAK: decembers",
+   "link": "https://www.song-bar.com/album-releases/soak-decembers-album-review",
+   "why": "The Irish songwriter's fourth album, out Dec 4 on Rough Trade. She wrote it in silence while an autoimmune illness affected her voice. Folk-rooted, close to Julia Jacklin and Phoebe Bridgers.",
+   "found_via": "Web search on new indie albums",
+   "tags": [
+    "music"
+   ],
+   "_at": "2026-12-15T21:08:24.482699-06:00"
+  },
+  {
+   "name": "Distributing VR180 Films (Alaric Hamacher)",
+   "link": "https://spatialmedia.dev/articles/vr180-distribution/vr180-distribution.html",
+   "why": "A practical 2026 guide to releasing your own VR180 film. It covers YouTube, DeoVR, Apple's catalog and headset app stores, with a layered release plan.",
+   "found_via": "Web search on VR180 releases",
+   "tags": [
+    "vr180",
+    "filmmaking"
+   ],
+   "image": "https://spatialmedia.dev/articles/vr180-distribution/images/apple-immersive-boundless.jpg",
+   "_at": "2026-12-15T21:08:24.482699-06:00"
+  }
+ ],
+ "wildcard": {},
+ "skipped": 12
+}
