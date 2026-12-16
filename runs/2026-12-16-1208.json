@@ -1,0 +1,190 @@
+{
+ "at": "2026-12-16T12:08:43.040543-06:00",
+ "notes": "Quiet midday. Votes sync failed (connection reset); Reddit paused.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "AI Comes for Quantum Field Theory, Partially Solving the Yang-Mills Millennium Problem",
+   "link": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209",
+   "source": "Quanta Magazine (via kottke.org)",
+   "why": "Two research groups used AI to partly construct a Yang-Mills field. It is a real shift in what AI can do in hard science, not hype.",
+   "minutes": [
+    "ai",
+    "science"
+   ],
+   "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/YangMillsAI-crKristinaArmtiage-Social.jpg",
+   "tags": null,
+   "_at": "2026-12-16T12:08:43.040543-06:00"
+  },
+  {
+   "title": "When the Nazis Stole Our Photo Trove",
+   "link": "https://www.nytimes.com/2026/12/15/world/europe/nazis-nyt-photos-monuments-men.html",
+   "source": "NYT",
+   "why": "A history and art story: looted photo archives and the Monuments Men who returned them. NYT, so you can read it.",
+   "minutes": [
+    "art",
+    "world"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/08/multimedia/00-PROJECTS-175-PARIS-ARCHIVES-BURGESS-11-bgcj/00-PROJECTS-175-PARIS-ARCHIVES-BURGESS-11-bgcj-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-16T12:08:43.040543-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "The Infinite Ways of Being CFGNY",
+   "link": "https://www.youtube.com/watch?v=I3K8WzHzU-I",
+   "source": "Art21",
+   "why": "Art21 profile of the CFGNY collective and how they work together as artists and designers.",
+   "minutes": [
+    "art",
+    "design"
+   ],
+   "image": null,
+   "tags": null,
+   "_at": "2026-12-16T12:08:43.040543-06:00"
+  },
+  {
+   "title": "Add 2D Graphics to Apple Immersive Video \u2013 Free DaVinci Resolve Preset",
+   "link": "https://www.youtube.com/watch?v=siX8CnUHUm4",
+   "source": "Best Seat Immersive",
+   "why": "A free Resolve preset for placing 2D graphics in Apple Immersive video. It fits your immersive Resolve workflow.",
+   "minutes": [
+    "vr180",
+    "filmmaking"
+   ],
+   "image": null,
+   "tags": null,
+   "_at": "2026-12-16T12:08:43.040543-06:00"
+  },
+  {
+   "title": "AI Keeps Getting Better At Hacking. Amazon May Have Found A Fix.",
+   "link": "https://www.youtube.com/watch?v=YJRg0mnzS8k",
+   "source": "Nate B Jones",
+   "why": "Nate's take on AI-driven hacking reaching 81 US government servers, and on a possible defense.",
+   "minutes": [
+    "ai",
+    "tech"
+   ],
+   "image": null,
+   "tags": null,
+   "_at": "2026-12-16T12:08:43.040543-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll",
+   "link": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html",
+   "source": "NYT",
+   "why": "The Supreme Court will take up whether a president can be shielded from liability for acts in office.",
+   "minutes": [
+    "us-politics",
+    "news"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/16/multimedia/00dc-scotus-carroll-wfzb/00dc-scotus-carroll-wfzb-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-16T12:08:43.040543-06:00"
+  },
+  {
+   "title": "Supreme Court Will Review Bans on High-Capacity Gun Magazines",
+   "link": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html",
+   "source": "NYT",
+   "why": "The court also weighs whether AR-15-style rifle bans conflict with the Second Amendment.",
+   "minutes": [
+    "us-politics",
+    "news"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-scotus-magazines-tjbq/16dc-scotus-magazines-tjbq-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-16T12:08:43.040543-06:00"
+  },
+  {
+   "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+   "link": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+   "source": "NYT",
+   "why": "Google will let students use search without AI features.",
+   "minutes": [
+    "ai",
+    "tech"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/11/multimedia/HFO-GoogleAI-hcwj/HFO-GoogleAI-hcwj-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-16T12:08:43.040543-06:00"
+  },
+  {
+   "title": "New York's Attorney General Opens Investigation Into Nvidia",
+   "link": "https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html",
+   "source": "NYT",
+   "why": "Part of the ongoing Nvidia story: what the board knew about its CEO's relationships.",
+   "minutes": [
+    "tech",
+    "us-politics"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16met-nvidia-lbvm/16met-nvidia-lbvm-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-16T12:08:43.040543-06:00"
+  },
+  {
+   "title": "Apple Strikes $8.5 Billion US-Made Memory Deal for Future Modems",
+   "link": "https://www.macrumors.com/2026/12/16/apple-strikes-us-memory-deal/",
+   "source": "MacRumors",
+   "why": "Apple and Micron expand a US manufacturing deal.",
+   "minutes": [
+    "apple",
+    "tech"
+   ],
+   "image": "https://images.macrumors.com/article-new/2021/03/Apple-5G-Modem-Feature-16x9.jpg",
+   "tags": null,
+   "_at": "2026-12-16T12:08:43.040543-06:00"
+  },
+  {
+   "title": "Adobe lets you disable generative AI in Photoshop and Lightroom",
+   "link": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
+   "source": "Adobe",
+   "why": "Useful for designers: Creative Cloud will get a switch to turn generative AI off.",
+   "minutes": [
+    "design",
+    "ai"
+   ],
+   "image": "https://blog.adobe.com/en/publish/2026/12/16/media_1237fea1e79590fed1dfa31dc7eb86e2d3ac0e617.png?width=1200&format=pjpg&optimize=medium",
+   "tags": null,
+   "_at": "2026-12-16T12:08:43.040543-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Helena Deland: Eternity Shrugs (album, Jan 22 2027)",
+   "link": "https://www.clashmusic.com/news/helena-deland-announces-new-album-eternity-shrugs/",
+   "why": "Montreal art-pop songwriter. Third album, recorded in rural Quebec across four seasons. Two singles are out now. Close to Weyes Blood, Julia Jacklin and Cate Le Bon.",
+   "found_via": "Web search on indie art-pop albums",
+   "tags": [
+    "music"
+   ],
+   "image": "https://www.clashmusic.com/wp-content/uploads/2026/10/Screenshot-2026-10-22-at-13.48.53.png",
+   "_at": "2026-12-16T12:08:43.040543-06:00"
+  },
+  {
+   "name": "Bess Atwell: Cut A Figure (album, Feb 5 2027)",
+   "link": "https://www.thelineofbestfit.com/news/bess-atwell-announces-new-album-cut-a-figure-inspired-by-spontaneous-move-to-canada",
+   "why": "English folk-pop songwriter on her fourth album, written after a sudden move to Canada. In the same neighborhood as Julia Jacklin and Holly Humberstone.",
+   "found_via": "Web search on indie art-pop albums",
+   "tags": [
+    "music"
+   ],
+   "image": "https://cdn.craft.cloud/3747bbfe-07db-499d-aa3d-b239ba21c062/assets/images/Bess-Atwell-Potential-LEAD-credit-Elizabeth-Landry.jpg?fit=cover&format=webp&quality=100&width=1200&s=-donQg-iBcRDEtA8xNF61tUqHJaBGMDvnhX_e76_7yE",
+   "_at": "2026-12-16T12:08:43.040543-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "John Gerrard: SPIRITS (LACMA)",
+  "link": "https://www.lacma.org/art/exhibition/john-gerrard-spirits",
+  "why": "A year-long web artwork. Beach-found plastic sandals scanned into 3D Gaussian splats, shown in four 24-hour events on LACMA's homepage. It ends Dec 20, so the last event is the Autumn Equinox set. Open it on your phone.",
+  "found_via": "Web search on Gaussian splat art",
+  "tags": [
+   "art",
+   "design"
+  ],
+  "_at": "2026-12-16T12:08:43.040543-06:00"
+ },
+ "skipped": 30
+}
