@@ -1,0 +1,155 @@
+{
+ "at": "2026-12-16T07:08:07.417044-06:00",
+ "notes": "Quiet Wednesday morning. Reddit paused. Votes API unreachable.",
+ "must_see": [
+  {
+   "title": "States Sue A.I. Companies Over \u2018Ultrahazardous Activity\u2019",
+   "link": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
+   "source": "NYT",
+   "why": "A group of states led by New Mexico asks a federal court to force OpenAI, Anthropic and others to develop AI more safely. A big shift in AI policy.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15biz-AI-SUIT-jqpm/15biz-AI-SUIT-jqpm-mediumSquareAt3X.jpg",
+   "tags": [
+    "ai",
+    "news"
+   ],
+   "_at": "2026-12-16T07:08:07.417044-06:00"
+  },
+  {
+   "title": "The Nvidia Scandal and A.I. Are Disrupting Trump\u2019s D\u00e9tente With China",
+   "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html",
+   "source": "NYT",
+   "why": "Chip export controls are now the main threat to Trump's China deal, tying the Nvidia story to the G20.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-g20-china-zftk/15dc-g20-china-zftk-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "ai",
+    "world"
+   ],
+   "_at": "2026-12-16T07:08:07.417044-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "How AIPAC Lost Washington",
+   "link": "https://www.nytimes.com/2026/12/16/magazine/aipac-israel-democrats-congress.html",
+   "source": "NYT Magazine",
+   "why": "A long inside look at the collapse of the pro-Israel lobby's power in Congress.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/20/magazine/20mag-aipac-topperimage/20mag-aipac-topperimage-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-16T07:08:07.417044-06:00"
+  },
+  {
+   "title": "The U.S. Takeover of Cuba\u2019s Economy Has Already Begun",
+   "link": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html",
+   "source": "NYT",
+   "why": "Trade pressure has made the U.S. Cuba's main supplier. Reporting on what that looks like on the ground.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-cuba-depend-clwb/16int-cuba-depend-clwb-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-16T07:08:07.417044-06:00"
+  },
+  {
+   "title": "Why Are Nvidia\u2019s Chips So Important to the A.I. Race?",
+   "link": "https://www.nytimes.com/2026/12/16/science/nvidia-chips-ai-race.html",
+   "source": "NYT",
+   "why": "A plain explainer on why gaming chips ended up running the AI race, useful background for this week's Nvidia news.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/10/science/10SCI-AI-CHIPS/10SCI-AI-CHIPS-mediumSquareAt3X.jpg",
+   "tags": [
+    "ai",
+    "tech",
+    "science"
+   ],
+   "_at": "2026-12-16T07:08:07.417044-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "On the \"Kirkification\" of the Milwaukee shooter",
+   "link": "https://www.youtube.com/watch?v=DhdrY51F-oM",
+   "source": "Takes\u2122 by Jamelle Bouie",
+   "why": "Bouie's short take on how the shooter's online afterlife is being fought over.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-16T07:08:07.417044-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Apple fixes 200+ security vulnerabilities on older Macs (macOS Tahoe 26.7.4, Sequoia 15.8.4)",
+   "link": "https://www.macrumors.com/2026/12/16/apple-fixes-security-vulnerabilities-on-older-macs/",
+   "source": "MacRumors",
+   "why": "Update if you run an older Mac.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/02/macOS-Tahoe-Finder-Bug-Underscores-Apples-Slipping-UI-Polish-Feature.jpg",
+   "tags": [
+    "apple"
+   ],
+   "_at": "2026-12-16T07:08:07.417044-06:00"
+  },
+  {
+   "title": "Pretti case will be a battle over state vs. federal rights",
+   "link": "https://www.nytimes.com/2026/12/15/us/minnesota-ice-pretti-case-legal-challenges.html",
+   "source": "NYT",
+   "why": "The prosecution of the agent who shot Alex Pretti raises hard federal-state questions.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15nat-pretti-legal-mvgz/15nat-pretti-legal-mvgz-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-16T07:08:07.417044-06:00"
+  },
+  {
+   "title": "Howard Lutnick Failed the Country. He Should Answer These Five Questions.",
+   "link": "https://www.nytimes.com/2026/12/16/opinion/howard-lutnick-nvidia-hearing.html",
+   "source": "NYT Opinion",
+   "why": "Opinion ahead of the Lutnick hearing on the Nvidia chip scandal.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/16/opinion/16editorial-lutnick/16editorial-lutnick-mediumSquareAt3X-v2.jpg",
+   "tags": [
+    "us-politics",
+    "ai"
+   ],
+   "_at": "2026-12-16T07:08:07.417044-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "JFDR: Lachrimae (new album, Feb 2027)",
+   "link": "https://www.thelineofbestfit.com/news/icelandic-artist-jfdr-reveals-plans-for-upcoming-album-lachrimae",
+   "why": "Icelandic art-pop from J\u00f3fr\u00ed\u00f0ur \u00c1kad\u00f3ttir (of Pascal Pinon, Samaris). Nine songs about personal loss, includes a take on 'Flow My Tears'. Close to Weyes Blood and Bat for Lashes territory.",
+   "found_via": "Web search on new indie art-pop albums",
+   "tags": [
+    "music"
+   ],
+   "image": "https://cdn.craft.cloud/3747bbfe-07db-499d-aa3d-b239ba21c062/assets/images/455_8-copy.jpg?fit=cover&format=webp&quality=100&width=1200&s=2o8odxSfqAt5svDEs6AUvRhAgwHnwxI50unxZMxRAxo",
+   "_at": "2026-12-16T07:08:07.417044-06:00"
+  },
+  {
+   "name": "MIT: Generative Unfoldings",
+   "link": "https://arts.mit.edu/generative-unfoldings",
+   "why": "Fourteen live, browser-based generative artworks, with open code on GitHub. You can open them right now.",
+   "found_via": "Web search on browser-based generative art",
+   "tags": [
+    "art",
+    "indie-web"
+   ],
+   "image": "https://arts.mit.edu/wp-content/uploads/2020/10/2015-Agnieszka-Kurant-Untitled-8380_2-photo_-def-image.jpg",
+   "_at": "2026-12-16T07:08:07.417044-06:00"
+  }
+ ],
+ "wildcard": {},
+ "skipped": 25
+}
