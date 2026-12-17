@@ -1,0 +1,155 @@
+{
+ "at": "2026-12-17T07:08:32.846290-06:00",
+ "notes": "Quiet news-heavy run. Reddit skipped. Votes/saves sync failed, so picks use older taste notes.",
+ "must_see": [
+  {
+   "title": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
+   "link": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
+   "source": "NYT",
+   "why": "The biggest US politics story today: a veto of a bipartisan bill, with an override vote coming.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/16/multimedia/00dc-epstein-hfo-qzgw/00dc-epstein-hfo-qzgw-mediumSquareAt3X-v3.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-17T07:08:32.846290-06:00"
+  },
+  {
+   "title": "How Nvidia's Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules",
+   "link": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
+   "source": "NYT",
+   "why": "The story behind the Nvidia scandal that late night is joking about: how lobbying changed AI chip rules.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/15/multimedia/00dc-nvidia-lobbying-1-mpzj/00dc-nvidia-lobbying-1-mpzj-mediumSquareAt3X.jpg",
+   "tags": [
+    "ai",
+    "tech",
+    "us-politics"
+   ],
+   "_at": "2026-12-17T07:08:32.846290-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
+   "link": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
+   "source": "NYT",
+   "why": "A big constitutional change proposed in a 10-year plan for the UK.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17uk-burnham-vplc/17uk-burnham-vplc-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-17T07:08:32.846290-06:00"
+  },
+  {
+   "title": "The Financial Surveillance System Has a Gaping Hole the Shape of a Gold Bar",
+   "link": "https://www.nytimes.com/2026/12/17/world/middleeast/gold-us-sanctions-how-finance-terror.html",
+   "source": "NYT",
+   "why": "A clear explainer on how Iran moves billions in gold around sanctions.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-iran-gold-surveillance-fcbz/17int-iran-gold-surveillance-fcbz-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-17T07:08:32.846290-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "Andrew Garfield Laughs Off His Fear for the Future of AI, Talks Artificial and Wild Things",
+   "link": "https://www.youtube.com/watch?v=OeiTFLfpvW8",
+   "source": "Late Night with Seth Meyers",
+   "why": "Garfield on his new film Artificial, about the AI industry, with the Altman/Musk/Huang news as backdrop.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "film-tv",
+    "ai",
+    "comedy"
+   ],
+   "_at": "2026-12-17T07:08:32.846290-06:00"
+  },
+  {
+   "title": "Couple's Creative DIY Renovation of a Small Amsterdam Apartment, 40sqm/431sqft",
+   "link": "https://www.youtube.com/watch?v=NVu8vSZH37g",
+   "source": "Never Too Small",
+   "why": "A 1910 building turned into a small home with a custom 3D-printed lamp.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "small-spaces",
+    "design"
+   ],
+   "_at": "2026-12-17T07:08:32.846290-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "TikTok fined a record $2 billion in Europe over 'addictive design'",
+   "link": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
+   "source": "NYT",
+   "why": "",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-eu-tiktok-01-lkhw/17biz-eu-tiktok-01-lkhw-mediumSquareAt3X.jpg",
+   "tags": [
+    "tech",
+    "world"
+   ],
+   "_at": "2026-12-17T07:08:32.846290-06:00"
+  },
+  {
+   "title": "Google is limiting Search results for users who aren't signed in",
+   "link": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+   "source": "The Verge",
+   "why": "",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK093_Google_04.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "tech"
+   ],
+   "_at": "2026-12-17T07:08:32.846290-06:00"
+  },
+  {
+   "title": "Josh Hawley: Republicans Need to Change Course",
+   "link": "https://www.nytimes.com/2026/12/17/opinion/josh-hawley-republicans-congress.html",
+   "source": "NYT",
+   "why": "",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/17/opinion/17hawley/17hawley-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-17T07:08:32.846290-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Atlas Sound: Thanatos (Stereogum review)",
+   "link": "https://stereogum.com/2518477/premature-evaluation-atlas-sound-thanatos/reviews/premature-evaluation",
+   "why": "Bradford Cox's first Atlas Sound album in about 15 years, on 4AD. A lo-fi, hand-made record about mortality. Fits the art-rock and 4AD side of your library.",
+   "found_via": "Web search on new art-pop and indie albums",
+   "tags": [
+    "music"
+   ],
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/11/ATLAS_SOUND_THANATOS_DIIGITAL_RELEASE_ARTWORK.jpg",
+   "_at": "2026-12-17T07:08:32.846290-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Insects: macro photogrammetry turned into Gaussian splats",
+  "link": "https://radiancefields.com/tommy-oshima-turns-kenji-kohiyamas-macro-insect-photogrammetry-into-gaussian-splats",
+  "why": "Tommy Oshima turned Kenji Kohiyama's macro insect scans into splats for a museum show in Okayama. Spatial capture used as art, next to your VR180 work.",
+  "found_via": "Web search on Gaussian splat and spatial video art",
+  "tags": [
+   "art",
+   "vr180"
+  ],
+  "image": "https://framerusercontent.com/images/CcBqRnREunWOfPFYDj4A0rVgXlQ.png?width=2048&height=1766",
+  "_at": "2026-12-17T07:08:32.846290-06:00"
+ },
+ "skipped": 14
+}
