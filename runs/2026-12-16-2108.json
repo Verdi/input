@@ -1,0 +1,163 @@
+{
+ "at": "2026-12-16T21:08:40.725114-06:00",
+ "notes": "Quiet day. Votes could not be synced (API connection reset). Reddit skipped.",
+ "must_see": [
+  {
+   "title": "Trump Melts Down, Falls Asleep and Charges for Water at Embarrassing G20 Summit: A Closer Look",
+   "link": "https://www.youtube.com/watch?v=ysPUA0JFecs",
+   "source": "Late Night with Seth Meyers",
+   "why": "Seth's take on the G20 week.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "comedy",
+    "us-politics"
+   ],
+   "_at": "2026-12-16T21:08:40.725114-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "The Democrats\u2019 Midterm Wave Was Even Bigger Than It Appeared",
+   "link": "https://www.nytimes.com/2026/12/16/upshot/democrats-midterm-wave-trump.html",
+   "source": "NYT > Top Stories",
+   "why": "The Upshot says it was the biggest wave on record, which undercuts the 'divided nation' story.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-16T21:08:40.725114-06:00"
+  },
+  {
+   "title": "\u2018Dune: Part Three\u2019 Review: From Hero to Despot, Across Stars and Sand",
+   "link": "https://www.nytimes.com/2026/12/16/movies/dune-part-three-review.html",
+   "source": "NYT > Top Stories",
+   "why": "Review of Villeneuve's last Dune film, a likely awards contender and big sci-fi.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "film-tv"
+   ],
+   "_at": "2026-12-16T21:08:40.725114-06:00"
+  },
+  {
+   "title": "An interactive map of places in the US whose official names have changed",
+   "link": "https://www.beautifulpublicdata.com/places-renamed",
+   "source": "kottke.org",
+   "why": "Jon Keegan's piece on about 38,000 renamed US places, with a map you can explore. I checked the page loads.",
+   "minutes": null,
+   "image": "https://storage.ghost.io/c/7e/ed/7eed3692-c4ce-47fb-af77-6293d8e19002/content/images/size/w1200/2026/12/Screenshot-2026-12-04-at-1.36.40---PM.png",
+   "tags": [
+    "design",
+    "indie-web"
+   ],
+   "_at": "2026-12-16T21:08:40.725114-06:00"
+  }
+ ],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "Photoshop and Lightroom Now Let You Disable Generative AI",
+   "link": "https://www.macrumors.com/2026/12/16/adobe-disable-generative-ai/",
+   "source": "MacRumors",
+   "why": "Adobe added a toggle to turn generative AI off.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/12/adobe-generative-ai-toggle.jpg",
+   "tags": [
+    "ai",
+    "design"
+   ],
+   "_at": "2026-12-16T21:08:40.725114-06:00"
+  },
+  {
+   "title": "Minnesota charges against agent in Pretti killing set up state-federal legal battle",
+   "link": "https://www.youtube.com/watch?v=20hdyUW29-c",
+   "source": "PBS NewsHour",
+   "why": "Rare legal clash between state and federal authorities.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-16T21:08:40.725114-06:00"
+  },
+  {
+   "title": "Carney, Back From G20 Summit, Says \u2018No One Can Tell Us What to Do\u2019",
+   "link": "https://www.nytimes.com/2026/12/16/world/canada/carney-trump-china-trade.html",
+   "source": "NYT > Top Stories",
+   "why": "Canada's PM on not depending on any one nation, the U.S. in particular.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-canada-carney-cpfg/16int-canada-carney-cpfg-mediumSquareAt3X.jpg",
+   "tags": [
+    "world"
+   ],
+   "_at": "2026-12-16T21:08:40.725114-06:00"
+  },
+  {
+   "title": "Restaurants and Diners in Limbo as Online Reservation System Goes Dark",
+   "link": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
+   "source": "NYT > Top Stories",
+   "why": "The Resy outage cause is still unclear.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16xp-resy/16xp-resy-mediumSquareAt3X.png",
+   "tags": [
+    "tech",
+    "news"
+   ],
+   "_at": "2026-12-16T21:08:40.725114-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "10kB Gallery",
+   "link": "https://10kb.neocities.org/",
+   "why": "A curated gallery of digital artworks under 10 kilobytes, with the curator's notes on each piece. The curator is taking a break from updates, but the archive is there to browse.",
+   "found_via": "WeirdNet visual-arts directory",
+   "tags": [
+    "art",
+    "indie-web"
+   ],
+   "_at": "2026-12-16T21:08:40.725114-06:00"
+  },
+  {
+   "name": "nonmateria",
+   "link": "https://nonmateria.com/",
+   "why": "One person's site of music, games, asemic writing and odd tools like the Hexaglyphics noise instrument. A personal lab in the old indie-web spirit.",
+   "found_via": "WeirdNet visual-arts directory",
+   "tags": [
+    "indie-web",
+    "music",
+    "art"
+   ],
+   "image": "https://nonmateria.com/data/",
+   "_at": "2026-12-16T21:08:40.725114-06:00"
+  },
+  {
+   "name": "Aldous Harding: Train on the Island",
+   "link": "https://diymag.com/review/album/aldous-harding-train-on-the-island",
+   "why": "Her 2026 album on 4AD, a 4-star DIY review. Sparse, enigmatic art-pop in the lane of Cate Le Bon and Weyes Blood. It came out in May, not this week.",
+   "found_via": "Web search on art-pop albums of 2026",
+   "tags": [
+    "music"
+   ],
+   "image": "https://d94thh4m1x8qv.cloudfront.net/d/diy/Artists/A/Aldous-Harding/_1500x1000_crop_center-center_100_line/Aldous-Harding-by-Kate-Ellen-Meakin.jpg",
+   "_at": "2026-12-16T21:08:40.725114-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "JODI archive and net art directory",
+  "link": "https://directory.weirdnet.org/c/visual-arts/",
+  "why": "A directory of net art and strange personal art sites, including Petra Cortright's early videos, JODI, Rosa Menkman and Mouchette. Pick anything and fall down the hole.",
+  "found_via": "Web search on weird personal art sites",
+  "tags": [
+   "art",
+   "indie-web"
+  ],
+  "image": "https://weirdnet.org/img/og-default.png",
+  "_at": "2026-12-16T21:08:40.725114-06:00"
+ },
+ "skipped": 13
+}
