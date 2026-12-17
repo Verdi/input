@@ -1,0 +1,144 @@
+{
+ "at": "2026-12-17T17:08:03.346868-06:00",
+ "notes": "Quiet evening. Votes/saves sync failed (connection reset), so picks use older feedback. Reddit skipped.",
+ "must_see": [
+  {
+   "title": "Congress Overrides Trump\u2019s Veto of Epstein Bill",
+   "link": "https://www.nytimes.com/2026/12/17/us/politics/epstein-trump-veto-congress-override.html",
+   "source": "NYT",
+   "why": "The veto you saw announced yesterday is now overridden; the biggest US politics story today.",
+   "minutes": [
+    "news",
+    "us-politics"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-cong-epstein/17epstein-veto-hp-fzwg-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-17T17:08:03.346868-06:00"
+  },
+  {
+   "title": "Takeaways From Lutnick\u2019s Senate Testimony on Nvidia and Megaspeed",
+   "link": "https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html",
+   "source": "NYT",
+   "why": "Follow-up to the Nvidia chip-smuggling story you have been tracking; a quick summary of a long hearing.",
+   "minutes": [
+    "news",
+    "tech",
+    "us-politics"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-takeaways-phfc/17lutnick-live-takeaways-phfc-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-17T17:08:03.346868-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "\u2605 Skydemo",
+   "link": "https://daringfireball.net/2026/12/skydemo",
+   "source": "Daring Fireball",
+   "why": "Gruber on OpenAI's voice-driven Mac mode: a great demo, not the future, with a Steve Jobs touchscreen clip as the counterpoint.",
+   "minutes": [
+    "ai",
+    "apple",
+    "tech"
+   ],
+   "image": "https://daringfireball.net/graphics/df-wide-card.png",
+   "tags": null,
+   "_at": "2026-12-17T17:08:03.346868-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "Donald Trump's No Good, Very Bad Day",
+   "link": "https://www.youtube.com/watch?v=v4XNMURqPug",
+   "source": "Takes\u2122 by Jamelle Bouie",
+   "why": "Bouie's take on the veto override and the Lutnick hearing in one go.",
+   "minutes": [
+    "us-politics",
+    "news"
+   ],
+   "image": null,
+   "tags": null,
+   "_at": "2026-12-17T17:08:03.346868-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Inside Google\u2019s Decision to Roll Out A.I. for Kids",
+   "link": "https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html",
+   "source": "NYT",
+   "why": "Big AI-in-schools decision.",
+   "minutes": [
+    "ai",
+    "tech"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-google-ai-kids-tjmv/17biz-google-ai-kids-tjmv-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-17T17:08:03.346868-06:00"
+  },
+  {
+   "title": "F.D.A. Approves Another Powerful GLP-1 for Weight Loss",
+   "link": "https://www.nytimes.com/2026/12/17/well/fda-approves-cagrisema-glp-1-glemway.html",
+   "source": "NYT",
+   "why": "Major health news.",
+   "minutes": [
+    "news",
+    "science"
+   ],
+   "image": "https://static01.nyt.com/images/2026/10/13/well/00WELL-CAGRISEMA-HFO1/00WELL-CAGRISEMA-HFO1-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-17T17:08:03.346868-06:00"
+  },
+  {
+   "title": "Arkansas Supreme Court Suspends Chief Justice for \u2018Irreparable Harm\u2019",
+   "link": "https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-suspend-chief-justice-karen-baker.html",
+   "source": "NYT",
+   "why": "Unusual court story.",
+   "minutes": [
+    "news",
+    "us-politics"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00nat-arkansas-gjkt/00nat-arkansas-gjkt-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-17T17:08:03.346868-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Jim Nielsen\u2019s Blog",
+   "link": "https://blog.jim-nielsen.com/2026/it-gives-great-demo/",
+   "why": "A personal-web designer-developer writing on why things that demo well often disappoint in daily use. Pairs with Gruber's Skydemo.",
+   "found_via": "Linked from Daring Fireball",
+   "tags": [
+    "indie-web",
+    "design"
+   ],
+   "image": "https://blog.jim-nielsen.com/og-image.png",
+   "_at": "2026-12-17T17:08:03.346868-06:00"
+  },
+  {
+   "name": "James Land\u2019s Flash archive: Snowcraft",
+   "link": "https://jamesland.org/flash/snowcraft",
+   "why": "A playable 1998 Flash snowball fight made as a holiday card. A small preserved piece of early web art.",
+   "found_via": "kottke.org",
+   "tags": [
+    "indie-web",
+    "games"
+   ],
+   "image": "https://jamesland.org/flash/thumb/snowcraft-1.png",
+   "_at": "2026-12-17T17:08:03.346868-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "The Sword Polisher Who Chooses Not to Finish",
+  "link": "https://masters.bespoke-discovery.com/interviews/the-sword-polisher-who-chooses-not-to-finish",
+  "why": "Interview with a Japanese sword polisher on removing as little metal as possible so future restorers have room. A craft philosophy about restraint.",
+  "found_via": "kottke.org",
+  "tags": [
+   "art",
+   "design"
+  ],
+  "image": "https://masters.bespoke-discovery.com/hubfs/InterviewArticles/Nagaoka-Japanese-Sword-Sharpener/%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%82%AB%E3%83%83%E3%83%88/260512_togishi%20nagaoka8063.webp",
+  "_at": "2026-12-17T17:08:03.346868-06:00"
+ },
+ "skipped": 30
+}
