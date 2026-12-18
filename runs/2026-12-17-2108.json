@@ -1,0 +1,165 @@
+{
+ "at": "2026-12-17T21:08:42.491215-06:00",
+ "notes": "Votes/saves sync failed (connection reset), so picks use taste.md and older feedback only. Reddit skipped. Quiet feed day, mostly Epstein veto and Nvidia chips news.",
+ "must_see": [
+  {
+   "title": "Trump's Epstein Veto Overridden by Congress, Lutnick Grilled Over NVIDIA Scandal: A Closer Look",
+   "link": "https://www.youtube.com/watch?v=KFHty6pjgI0",
+   "source": "Late Night with Seth Meyers",
+   "why": "Seth's Closer Look on the two scandals where Congress is pushing back hardest.",
+   "minutes": [
+    "comedy",
+    "us-politics"
+   ],
+   "image": null,
+   "tags": null,
+   "_at": "2026-12-17T21:08:42.491215-06:00"
+  },
+  {
+   "title": "Congress pushes back against Trump, overriding his Epstein files veto",
+   "link": "https://www.youtube.com/watch?v=rq6w-daEUiw",
+   "source": "PBS NewsHour",
+   "why": "The bill to release more Epstein files is now law after a rare, lopsided veto override.",
+   "minutes": [
+    "us-politics",
+    "news"
+   ],
+   "image": null,
+   "tags": null,
+   "_at": "2026-12-17T21:08:42.491215-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "Internet Friends",
+   "link": "https://kottke.org/26/12/internet-friends",
+   "source": "kottke.org",
+   "why": "An xkcd about what the internet gave us, what it took away and what we might get back. Fits your indie web side. Quick read.",
+   "minutes": [
+    "indie-web",
+    "comedy"
+   ],
+   "image": null,
+   "tags": null,
+   "_at": "2026-12-17T21:08:42.491215-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "Garry Winogrand: All Things Are Photographable",
+   "link": "https://kottke.org/26/12/garry-winogrand-all-things-are-photographable",
+   "source": "kottke.org",
+   "why": "The 2018 feature doc on a street photography giant is now free on YouTube. Good for the film and art side.",
+   "minutes": [
+    "art",
+    "film-tv"
+   ],
+   "image": "https://i.ytimg.com/vi/FtR2lOTN7ic/maxresdefault.jpg",
+   "tags": null,
+   "_at": "2026-12-17T21:08:42.491215-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Lutnick defiant as bipartisan scrutiny grows over Nvidia chips reaching China",
+   "link": "https://www.youtube.com/watch?v=amylxfO6OK0",
+   "source": "PBS NewsHour",
+   "why": "The Commerce Secretary's Senate testimony on how China got Nvidia chips.",
+   "minutes": [
+    "us-politics",
+    "tech"
+   ],
+   "image": null,
+   "tags": null,
+   "_at": "2026-12-17T21:08:42.491215-06:00"
+  },
+  {
+   "title": "Conservatives at Turning Point Gathering Say They are Disappointed with Trump",
+   "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-turning-point-epstein.html",
+   "source": "NYT",
+   "why": "Trump is fighting with his own party over Epstein at a major conservative event.",
+   "minutes": [
+    "us-politics"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17pol-tpusa-opening-day-hvpk/17pol-tpusa-opening-day-hvpk-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-17T21:08:42.491215-06:00"
+  },
+  {
+   "title": "NYC passes Delivery Protection Act that would limit Amazon's third-party deliveries",
+   "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+   "source": "The Verge",
+   "why": "First US city to regulate this kind of delivery.",
+   "minutes": [
+    "tech",
+    "news"
+   ],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1726228474.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": null,
+   "_at": "2026-12-17T21:08:42.491215-06:00"
+  },
+  {
+   "title": "Anthropic's Claude Gains Quick Write Dictation and Live Translation",
+   "link": "https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write/",
+   "source": "MacRumors",
+   "why": "New voice features in beta across Claude's apps.",
+   "minutes": [
+    "ai",
+    "apple"
+   ],
+   "image": "https://images.macrumors.com/article-new/2025/09/anthopic-claude.jpg",
+   "tags": null,
+   "_at": "2026-12-17T21:08:42.491215-06:00"
+  },
+  {
+   "title": "Mamdani Offered Free Tattoos. New Yorkers Took Him Up On It.",
+   "link": "https://www.nytimes.com/2026/12/17/nyregion/trash-tattoos-mamdani-nyc.html",
+   "source": "NYT",
+   "why": "A fun New York story: 31 people got trash-bin tattoos.",
+   "minutes": [
+    "news"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17met-trash-tattoos--01-pcqb/17met-trash-tattoos--01-pcqb-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-17T21:08:42.491215-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Hundred Rabbits",
+   "link": "https://100r.ca/site/home.html",
+   "why": "Two artists live on a sailboat and make software, games and comics. Their monthly log covers the new paperback of No Bears None. Fits your sailing, small-space and indie web interests.",
+   "found_via": "Shellsharks Scrolls, small web finds",
+   "tags": [
+    "indie-web",
+    "small-spaces"
+   ],
+   "_at": "2026-12-17T21:08:42.491215-06:00"
+  },
+  {
+   "name": "Shellsharks Scrolls (volume 54)",
+   "link": "https://shellsharks.com/scrolls/scroll/2026-12-16",
+   "why": "A weekly IndieWeb newsletter. This issue lists new small-web sites worth a click, like Esoteric Renaissance and arbourtrary.",
+   "found_via": "Web search on new indie web projects",
+   "tags": [
+    "indie-web"
+   ],
+   "image": "https://shellsharks.com/assets/img/Scroll.png",
+   "_at": "2026-12-17T21:08:42.491215-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Liam Young on architecture in the age of polycrisis (Louisiana Channel interview)",
+  "link": "https://www.archdaily.com/1042237/my-solutions-are-not-polite-liam-young-on-architecture-in-the-age-of-polycrisis-in-louisiana-channel-interview",
+  "why": "A speculative-worldbuilding director who works in film, TV and games makes a case for a 'planetary punk' response to climate change. The interview is from February 2026 and the article is a write-up. The video is on Louisiana Channel.",
+  "found_via": "Web search on Louisiana Channel interviews",
+  "tags": [
+   "art",
+   "design",
+   "science"
+  ],
+  "image": "https://images.adsttc.com/media/images/6a26/1a8f/54de/fb01/89c8/f6bd/medium_jpg/my-solutions-are-not-polite-liam-young-on-architecture-in-the-age-of-polycrisis-in-louisiana-channel-interview_1.jpg?1780882070",
+  "_at": "2026-12-17T21:08:42.491215-06:00"
+ },
+ "skipped": 16
+}
