@@ -1,0 +1,149 @@
+{
+ "at": "2026-12-18T12:08:31.240619-06:00",
+ "notes": "Quiet Friday before the holidays. Reddit skipped. Votes sync failed (connection reset).",
+ "must_see": [
+  {
+   "title": "Nvidia Scandal Jolts a Dormant Congress Into a Muscular Stance",
+   "link": "https://www.nytimes.com/2026/12/18/us/politics/nvidia-congress-power.html",
+   "source": "NYT",
+   "why": "The Nvidia/Jensen Huang saga has become the thing that finally gets Congress to push back on Trump after two years.",
+   "minutes": [
+    "us-politics",
+    "tech"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-cong-fqgj/18dc-cong-fqgj-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-18T12:08:31.240619-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "One of These News Organizations Is Not Like the Others",
+   "link": "https://daringfireball.net/linked/2026/12/18/apple-newsmax-siri-ai",
+   "source": "Daring Fireball",
+   "why": "Gruber on Apple naming Newsmax among its Siri AI news partners, with his own commentary.",
+   "minutes": [
+    "apple",
+    "ai"
+   ],
+   "image": "https://daringfireball.net/graphics/df-wide-card.png",
+   "tags": null,
+   "_at": "2026-12-18T12:08:31.240619-06:00"
+  },
+  {
+   "title": "The UK's House of Lords Survived Centuries. Is This How It Ends?",
+   "link": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
+   "source": "NYT",
+   "why": "A big constitutional change in the UK: the prime minister wants to replace the House of Lords.",
+   "minutes": [
+    "world"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-uk-lords-01-bmjt/18int-uk-lords-01-bmjt-mediumSquareAt3X-v2.jpg",
+   "tags": null,
+   "_at": "2026-12-18T12:08:31.240619-06:00"
+  },
+  {
+   "title": "How Can Michelin Rate Thousands of Restaurants With So Few Inspectors?",
+   "link": "https://www.nytimes.com/2026/12/18/dining/michelin-stars-inspectors-restaurants.html",
+   "source": "NYT",
+   "why": "Former inspectors explain how the guide's secretive system really works.",
+   "minutes": [
+    "news"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/16/multimedia/Michelin-inspectors-cover1-mwzb/Michelin-inspectors-cover1-mwzb-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-18T12:08:31.240619-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "Production designer Ruth De Jong on building The Odyssey with Christopher Nolan",
+   "link": "https://kottke.org/26/12/0050190-breaks-down",
+   "source": "kottke.org",
+   "why": "Film-craft look at how the sets and props for Nolan's The Odyssey were found and built.",
+   "minutes": [
+    "film-tv",
+    "filmmaking"
+   ],
+   "image": "https://kottke.org/images/unfurls/thumb-50190-a2de5a07.jpg",
+   "tags": null,
+   "_at": "2026-12-18T12:08:31.240619-06:00"
+  },
+  {
+   "title": "You Can Show GPT-6.3 Astra What You Want Instead Of Typing It",
+   "link": "https://www.youtube.com/watch?v=twty0G3RHGc",
+   "source": "Nate B Jones",
+   "why": "Nate on prompting with video and sound in Codex, a real shift in how AI tools take input.",
+   "minutes": [
+    "ai"
+   ],
+   "image": null,
+   "tags": null,
+   "_at": "2026-12-18T12:08:31.240619-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Jacky Liang's funeral draws crowds across New York",
+   "link": "https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral",
+   "source": "NYT",
+   "why": "Live updates from the funeral of the chef killed on a subway platform.",
+   "minutes": [
+    "news"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18met-subway-funeral-liang-promo-1130/18met-subway-funeral-liang-carousel-03-zlmh-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-18T12:08:31.240619-06:00"
+  },
+  {
+   "title": "Senate approves 5-year farm bill, sending it to Trump",
+   "link": "https://www.youtube.com/watch?v=bmEDwBMPMas",
+   "source": "PBS NewsHour",
+   "why": "The farm bill passed the Senate.",
+   "minutes": [
+    "us-politics"
+   ],
+   "image": null,
+   "tags": null,
+   "_at": "2026-12-18T12:08:31.240619-06:00"
+  },
+  {
+   "title": "The first live-action Zelda movie footage arrives next week",
+   "link": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
+   "source": "The Verge",
+   "why": "Nintendo has a reveal set for next week.",
+   "minutes": [
+    "games",
+    "film-tv"
+   ],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": null,
+   "_at": "2026-12-18T12:08:31.240619-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Julia Jacklin: The Gem (Dork review, 4/5)",
+   "link": "https://readdork.com/reviews/julia-jacklin-the-gem-review",
+   "why": "Her first album for 4AD, recorded in a Melbourne pub, intimate folk mixed with jagged indie rock. Near the Julia Jacklin and Phoebe Bridgers end of your library.",
+   "found_via": "Web search on new records from artists in your music library",
+   "tags": [
+    "music"
+   ],
+   "image": "https://img.readdork.com/cdn-cgi/image/width=1200%2Cquality=80%2Cfit=contain%2Cformat=jpeg/media/reviews/october-2026/ac803c0f110646fb13c0449f6bbbd714c672cffcfd542c41948c4c7604a646eb.jpg?v=2026-11-02T16%3A53%3A05.948978%2B00%3A00",
+   "_at": "2026-12-18T12:08:31.240619-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "FLAME: Marco Arment's new MP3 encoder, compared to LAME, Opus and Apple's encoders",
+  "link": "https://raw.githubusercontent.com/marcoarment/flame/main/FLAME-COMPARISON.html",
+  "why": "A nerdy, data-heavy comparison report of audio encoders. Odd corner of making things, built with AI help.",
+  "found_via": "Daring Fireball",
+  "tags": [
+   "tech",
+   "indie-web"
+  ],
+  "_at": "2026-12-18T12:08:31.240619-06:00"
+ },
+ "skipped": 26
+}
