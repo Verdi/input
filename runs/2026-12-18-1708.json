@@ -1,0 +1,124 @@
+{
+ "at": "2026-12-18T17:08:35.200126-06:00",
+ "notes": "Quiet evening, 5 hours since the last run. Votes sync failed (connection reset); Reddit skipped.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "Ben Sandofsky\u2019s iPhone 18 Pro Camera Review: The Everywhere Camera",
+   "link": "https://daringfireball.net/linked/2026/12/18/sandofsky-18-pro-camera",
+   "source": "Daring Fireball",
+   "why": "Gruber\u2019s take on the Halide developer\u2019s long, photo-heavy review of the new iPhone camera; the one camera piece worth reading this week.",
+   "minutes": [
+    "apple",
+    "cameras"
+   ],
+   "image": "https://daringfireball.net/graphics/df-wide-card.png",
+   "tags": null,
+   "_at": "2026-12-18T17:08:35.200126-06:00"
+  },
+  {
+   "title": "Democrats\u2019 First 100-Hour To-Do List: Medicaid, Iran and Tariffs",
+   "link": "https://www.nytimes.com/2026/12/18/us/politics/democrats-congress-agenda.html",
+   "source": "NYT",
+   "why": "What the incoming House majority plans to push first under Speaker Jeffries.",
+   "minutes": [
+    "us-politics"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-dems-ptwj/18dc-dems-ptwj-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-18T17:08:35.200126-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "Jesse Eisenberg on The Debut",
+   "link": "https://www.youtube.com/watch?v=NiAGD1uWfzc",
+   "source": "Scriptnotes",
+   "why": "Screenwriters John and Craig talk with Eisenberg about writing and directing his new film.",
+   "minutes": [
+    "film-tv"
+   ],
+   "image": null,
+   "tags": null,
+   "_at": "2026-12-18T17:08:35.200126-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Senate panel demands intelligence reports on chip diversion to China",
+   "link": "https://www.nytimes.com/2026/12/18/us/politics/senate-intelligence-chips-china.html",
+   "source": "NYT",
+   "why": "Warner and Cotton want seven years of records on how advanced Nvidia chips reached China.",
+   "minutes": [
+    "us-politics",
+    "tech"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-spy-chip-tjpw/18dc-spy-chip-tjpw-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-18T17:08:35.200126-06:00"
+  },
+  {
+   "title": "FTC and DOJ say reverse acquihires need antitrust review",
+   "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+   "source": "The Verge",
+   "why": "Hits the AI-lab talent deals big tech has been using.",
+   "minutes": [
+    "tech",
+    "ai"
+   ],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": null,
+   "_at": "2026-12-18T17:08:35.200126-06:00"
+  },
+  {
+   "title": "What to know about \u2018Dunesday\u2019: Dune: Part Three and Avengers: Doomsday open together",
+   "link": "https://www.nytimes.com/2026/12/18/movies/avengers-doomsday-dune-part-three-dunesday-release.html",
+   "source": "NYT",
+   "why": "Two giant films on one weekend.",
+   "minutes": [
+    "film-tv"
+   ],
+   "image": null,
+   "tags": null,
+   "_at": "2026-12-18T17:08:35.200126-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "The Weekly Filet: The Best of 2026 (David Bauer)",
+   "link": "https://newsletter.weeklyfilet.com/the-best-of-2026",
+   "why": "A curator\u2019s year-end awards: 15 of the year\u2019s best essays, talks and articles on the web. A good source of reading and of other people who curate well.",
+   "found_via": "kottke.org",
+   "tags": [
+    "indie-web",
+    "books"
+   ],
+   "image": "https://storage.ghost.io/c/91/e2/91e2fbf3-710f-49bf-9157-34b358389c7d/content/images/size/w1200/2024/09/Social-Card.png",
+   "_at": "2026-12-18T17:08:35.200126-06:00"
+  },
+  {
+   "name": "J\u00f3hann J\u00f3hannsson: IBM 1401, A User\u2019s Manual",
+   "link": "https://en.wikipedia.org/wiki/IBM_1401,_A_User%27s_Manual",
+   "why": "Kottke\u2019s work music today. A 4AD album built from recordings of an early IBM computer by the composer behind Arrival and Sicario. Close to Eno, Reznor/Ross and ambient 4AD.",
+   "found_via": "kottke.org",
+   "tags": [
+    "music"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/en/6/68/IBM_1401%2C_A_User%27s_Manual.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+   "_at": "2026-12-18T17:08:35.200126-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Clubhouse 26: an Olympic exhibition kept as a Gaussian splat (Josette Seitz)",
+  "link": "https://radiancefields.com/the-olympic-exhibition-that-almost-disappeared",
+  "why": "A two-week show in Milan, captured so you can walk through it in your browser. A way to preserve a place that ties to your spatial video work.",
+  "found_via": "Web search on Gaussian splat art",
+  "tags": [
+   "art",
+   "vr180"
+  ],
+  "image": "https://framerusercontent.com/images/iyyP7NuEQc58vtQfbH4VRcPedpo.webp?width=2976&height=1718",
+  "_at": "2026-12-18T17:08:35.200126-06:00"
+ },
+ "skipped": 19
+}
