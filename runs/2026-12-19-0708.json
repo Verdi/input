@@ -1,0 +1,141 @@
+{
+ "at": "2026-12-19T07:08:41.649704-06:00",
+ "notes": "Quiet Saturday: mostly NYT politics. Votes sync failed (connection reset), so this run uses older feedback.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "Andrew Garfield Feels It All. Including in This Interview.",
+   "link": "https://www.nytimes.com/2026/12/19/magazine/andrew-garfield-interview.html",
+   "source": "NYT",
+   "why": "A long magazine profile of the actor playing Sam Altman in a new film, so it touches both film and the AI world.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2027/01/03/magazine/03mag-interview-garfield-04/03mag-interview-garfield-04-mediumSquareAt3X.jpg",
+   "tags": [
+    "film-tv",
+    "ai"
+   ],
+   "_at": "2026-12-19T07:08:41.649704-06:00"
+  },
+  {
+   "title": "At the Justice Dept., the Client Is Always Right. The Client Is Still Donald Trump.",
+   "link": "https://www.nytimes.com/2026/12/19/us/politics/justice-department-trump-blanche.html",
+   "source": "NYT",
+   "why": "Shows how hands-on Trump is in the department's court fights, a look at how the Justice Dept. works now.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/18/multimedia/dc-justice-3-hmbk/dc-justice-3-hmbk-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-19T07:08:41.649704-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "It is Good and Cool that the Secretary of Defense is a blithering idiot",
+   "link": "https://www.youtube.com/watch?v=RSUew6L_Ldc",
+   "source": "Takes\u2122 by Jamelle Bouie",
+   "why": "Bouie on what a real crisis would look like with this team in charge.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "us-politics",
+    "comedy"
+   ],
+   "_at": "2026-12-19T07:08:41.649704-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "The Talk Show: 'Scheme Theorists' (Nilay Patel looks back at 2026)",
+   "link": "https://daringfireball.net/thetalkshow/2026/12/18/ep-460",
+   "source": "Daring Fireball",
+   "why": "Year-in-review podcast with Nilay Patel, a good one to put on over the weekend.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "tech",
+    "apple"
+   ],
+   "_at": "2026-12-19T07:08:41.649704-06:00"
+  },
+  {
+   "title": "Judge orders Trump administration to restore billions in grants to blue states",
+   "link": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
+   "source": "NYT",
+   "why": "Court says the Energy Dept. cut funding because states didn't vote for Trump.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18xp-grants-bzfl/18xp-grants-bzfl-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-19T07:08:41.649704-06:00"
+  },
+  {
+   "title": "State Dept. moves to deport thousands of Somali refugees",
+   "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html",
+   "source": "NYT",
+   "why": "More than 4,400 Somalis without green cards could be forced to leave.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-somalis-wkzp/18dc-somalis-wkzp-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-19T07:08:41.649704-06:00"
+  },
+  {
+   "title": "F.A.A. officials privately push for A.I. to take over some air traffic duties",
+   "link": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
+   "source": "NYT",
+   "why": "A real, high-stakes AI deployment idea: humans only by 'exception'.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-faa-ai-lgpq/18dc-faa-ai-lgpq-mediumSquareAt3X.jpg",
+   "tags": [
+    "ai",
+    "news"
+   ],
+   "_at": "2026-12-19T07:08:41.649704-06:00"
+  },
+  {
+   "title": "Supreme Court memo on Dobbs leak inquiry shows battle with Justice Dept.",
+   "link": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
+   "source": "NYT",
+   "why": "The court hired its own outside lawyer over how far prosecutors could go.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/17/us/00dc-scotus-justice-promo/00dc-scotus-justice-promo-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-19T07:08:41.649704-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Frank Adler (adfr.io): A Small Telescope That Surprised Me",
+   "link": "https://adfr.io/thoughts/20260831_a_small_telescope_that_surprised_me/",
+   "why": "A personal-blog write-up of a skeptic won over by the Seestar S50, processing the raw frames in PixInsight, the same tools you own.",
+   "found_via": "Web search on PixInsight and smart telescope processing",
+   "tags": [
+    "science",
+    "indie-web"
+   ],
+   "image": "https://adfr.io/thoughts/20260831_a_small_telescope_that_surprised_me/og.png",
+   "_at": "2026-12-19T07:08:41.649704-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Petra Cortright",
+  "link": "https://petracortright.com/hello.html",
+  "why": "Net artist whose personal site is the work: webcam videos, pixel paintings and animated GIFs from 2004 on, in raw HTML. Mostly a link index, so click into the videos.",
+  "found_via": "Web search on net-art personal sites",
+  "tags": [
+   "art",
+   "indie-web"
+  ],
+  "_at": "2026-12-19T07:08:41.649704-06:00"
+ },
+ "skipped": 1
+}
