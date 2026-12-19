@@ -1,0 +1,121 @@
+{
+ "at": "2026-12-19T12:07:58.508173-06:00",
+ "notes": "Quiet Saturday. Votes sync failed, so picks use older feedback.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "CNN's The Vanishing Edge Takes You To The Top Of The World In Apple Immersive Video",
+   "link": "https://www.uploadvr.com/cnns-the-vanishing-edge-takes-you-to-the-top-of-the-world-in-apple-immersive-video/",
+   "source": "UploadVR",
+   "why": "A 27-minute Vision Pro expedition to the Arctic ice, with an honest take on what works and what doesn't in the filmmaking.",
+   "minutes": 27,
+   "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/KF-TVA-WW-TheVanishingEdge.png",
+   "tags": [
+    "vr180",
+    "film-tv"
+   ],
+   "_at": "2026-12-19T12:07:58.508173-06:00"
+  },
+  {
+   "title": "How Randy Villegas Won in California by Defying the Democrats' Playbook",
+   "link": "https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html",
+   "source": "NYT",
+   "why": "A 36-point win in a long-Republican district, and his own theory of why it worked.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19pol-villegas-vftc/19pol-villegas-vftc-mediumSquareAt3X-v2.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-19T12:07:58.508173-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "The 10 Best Movies of 2026",
+   "link": "https://www.youtube.com/watch?v=o7xd93C9md4",
+   "source": "Like Stories of Old",
+   "why": "Year-end list from a film-analysis channel you follow, with a focus on meaning over buzz.",
+   "minutes": null,
+   "image": "https://i4.ytimg.com/vi/o7xd93C9md4/hqdefault.jpg",
+   "tags": [
+    "film-tv"
+   ],
+   "_at": "2026-12-19T12:07:58.508173-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
+   "link": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
+   "source": "NYT",
+   "why": "Alleged Russian campaign to split Poland from Ukraine.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20poland-sabotage-promo-qpcv/20poland-sabotage-promo-qpcv-mediumSquareAt3X.jpg",
+   "tags": [
+    "world"
+   ],
+   "_at": "2026-12-19T12:07:58.508173-06:00"
+  },
+  {
+   "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+   "link": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+   "source": "NYT",
+   "why": "At least 14 dead at a major TNT producer.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-serbia-explosions-topart-hmwv/19int-serbia-explosions-topart-hmwv-mediumSquareAt3X.jpg",
+   "tags": [
+    "world"
+   ],
+   "_at": "2026-12-19T12:07:58.508173-06:00"
+  },
+  {
+   "title": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
+   "link": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html",
+   "source": "NYT",
+   "why": "Inside the Millers' social hub for the Trump circle.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19dc-millers-02-cjft/19dc-millers-02-cjft-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-19T12:07:58.508173-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Matt DesLauriers and William Mapan at the V&A",
+   "link": "https://www.vam.ac.uk/blog/museum-life/curating-abundance-matt-deslaurs-and-william-mapan-part-1",
+   "why": "Two generative artists respond to the museum's early computer art collection. A door into the code-art scene.",
+   "found_via": "Web search on generative artists",
+   "tags": [
+    "art",
+    "design"
+   ],
+   "image": "https://www.vam.ac.uk/blog/wp-content/uploads/1-165.jpg",
+   "_at": "2026-12-19T12:07:58.508173-06:00"
+  },
+  {
+   "name": "Lael Neale: Altogether Stranger",
+   "link": "https://theartsdesk.com/new-music/album-lael-neale-altogether-stranger",
+   "why": "Gothic, lo-fi art-pop review that compares her to Weyes Blood. Note: the review is from April 2025.",
+   "found_via": "Web search on art-pop albums",
+   "tags": [
+    "music"
+   ],
+   "_at": "2026-12-19T12:07:58.508173-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "mello good: Maze Zine and How to Read a Gradient",
+  "link": "https://mellogood.substack.com/p/two-new-ways-of-looking-at-my-art",
+  "why": "A generative artist turns code into foldable zines you can hold. Note: post is from May 2025.",
+  "found_via": "Web search on generative zines",
+  "tags": [
+   "art",
+   "indie-web"
+  ],
+  "image": "https://substackcdn.com/image/fetch/$s_!Jtna!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbc645b56-8b15-4fd8-87c8-dc98242c2b52_720x1280.jpeg",
+  "_at": "2026-12-19T12:07:58.508173-06:00"
+ },
+ "skipped": 11
+}
