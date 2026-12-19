@@ -1,0 +1,176 @@
+{
+ "at": "2026-12-18T21:08:20.889386-06:00",
+ "notes": "Friday night. Votes could not be read (API connection reset). Slow feeds, short list.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "Trump Isn\u2019t the Only President That Jensen Huang Pushed on China",
+   "link": "https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html",
+   "source": "NYT",
+   "why": "Fresh reporting on Nvidia's push against export controls, the thread behind this week's Congress-vs-Nvidia fight.",
+   "minutes": [
+    "tech",
+    "us-politics"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-biden-huang-top-cvfz/18dc-biden-huang-top-cvfz-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-18T21:08:20.889386-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "Rembrandt: Great Art Explained",
+   "link": "https://www.youtube.com/watch?v=RLEAlYpsCI4",
+   "source": "Great Art Explained",
+   "why": "A new deep dive on one painter from the channel you follow for art history.",
+   "minutes": [
+    "art"
+   ],
+   "image": null,
+   "tags": null,
+   "_at": "2026-12-18T21:08:20.889386-06:00"
+  },
+  {
+   "title": "The standout movies of 2026, selected by two leading film critics",
+   "link": "https://www.youtube.com/watch?v=7rdQE_Gbw0M",
+   "source": "PBS NewsHour",
+   "why": "Critics' picks for the year's best films, a handy list for award-season catch-up.",
+   "minutes": [
+    "film-tv"
+   ],
+   "image": null,
+   "tags": null,
+   "_at": "2026-12-18T21:08:20.889386-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Luigi Mangione Sentenced to 35 Years in Killing of UnitedHealthcare CEO",
+   "link": "https://www.nytimes.com/2026/12/18/nyregion/luigi-mangione-sentence-prison.html",
+   "source": "NYT",
+   "why": "Federal sentence handed down after the guilty plea.",
+   "minutes": [
+    "news"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18mangione-leadall-mzwg/18mangione-leadall-mzwg-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-18T21:08:20.889386-06:00"
+  },
+  {
+   "title": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel",
+   "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
+   "source": "NYT",
+   "why": "State Dept. pushes sales through over Democrats' objections.",
+   "minutes": [
+    "us-politics",
+    "world"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-cong-arms-gwcl/18dc-cong-arms-gwcl-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-18T21:08:20.889386-06:00"
+  },
+  {
+   "title": "Trump Says He Plans to Meet Kim Jong-un \u2018Sometime Next Year\u2019",
+   "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html",
+   "source": "NYT",
+   "why": "Also threatened to pull troops from South Korea.",
+   "minutes": [
+    "us-politics",
+    "world"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-prexy-fvgz/18dc-prexy-fvgz-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-18T21:08:20.889386-06:00"
+  },
+  {
+   "title": "Judge Scolds Justice Dept. for Delaying Admission of Failure to Indict Comey",
+   "link": "https://www.nytimes.com/2026/12/18/us/comey-justice-department-charges.html",
+   "source": "NYT",
+   "why": "Latest twist in the Comey case.",
+   "minutes": [
+    "us-politics"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/18/multimedia/dc-comey-plfk/dc-comey-plfk-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-18T21:08:20.889386-06:00"
+  },
+  {
+   "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
+   "link": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
+   "source": "NYT",
+   "why": "47 targets added amid criticism over AI chip exports.",
+   "minutes": [
+    "tech",
+    "news"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-entity-list-01-pzgk/18dc-entity-list-01-pzgk-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-18T21:08:20.889386-06:00"
+  },
+  {
+   "title": "Congo races to contain Ebola as outbreak nears city of 17 million",
+   "link": "https://www.youtube.com/watch?v=ZPqI8c_US00",
+   "source": "PBS NewsHour",
+   "why": "Second-largest Ebola outbreak on record.",
+   "minutes": [
+    "world",
+    "science"
+   ],
+   "image": null,
+   "tags": null,
+   "_at": "2026-12-18T21:08:20.889386-06:00"
+  },
+  {
+   "title": "Meta to Use Muse AI Chats for Facebook and Instagram Ads",
+   "link": "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/",
+   "source": "MacRumors",
+   "why": "Your AI chats become ad-targeting signals.",
+   "minutes": [
+    "ai",
+    "tech"
+   ],
+   "image": "https://images.macrumors.com/article-new/2026/12/meta-muse.jpg",
+   "tags": null,
+   "_at": "2026-12-18T21:08:20.889386-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "VRO Films: Iceland VR180 expedition (Diego Vega)",
+   "link": "https://news.zeusxr.com/inside-vro-films-iceland-vr180",
+   "why": "Canon R5 C + RF 5.2mm dual fisheye, 8K RAW 60fps, aurora timelapse and a WebXR distribution plan. Your rig, a new creator. Note: the film is still in post and the piece is partly promo for ZeusXR; figures are inconsistent.",
+   "found_via": "Web search on new VR180 creators",
+   "tags": [
+    "vr180",
+    "filmmaking",
+    "cameras"
+   ],
+   "image": "https://media.zeusxr.com/news/covers/8ac0e961-3101-491e-a2cb-da246fb09743.jpg",
+   "_at": "2026-12-18T21:08:20.889386-06:00"
+  },
+  {
+   "name": "WEBCRAFT by Judah (joodaloop)",
+   "link": "https://webcraft.joodaloop.com/",
+   "why": "A handmade-web designer's portfolio of personal and writing sites. Good small-web design reference. It is also a services page ($2,000+).",
+   "found_via": "Web search on personal sites",
+   "tags": [
+    "indie-web",
+    "design"
+   ],
+   "image": "https://webcraft.joodaloop.com/assets/card.png",
+   "_at": "2026-12-18T21:08:20.889386-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Sofia Crespo: A Field of Collaboration and (di)atomic garden",
+  "link": "https://sofiacrespo.com/",
+  "why": "Lisbon artist who makes generative work about imaginary organisms. Her 2026 pieces with Anna Ridler train AI on plants they picked themselves. Browse the archive of works.",
+  "found_via": "Web search on artist sites",
+  "tags": [
+   "art",
+   "ai"
+  ],
+  "_at": "2026-12-18T21:08:20.889386-06:00"
+ },
+ "skipped": 9
+}
