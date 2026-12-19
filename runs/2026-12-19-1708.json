@@ -1,0 +1,99 @@
+{
+ "at": "2026-12-19T17:08:16.873614-06:00",
+ "notes": "Quiet Saturday evening. Votes sync failed (connection reset). Reddit skipped.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "JD Vance Is Jeered During Speech at Conservative Conference",
+   "link": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
+   "source": "NYT > Top Stories",
+   "why": "The VP got interrupted by his own side at Turning Point and hit back at Republican critics. A sign of the 2028 fight inside the party.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19POL-VANCE-SPEECH-TPUSA-01-flqj/19POL-VANCE-SPEECH-TPUSA-01-flqj-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-19T17:08:16.873614-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "Fourteen Little November Moments (+ Making-Of)",
+   "link": "https://www.youtube.com/watch?v=h-423kVHGxA",
+   "source": "Japhy Riddle",
+   "why": "A handmade video of small moments, with a making-of showing how he built it on his Animation Computer. Craft over gear.",
+   "minutes": null,
+   "image": "https://i1.ytimg.com/vi/h-423kVHGxA/hqdefault.jpg",
+   "tags": [
+    "filmmaking",
+    "art"
+   ],
+   "_at": "2026-12-19T17:08:16.873614-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "\u2018Avengers: Doomsday\u2019 Heads for a Box Office Record Despite Poor Reviews (Dune: Part Three opens to about $80M)",
+   "link": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
+   "source": "NYT > Top Stories",
+   "why": "Dune: Part Three is the sci-fi one to watch here.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20biz-avengers-dune-tphv/20biz-avengers-dune-tphv-mediumSquareAt3X.jpg",
+   "tags": [
+    "film-tv"
+   ],
+   "_at": "2026-12-19T17:08:16.873614-06:00"
+  },
+  {
+   "title": "China Pulls \u2018Dune\u2019 After Costume Designer Credits Dalai Lama",
+   "link": "https://www.nytimes.com/2026/12/19/movies/dune-part-three-china-canceled.html",
+   "source": "NYT > Top Stories",
+   "why": "Film release blocked over a costume credit.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19cul-dune-china-lgbt/19cul-dune-china-lgbt-mediumSquareAt3X.jpg",
+   "tags": [
+    "film-tv",
+    "world"
+   ],
+   "_at": "2026-12-19T17:08:16.873614-06:00"
+  },
+  {
+   "title": "What\u2019s Next for Luigi Mangione? 35 years federal, possible state trial",
+   "link": "https://www.nytimes.com/2026/12/19/nyregion/luigi-mangione-prison-sentence-state-trial.html",
+   "source": "NYT > Top Stories",
+   "why": "Big US story: sentenced Friday, state murder trial still possible.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19met-mangione-state-case-topart-tjcp/19met-mangione-state-case-topart-tjcp-mediumSquareAt3X.jpg",
+   "tags": [
+    "news"
+   ],
+   "_at": "2026-12-19T17:08:16.873614-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Paloma Kop's newsletter",
+   "link": "https://buttondown.com/palomakop/archive/pk-newsletter-july-2026-u1f4fa/",
+   "why": "Media artist in New Haven who ran a zine club for two years and now makes video art and performance (REALITY ORP). Sits between zines and video art.",
+   "found_via": "Web search on zine and video artists",
+   "tags": [
+    "art",
+    "indie-web"
+   ],
+   "image": "https://assets.buttondown.email/images/ba236a6d-5456-4577-9771-f6d88e3aafd5.jpeg?w=960&fit=max",
+   "_at": "2026-12-19T17:08:16.873614-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Big Thief debut triple album Horsepower at the Ryman",
+  "link": "https://www.nashvillescene.com/music/thespin/big-thief-the-ryman-horsepower/article_d86bfaa3-571e-4b7c-8a18-295c142aa026.html",
+  "why": "A 30-track triple album, due spring 2027, played in full over 3.5 hours with Gillian Welch, Iris DeMent and Lucinda Williams. Nearby indie folk rather than your art pop core.",
+  "found_via": "Web search on 2027 albums",
+  "tags": [
+   "music"
+  ],
+  "image": "https://bloximages.newyork1.vip.townnews.com/nashvillescene.com/content/tncms/assets/v3/editorial/a/dd/adde72c4-bbc9-4b6b-9301-ef91b4ea7c12/6a8c97bb9199b.image.jpg?crop=1625%2C853%2C27%2C49&resize=1200%2C630&order=crop%2Cresize",
+  "_at": "2026-12-19T17:08:16.873614-06:00"
+ },
+ "skipped": 1
+}
