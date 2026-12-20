@@ -1,0 +1,47 @@
+{
+ "at": "2026-12-19T21:08:19.350903-06:00",
+ "notes": "Quiet Saturday night. Only one feed item worth a pick; Al Caudullo skipped. Vote sync failed.",
+ "must_see": [],
+ "read": [],
+ "watch": [
+  {
+   "title": "Mitch McConnell's career is a monument to cowardice",
+   "link": "https://www.youtube.com/watch?v=FA-HnJcT1OY",
+   "source": "Takes\u2122 by Jamelle Bouie",
+   "why": "Bouie on McConnell leaving the Senate after seven terms: the political analysis you rate.",
+   "minutes": null,
+   "image": "https://i3.ytimg.com/vi/FA-HnJcT1OY/hqdefault.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-19T21:08:19.350903-06:00"
+  }
+ ],
+ "headlines": [],
+ "discover": [
+  {
+   "name": "Book Riot: Best Sci-Fi and Fantasy Books of the Year",
+   "link": "https://bookriot.com/best-sci-fi-and-fantasy-books-of-the-year/",
+   "why": "Five picks from Nov 2026, including Becky Chambers' new space story and Deb Olin Unferth's literary sci-fi Earth 7. You liked Book Riot's SF roundups.",
+   "found_via": "Web search on year-end SF lists",
+   "tags": [
+    "books"
+   ],
+   "image": "https://bookriot.com/cdn-cgi/image/format=auto,quality=60,fit=scale-down,metadata=none,width=960/wp-content/uploads/2026/11/sff-deals.jpg",
+   "_at": "2026-12-19T21:08:19.350903-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Josiane M.H. Pozi on art that lives online (Ocula)",
+  "link": "https://ocula.com/magazine/conversations/josi-anne-pozi-consuming-the-internet-2026/",
+  "why": "A video artist whose work feeds back into the internet it consumes. Next door to indie web and art.",
+  "found_via": "Web search on video artists' interviews",
+  "tags": [
+   "art",
+   "indie-web"
+  ],
+  "_at": "2026-12-19T21:08:19.350903-06:00"
+ },
+ "skipped": 4
+}
