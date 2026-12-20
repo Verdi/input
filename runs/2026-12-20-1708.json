@@ -1,0 +1,66 @@
+{
+ "at": "2026-12-20T17:08:01.972103-06:00",
+ "notes": "Quiet Sunday night. Votes could not be read this run. Reddit skipped.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "How Pride and Politics Contributed to Nepal's Flood Catastrophe",
+   "link": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
+   "source": "NYT > Top Stories",
+   "why": "A Times investigation into why Nepal turned down help for days before a flood that killed thousands.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-nepal-floods-accountability-02-vjgl/08int-nepal-floods-accountability-02-vjgl-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-20T17:08:01.972103-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "In which JD Vance gets booed to the shadow realm",
+   "link": "https://www.youtube.com/watch?v=c3zri8pcDPQ",
+   "source": "Takes by Jamelle Bouie",
+   "why": "Bouie's take on Vance being heckled by the far right at Turning Point, a story you've followed all weekend.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-20T17:08:01.972103-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "South Africa's U.S. Ambassador Dismisses Trump's White Genocide Claims as 'Nonsense'",
+   "link": "https://www.nytimes.com/2026/12/20/us/politics/south-africa-us-ambassador-trump.html",
+   "source": "NYT",
+   "why": "Ambassador Roelf Meyer pushes back in interviews with the Times.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/14/multimedia/00dc-safrica-ambassador-promo-hzbw/00dc-safrica-ambassador-promo-hzbw-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "world"
+   ],
+   "_at": "2026-12-20T17:08:01.972103-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "human.json: a proposal for the indie web (Juha-Matti Santala)",
+   "link": "https://hamatti.org/posts/new-protocol-proposal-for-indie-web-human-json/",
+   "why": "A small file on your site says a human wrote it and vouches for other sites. Several bloggers have added it this year. Worth a look if you care about your own site.",
+   "found_via": "Web search on indie web",
+   "tags": [
+    "indie-web",
+    "tech"
+   ],
+   "image": "https://hamatti.org/assets/img/posts/new-protocol-proposal-for-indie-web-human-json/new-protocol-proposal-for-indie-web-human-json-cover.png.webp",
+   "_at": "2026-12-20T17:08:01.972103-06:00"
+  }
+ ],
+ "wildcard": {},
+ "skipped": 1
+}
