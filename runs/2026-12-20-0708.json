@@ -1,0 +1,111 @@
+{
+ "at": "2026-12-20T07:08:10.856096-06:00",
+ "notes": "Quiet Sunday. Reddit paused. Votes API unreachable this run.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "10 Ways Science Is Under Siege",
+   "link": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
+   "source": "NYT > Top Stories",
+   "why": "A one-page takeaway list on how the administration has reshaped US research funding and rules. Good way to catch up on the year's biggest science story.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18ScienceTimes-NL-web-02/18ScienceTimes-NL-web-02-mediumSquareAt3X.gif",
+   "tags": [
+    "us-politics",
+    "science"
+   ],
+   "_at": "2026-12-20T07:08:10.856096-06:00"
+  },
+  {
+   "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+   "link": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+   "source": "NYT > Top Stories",
+   "why": "Explains the unusual deal with a Venezuelan billionaire that gives the US leverage over oil. Substantial reporting on a big world story.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00biz-trump-oil--01-vmjg/00biz-trump-oil--01-vmjg-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "us-politics"
+   ],
+   "_at": "2026-12-20T07:08:10.856096-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "Did the DWARFLAB Draco Just Beat My $3,000 Astro Rig?!",
+   "link": "https://www.youtube.com/watch?v=IENt2__Husc",
+   "source": "Cuiv, The Lazy Geek",
+   "why": "A smart-telescope comparison, the kind of Cuiv video that fits your own smart scope and astro setup.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "science"
+   ],
+   "_at": "2026-12-20T07:08:10.856096-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
+   "link": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
+   "source": "NYT > Top Stories",
+   "why": "FISA extended; the annual defense bill may break a six-decade bipartisan streak.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20dc-cong-surveillance-law-01-lhvm/20dc-cong-surveillance-law-01-lhvm-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-20T07:08:10.856096-06:00"
+  },
+  {
+   "title": "Congress Gives Final Approval to Landmark College Sports Bill",
+   "link": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
+   "source": "NYT > Top Stories",
+   "why": "Senate passed it; now goes to Trump for signature.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/19/multimedia/00dc-collegesports-twvl/00dc-collegesports-twvl-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-20T07:08:10.856096-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Hugh Howey on building worlds at the edge of civilization (Wide Margins)",
+   "link": "https://wordpress.com/blog/2026/12/01/hugh-howey/",
+   "why": "Fresh interview with the Silo author: how Wool became the TV series, and the free open-source writing app he built himself with AI help.",
+   "found_via": "Web search on Hugh Howey",
+   "tags": [
+    "books",
+    "indie-web"
+   ],
+   "image": "https://i0.wp.com/en.blog.wordpress.com/wp-content/uploads/2026/12/silo-author-hugh-howey-on-building-worlds-at-the-edge-of-civilization.png?fit=1200%2C756&ssl=1",
+   "_at": "2026-12-20T07:08:10.856096-06:00"
+  },
+  {
+   "name": "Warpaint: Artifact (Live4Ever review, 4/5)",
+   "link": "https://www.live4ever.uk.com/warpaint-artifact-review/",
+   "why": "A 16-track live album from the all-women art-rock band, their first release since 2022. Dreamy and moody, close to Bat for Lashes and Wolf Alice. Note: live album, not new songs.",
+   "found_via": "Web search on December indie albums",
+   "tags": [
+    "music"
+   ],
+   "image": "https://www.live4ever.uk.com/wp-content/uploads/2026/12/Warpaint-album-ARTIFACT.jpg",
+   "_at": "2026-12-20T07:08:10.856096-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Public Access Memories: 2026 Residency Exhibition",
+  "link": "https://publicaccessmemories.substack.com/p/2026-residency-exhibition",
+  "why": "A net-art gallery's online show today (Dec 20, 10am CST) with six artists making web-based video work; each artist's site is linked in the post.",
+  "found_via": "Web search on online video art",
+  "tags": [
+   "art",
+   "indie-web"
+  ],
+  "image": "https://substackcdn.com/image/fetch/$s_!Mzyh!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F58f9a6f1-3646-40b4-9e5f-9cc9b26dfbc0_1080x1350.png",
+  "_at": "2026-12-20T07:08:10.856096-06:00"
+ },
+ "skipped": 10
+}
