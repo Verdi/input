@@ -1,0 +1,78 @@
+{
+ "at": "2026-12-20T12:08:58.509352-06:00",
+ "notes": "Quiet Sunday. Votes could not be read this run. Reddit skipped.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "Vance 2028? At Turning Point Conference, Young Conservatives Aren't Sold.",
+   "link": "https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html",
+   "source": "NYT > Top Stories",
+   "why": "Reads the room on the early 2028 Republican field, from the young conservatives who matter to it.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20pol-vance-TPUSA-pghk/20pol-vance-TPUSA-pghk-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-20T12:08:58.509352-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "Adobe Must Die",
+   "link": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
+   "source": "Waxy.org",
+   "why": "hbomberguy's 4.5-hour, two-years-in-the-making takedown of Adobe's business practices, which Waxy flags. Relevant to a Resolve user. Waxy adds no commentary of his own.",
+   "minutes": 270,
+   "image": null,
+   "tags": [
+    "tech",
+    "design"
+   ],
+   "_at": "2026-12-20T12:08:58.509352-06:00"
+  },
+  {
+   "title": "VFX Artists Compete to Spot Hidden FX",
+   "link": "https://www.youtube.com/watch?v=GFyQQd7odek",
+   "source": "Corridor Crew",
+   "why": "A fun craft game: can pro VFX artists spot the invisible effects in finished shots?",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "filmmaking",
+    "film-tv"
+   ],
+   "_at": "2026-12-20T12:08:58.509352-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Eisenkot Vows Not to 'Surrender' as Israeli Protests Turn Violent Again",
+   "link": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
+   "source": "NYT > Top Stories",
+   "why": "Israeli protests against Netanyahu turning violent again.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-israel-aftermath-01-gzqk/20int-israel-aftermath-01-gzqk-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-20T12:08:58.509352-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Remnants, Ti West's immersive ghost story for Vision Pro",
+   "link": "https://mixed-news.com/en/ti-west-remnants-apple-vision-pro-first-immersive-horror-film/",
+   "why": "A 27-minute ghost story from the director of X and Pearl, and the first immersive horror film on Vision Pro. It came out Oct 16 and plays only in the Apple TV app. A real fiction film in Apple's 180 format.",
+   "found_via": "Web search on Vision Pro immersive films",
+   "tags": [
+    "vr180",
+    "film-tv"
+   ],
+   "_at": "2026-12-20T12:08:58.509352-06:00"
+  }
+ ],
+ "wildcard": {},
+ "skipped": 5
+}
