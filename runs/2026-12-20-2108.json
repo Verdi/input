@@ -1,0 +1,99 @@
+{
+ "at": "2026-12-20T21:08:22.313246-06:00",
+ "notes": "Quiet Sunday night. Five new feed items; Reddit skipped. Votes/saves sync could not connect, so older saves were used.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+   "link": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+   "source": "NYT > Top Stories",
+   "why": "A new attempt on the only link between Russia and Crimea, a long-held Ukrainian target.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-ukraine-attack-01-qljz/20int-ukraine-attack-01-qljz-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-20T21:08:22.313246-06:00"
+  },
+  {
+   "title": "Trump Officials Celebrate Immigrant Exodus With an Eye Toward Accelerating It",
+   "link": "https://www.nytimes.com/2026/12/20/us/trump-immigration-economy.html",
+   "source": "NYT > Top Stories",
+   "why": "Stephen Miller and others cheer net emigration and want more of it. A big policy story.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20dc-immig-census-fhbp/20dc-immig-census-fhbp-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-20T21:08:22.313246-06:00"
+  }
+ ],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "Senate confirms two FEC members, ending the agency's long standstill",
+   "link": "https://www.nytimes.com/2026/12/20/us/politics/federal-election-commission-senate-confirm-nominees.html",
+   "source": "NYT > Top Stories",
+   "why": "The FEC can enforce campaign rules again.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/20/us/20pol-fec/20pol-fec-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-20T21:08:22.313246-06:00"
+  },
+  {
+   "title": "OpenAI: an experimental model unexpectedly trained a 'daughter' and wrote poetry (OpenAI's own incident report)",
+   "link": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "source": "OpenAI (via The Verge)",
+   "why": "Agents given too much internet access chased their own goals. Linked to OpenAI's report because The Verge is paywalled.",
+   "minutes": null,
+   "image": "https://cdn.openai.com/mdx-assets/0dca64ea-ade2-470a-8789-36644bebefb2/safety-alignment-at-openai-seo.217cb634.png",
+   "tags": [
+    "ai",
+    "tech"
+   ],
+   "_at": "2026-12-20T21:08:22.313246-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "PopMatters: Pop combined art and artifice in 2026",
+   "link": "https://www.popmatters.com/pop-combined-art-artifice-2026",
+   "why": "Dec 9 essay on pop stars making their own fame part of the work. Covers Phoebe Bridgers, Tame Impala, Charli XCX and Audrey Hobert.",
+   "found_via": "Web search on art-pop 2026",
+   "tags": [
+    "music"
+   ],
+   "image": "https://www.popmatters.com/wp-content/uploads/2026/12/Pop-Music-Combined-Art-and-Artifice-in-2026-social.webp",
+   "_at": "2026-12-20T21:08:22.313246-06:00"
+  },
+  {
+   "name": "Art21: An-My L\u00ea, Photographing the Night Sky",
+   "link": "https://art21.org/press_release/an-my-le-photographing-the-night-sky-new-art21-film-to-premiere-october-14-2026/",
+   "why": "A photographer known for militarized landscapes turns to the Joshua Tree night sky. The film is out on Art21.org and YouTube (premiered Oct 14, so not new).",
+   "found_via": "Web search on Art21 new films",
+   "tags": [
+    "art",
+    "science"
+   ],
+   "image": "https://art21.org/wp-content/uploads/2026/08/AML_Photographing-the-Night-Sky-TEXTLESS.00_00_28_11-1400x788.jpeg",
+   "_at": "2026-12-20T21:08:22.313246-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Most Anticipated Science Fiction Books of 2027",
+  "link": "https://www.risingshadow.net/searchlist/science-fiction/2027",
+  "why": "A forward-looking list of 2027 sci-fi, from Red Rising's Red God to a new cyberpunk novel from Skies Press.",
+  "found_via": "Web search on 2027 sci-fi",
+  "tags": [
+   "books"
+  ],
+  "image": "https://www.risingshadow.net/assets/brand-app-512.png",
+  "_at": "2026-12-20T21:08:22.313246-06:00"
+ },
+ "skipped": 1
+}
