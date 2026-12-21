@@ -1,0 +1,190 @@
+{
+ "at": "2026-12-21T17:08:40.829827-06:00",
+ "notes": "Quiet Monday night: Congress news and a Claude release. Sync API unreachable, so no new votes.",
+ "must_see": [
+  {
+   "title": "House Unanimously Votes to Tighten Chip Export Restrictions",
+   "link": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+   "source": "NYT",
+   "why": "A 331-0 House vote is rare. It sends three chip export bills to the president after the Nvidia smuggling scandal.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21dc-chips-tvjf/21dc-chips-tvjf-mediumSquareAt3X.jpg",
+   "tags": [
+    "news",
+    "tech",
+    "ai"
+   ],
+   "_at": "2026-12-21T17:08:40.829827-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "Matt Haughey on everything that isn\u2019t great about the post office",
+   "link": "https://a.wholelottanothing.org/everything-that-isnt-great-about-the-post-office/",
+   "source": "Waxy.org",
+   "why": "A first-person essay from an indie web veteran. He quit a rural carrier job after 60-70 hour weeks.",
+   "minutes": null,
+   "image": "https://storage.ghost.io/c/91/15/9115e440-4672-4090-9706-8335a7b154ee/content/images/size/w1200/2026/12/IMG_9374.JPG",
+   "tags": [
+    "indie-web",
+    "news"
+   ],
+   "_at": "2026-12-21T17:08:40.829827-06:00"
+  },
+  {
+   "title": "Busy Busy Dashboards",
+   "link": "https://kottke.org/26/12/busy-busy-dashboards",
+   "source": "kottke.org",
+   "why": "Joshua Davis's sci-fi HUD dashboards, made entirely with code. They are a treat for a designer who likes sci-fi interfaces.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "design",
+    "art"
+   ],
+   "_at": "2026-12-21T17:08:40.829827-06:00"
+  },
+  {
+   "title": "Anthropic's New Claude Models Can Design 3D Objects",
+   "link": "https://www.macrumors.com/2026/12/21/anthropic-claude-opus-5-6/",
+   "source": "MacRumors",
+   "why": "Opus 5.6 and Sonnet 5.6 are out. This is the free-to-read summary, since The Verge is paywalled.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/12/claude-opus-5-6-model.jpg",
+   "tags": [
+    "ai",
+    "tech"
+   ],
+   "_at": "2026-12-21T17:08:40.829827-06:00"
+  },
+  {
+   "title": "NASA Odyssey's final images of Mars show a cratered landscape",
+   "link": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+   "source": "NASA",
+   "why": "The last pictures from a orbiter that worked for 25 years, including Mount Sharp and Gale Crater.",
+   "minutes": null,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg",
+   "tags": [
+    "science"
+   ],
+   "_at": "2026-12-21T17:08:40.829827-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "What\u2019s Next for Apple Vision Pro?",
+   "link": "https://www.youtube.com/watch?v=AnUzFhlltZ0",
+   "source": "Spatial Insider",
+   "why": "Stock is drying up and shipping slips into 2027. It matters if you make VR180 and spatial video.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "vr180",
+    "apple"
+   ],
+   "_at": "2026-12-21T17:08:40.829827-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Trump called John McEntee after his Turning Point speech that called the Iran war a \u201cbig, fat mistake\u201d",
+   "link": "https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html",
+   "source": "NYT",
+   "why": "",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21pol-mcentee-trump-01-vgwm/21pol-mcentee-trump-01-vgwm-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-21T17:08:40.829827-06:00"
+  },
+  {
+   "title": "Elon Musk and SpaceX donate $20 billion to Trump Accounts for children",
+   "link": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html",
+   "source": "NYT",
+   "why": "",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21biz-spacex-donation-zjmc/21biz-spacex-donation-zjmc-mediumSquareAt3X.jpg",
+   "tags": [
+    "news"
+   ],
+   "_at": "2026-12-21T17:08:40.829827-06:00"
+  },
+  {
+   "title": "Congress reauthorizes Section 702 warrantless surveillance",
+   "link": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+   "source": "The Verge",
+   "why": "",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STK471_Government_Surveillance_CVirginia_E.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "us-politics",
+    "tech"
+   ],
+   "_at": "2026-12-21T17:08:40.829827-06:00"
+  },
+  {
+   "title": "Apple releases iOS 27.3.1 and macOS 27.3.1, fixing a flaw possibly used in attacks",
+   "link": "https://www.macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/",
+   "source": "MacRumors",
+   "why": "",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/03/apple-lock-security-bug-vulnerability-fix-privacy.jpg",
+   "tags": [
+    "apple"
+   ],
+   "_at": "2026-12-21T17:08:40.829827-06:00"
+  },
+  {
+   "title": "Snowstorm strands travelers in Seattle and leaves nearly 300,000 without power",
+   "link": "https://www.nytimes.com/2026/12/21/weather/washington-snow-storm-seattle-tacoma-airport.html",
+   "source": "NYT",
+   "why": "",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21xp-northwest-weather-phcq/21xp-northwest-weather-phcq-mediumSquareAt3X.jpg",
+   "tags": [
+    "news"
+   ],
+   "_at": "2026-12-21T17:08:40.829827-06:00"
+  },
+  {
+   "title": "Hampshire College closes after a final commencement",
+   "link": "https://www.nytimes.com/2026/12/21/us/hampshire-college-graduation-closes.html",
+   "source": "NYT",
+   "why": "",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21nat-hampshire-college-qfzg/21nat-hampshire-college-qfzg-mediumSquareAt3X.jpg",
+   "tags": [
+    "news"
+   ],
+   "_at": "2026-12-21T17:08:40.829827-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "PrayStation (Joshua Davis) on Substack",
+   "link": "https://praystation.substack.com/p/the-ghost-writer",
+   "why": "Davis is writing up all 258 sketches in his HYPE framework. This post covers his dyslexia and how he uses AI to write.",
+   "found_via": "kottke.org's Busy Busy Dashboards",
+   "tags": [
+    "art",
+    "design",
+    "indie-web"
+   ],
+   "image": "https://substackcdn.com/image/fetch/$s_!CLns!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe6ccb475-14a0-4113-a909-d5b61f937950_2000x1630.jpeg",
+   "_at": "2026-12-21T17:08:40.829827-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Katie Mack: How to Build a Universe",
+  "link": "https://www.astrokatie.com/book-htbau",
+  "why": "The astrophysicist's next book is out March 2027 and explains the quantum realm without math. The page links her new Quanta interview.",
+  "found_via": "kottke.org",
+  "tags": [
+   "science",
+   "books"
+  ],
+  "_at": "2026-12-21T17:08:40.829827-06:00"
+ },
+ "skipped": 13
+}
