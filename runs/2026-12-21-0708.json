@@ -1,0 +1,140 @@
+{
+ "at": "2026-12-21T07:08:09.616188-06:00",
+ "notes": "Quiet Monday: few feed items, no Seth Meyers, Reddit paused. Votes/saves sync failed (connection reset), so saves.json is from the last run.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "David Ellison's Scorched-Earth Campaign to Forge a Media Empire",
+   "link": "https://www.nytimes.com/2026/12/21/magazine/david-larry-ellison-skydance-warner-bros.html",
+   "source": "NYT",
+   "why": "A Times investigation of the $111 billion deal that merges Skydance and Warner Bros. It shapes what gets made and who owns the studios behind the films and shows you follow.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2027/01/03/magazine/03mag-ellison-top/03mag-ellison-top-mediumSquareAt3X.jpg",
+   "tags": [
+    "film-tv",
+    "news"
+   ],
+   "_at": "2026-12-21T07:08:09.616188-06:00"
+  },
+  {
+   "title": "Trump's Immigration Push Is 'Crushing' U.S. Attorneys' Offices",
+   "link": "https://www.nytimes.com/2026/12/21/us/trump-immigration-doj-justice-department.html",
+   "source": "NYT",
+   "why": "Shows the real cost of mass deportation inside the Justice Department: overwhelming caseloads, and ordinary crime-fighting getting dropped.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/14/multimedia/00nat-immig-usao-01-vkjf/00nat-immig-usao-01-vkjf-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-21T07:08:09.616188-06:00"
+  },
+  {
+   "title": "Iran's Military Has Seized the Country's Oil Wealth to Fund a War Machine",
+   "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+   "source": "NYT",
+   "why": "Years of public spending data explain how Iran's generals built an arsenal that lets them keep fighting the U.S.-Israeli war.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/11/11/multimedia/00int-Iran-Budget-mfqz/00int-Iran-Budget-mfqz-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-21T07:08:09.616188-06:00"
+  }
+ ],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "Frankie Valli, voice of the Four Seasons, has died at 92",
+   "link": "https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-dead.html",
+   "source": "NYT",
+   "why": "Obituary for one of pop's most recognizable falsettos.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/06/01/multimedia/00Valli-ADV-zhml/00Valli-ADV-zhml-mediumSquareAt3X.jpg",
+   "tags": [
+    "music",
+    "news"
+   ],
+   "_at": "2026-12-21T07:08:09.616188-06:00"
+  },
+  {
+   "title": "We're getting a Halo movie and Warcraft TV series, via Microsoft and Skydance",
+   "link": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
+   "source": "The Verge",
+   "why": "Big game franchises are heading to screens (headline only, since The Verge is paywalled for you).",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23845823/CoOp_0.jpeg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "games",
+    "film-tv"
+   ],
+   "_at": "2026-12-21T07:08:09.616188-06:00"
+  },
+  {
+   "title": "Trump administration pressures the E.U. on migration with a questionnaire",
+   "link": "https://www.nytimes.com/2026/12/21/world/europe/trump-eu-migration-questionnaire.html",
+   "source": "NYT",
+   "why": "The U.S. embassy asked the E.U. to explain how it is cracking down on migration.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-europe-us-migrants-photo1-tbhc/21int-europe-us-migrants-photo1-tbhc-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "us-politics"
+   ],
+   "_at": "2026-12-21T07:08:09.616188-06:00"
+  },
+  {
+   "title": "Texas data center developers bet the incoming Democratic governor won't derail them",
+   "link": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
+   "source": "NYT",
+   "why": "The AI buildout meets a governor who promised to pause data center permits.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-texas-datacenters--01-gmjv/00biz-texas-datacenters--01-gmjv-mediumSquareAt3X.jpg",
+   "tags": [
+    "ai",
+    "tech"
+   ],
+   "_at": "2026-12-21T07:08:09.616188-06:00"
+  },
+  {
+   "title": "The Most Notable Movies of 2026, per Times newsroom experts",
+   "link": "https://www.nytimes.com/2026/12/21/movies/notable-movies-2026-spider-man-backrooms.html",
+   "source": "NYT",
+   "why": "A year-end list that includes The Odyssey and Backrooms, plus small films like The Invite.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "film-tv"
+   ],
+   "_at": "2026-12-21T07:08:09.616188-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Art21: The Infinite Ways of Being CFGNY (9:36)",
+   "link": "https://art21.org/watch/new-york-close-up/the-infinite-ways-of-being-cfgny/",
+   "why": "Art21's last film of 2026, released Dec 16. A short look at the CFGNY collective's fashion shows and stuffed-animal installations built on a DIY, 'vaguely Asian' sensibility. You can watch it free now.",
+   "found_via": "Web search on new Art21 films",
+   "tags": [
+    "art",
+    "design"
+   ],
+   "image": "https://i.vimeocdn.com/video/2230169085-f75b9edd38642a0732c8d7a598a91b4e72acd69aa244be48cd433308654fe22f-d_1920x1080?&r=pad&region=us",
+   "_at": "2026-12-21T07:08:09.616188-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Tinytanic: David Rule's 8-foot solar houseboat",
+  "link": "https://newatlas.com/marine/tinytanic-houseboat-david-rule/",
+  "why": "A one-man build of the smallest possible houseboat, where the rear deck cover doubles as the bed. It was tested on a three-day trip on the Pend Oreille River. The build video is called 'I Built the World's Smallest Houseboat'.",
+  "found_via": "Web search on small-space boat living",
+  "tags": [
+   "small-spaces",
+   "design"
+  ],
+  "image": "https://assets.newatlas.com/dims4/default/fb663b1/2147483647/strip/true/crop/4579x2404+0+86/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Ff8%2F28%2F295194174e70aae0706e24fb1262%2Ftinytanic-landscape.jpg&na.image_optimisation=0",
+  "_at": "2026-12-21T07:08:09.616188-06:00"
+ },
+ "skipped": 8
+}
