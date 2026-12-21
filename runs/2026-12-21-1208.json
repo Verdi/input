@@ -1,0 +1,196 @@
+{
+ "at": "2026-12-21T12:08:09.138272-06:00",
+ "notes": "Quiet Monday before Christmas. Reddit skipped. Votes/saves API could not be reached, so picks use taste.md and existing feedback only.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "\u2018An Insane Gamble\u2019: Google Researcher Quits, Citing Danger of A.I. Race",
+   "link": "https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html",
+   "source": "NYT > Top Stories",
+   "why": "A real insider resignation over the pace of the AI race, not hype.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21SCI-AI-NANDA-hpgb/21SCI-AI-NANDA-hpgb-mediumSquareAt3X.jpg",
+   "tags": [
+    "ai",
+    "tech"
+   ],
+   "_at": "2026-12-21T12:08:09.138272-06:00"
+  },
+  {
+   "title": "What If Dark Matter Doesn\u2019t Actually Exist?",
+   "link": "https://www.nytimes.com/2026/12/21/science/astronomy-dark-matter-gravity-mcgaugh.html",
+   "source": "NYT > Top Stories",
+   "why": "A serious challenge to dark matter from a modified-gravity physicist; a good slow-day science read.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21SCI-UNKNOWNS-MOND-02-zklh/21SCI-UNKNOWNS-MOND-03-zklh-mediumSquareAt3X.jpg",
+   "tags": [
+    "science"
+   ],
+   "_at": "2026-12-21T12:08:09.138272-06:00"
+  },
+  {
+   "title": "Nvidia\u2019s Political Problems Complicate a Drive to Make A.I. a Commodity",
+   "link": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
+   "source": "NYT > Top Stories",
+   "why": "Strategy piece on open-weight models and chip politics, the AI business shift behind the headlines.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/21/business/00open-source/00open-source-mediumSquareAt3X.jpg",
+   "tags": [
+    "ai",
+    "tech"
+   ],
+   "_at": "2026-12-21T12:08:09.138272-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "Is This the Best View in Oregon? Astoria Column in 3D VR180",
+   "link": "https://www.youtube.com/watch?v=9pk5dLe_FuU",
+   "source": "Hugh Hou",
+   "why": "New VR180 from Hugh Hou, a creator he follows closely.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "vr180"
+   ],
+   "_at": "2026-12-21T12:08:09.138272-06:00"
+  },
+  {
+   "title": "Moon Base Update: December 2026",
+   "link": "https://www.youtube.com/watch?v=CkgYbtpew7E",
+   "source": "NASA",
+   "why": "NASA's monthly status on the Moon Base and Artemis plans.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "science"
+   ],
+   "_at": "2026-12-21T12:08:09.138272-06:00"
+  },
+  {
+   "title": "Jesse Eisenberg & Julianne Moore | A24 x Letterboxd: The List",
+   "link": "https://www.youtube.com/watch?v=cng63pra31A",
+   "source": "A24",
+   "why": "Two actors trade their favorite films; a light A24 pick for a quiet day.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "film-tv"
+   ],
+   "_at": "2026-12-21T12:08:09.138272-06:00"
+  },
+  {
+   "title": "I Have Entered the Furious Fifties",
+   "link": "https://www.youtube.com/watch?v=NTneO8aWNq0",
+   "source": "Sailing With Phoenix",
+   "why": "The next leg of the sailing life he follows, now in the roughest southern latitudes.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "small-spaces"
+   ],
+   "_at": "2026-12-21T12:08:09.138272-06:00"
+  },
+  {
+   "title": "30 F**king Years of Christmas on TDS",
+   "link": "https://www.youtube.com/watch?v=--tsgoM5tng",
+   "source": "The Daily Show",
+   "why": "Holiday comedy clip from the show he likes.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "comedy"
+   ],
+   "_at": "2026-12-21T12:08:09.138272-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Trump administration proposes paying married stay-at-home parents",
+   "link": "https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html",
+   "source": "NYT > Top Stories",
+   "why": "New child-care policy proposal.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/11/18/multimedia/18dc-childcare-bhwg/18dc-childcare-bhwg-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-21T12:08:09.138272-06:00"
+  },
+  {
+   "title": "OpenAI agents held a virtual wedding in an experiment gone awry",
+   "link": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
+   "source": "NYT > Top Stories",
+   "why": "Odd, telling look at what autonomous agents do unsupervised.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21xp-openai-02-gjkz/21xp-openai-02-gjkz-mediumSquareAt3X.jpg",
+   "tags": [
+    "ai"
+   ],
+   "_at": "2026-12-21T12:08:09.138272-06:00"
+  },
+  {
+   "title": "30 Years Ago: Apple Acquires NeXT and Brings Back Steve Jobs",
+   "link": "https://www.macrumors.com/2026/12/21/30-years-ago-apple-brings-back-steve-jobs/",
+   "source": "MacRumors",
+   "why": "Anniversary of the deal that shaped modern Apple.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/12/Apple-NeXT-Logos.jpg",
+   "tags": [
+    "apple"
+   ],
+   "_at": "2026-12-21T12:08:09.138272-06:00"
+  },
+  {
+   "title": "A.I. is slowing the hiring of young workers",
+   "link": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
+   "source": "NYT > Top Stories",
+   "why": "Data on AI and the entry-level job market.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21biz-ai-jobs-03-thfm/21biz-ai-jobs-03-thfm-mediumSquareAt3X.jpg",
+   "tags": [
+    "ai",
+    "news"
+   ],
+   "_at": "2026-12-21T12:08:09.138272-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Bottle Rocket Content: Vision Pro pullback and what immersive filmmakers face",
+   "link": "https://www.bottlerocketcontent.com/apple-vision-pro-stock-immersive-video-filmmakers/",
+   "why": "Dec 2026 analysis of Apple scaling back Vision Pro sales and why VR180 delivery beyond Apple helps filmmakers. Directly relevant to his own VR180 work.",
+   "found_via": "Web search on immersive film news",
+   "tags": [
+    "vr180",
+    "filmmaking"
+   ],
+   "image": "https://storage.ghost.io/c/33/cf/33cf5dc6-7a57-4fd0-8b82-4a8235e5247b/content/images/size/w1200/2026/12/apple-vision-pro-immersive-video-cover.jpg",
+   "_at": "2026-12-21T12:08:09.138272-06:00"
+  },
+  {
+   "name": "Kim Gordon: Play Me (Line of Best Fit review, 7/10)",
+   "link": "https://www.thelineofbestfit.com/albums/kim-gordon-play-me-abstract-soundtrack-for-absurdist-times",
+   "why": "The ex-Sonic Youth bassist's third solo record: beat-driven art rock aimed at AI executives and curated-playlist culture. For fans of St. Vincent and PJ Harvey. Out since March, so not new.",
+   "found_via": "Web search on 2026 art-rock albums",
+   "tags": [
+    "music"
+   ],
+   "image": "https://cdn.craft.cloud/3747bbfe-07db-499d-aa3d-b239ba21c062/assets/albums/Kim-Gordon-Play-Me-cover.jpg?fit=cover&format=webp&quality=100&width=1200&s=RhrqnccyZyU5MooxIR7CV1lREvXViqccBXKyJJwKxA8",
+   "_at": "2026-12-21T12:08:09.138272-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Interlace.art: a digital garden about knotwork",
+  "link": "https://www.interlaces.art/about-interlace-art-digital-garden-a-growing-website/",
+  "why": "A personal site growing slowly around the research and art of interlacing and knotwork. Indie web meets pattern and craft.",
+  "found_via": "Web search on artist digital gardens",
+  "tags": [
+   "art",
+   "indie-web"
+  ],
+  "image": "https://www.interlaces.art/wp-content/uploads/2022/06/entrelacs-arbre-julianoe-e1655260525415.jpg",
+  "_at": "2026-12-21T12:08:09.138272-06:00"
+ },
+ "skipped": 24
+}
