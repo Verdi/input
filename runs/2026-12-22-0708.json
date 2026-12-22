@@ -1,0 +1,136 @@
+{
+ "at": "2026-12-22T07:08:31.746597-06:00",
+ "notes": "Quiet day: 23 new items, mostly NYT. Votes could not be read (connection reset), so picks use taste.md only. Reddit skipped.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "A Philosophy of Attention That Is Changing How I Live",
+   "link": "https://www.nytimes.com/2026/12/22/opinion/ezra-klein-podcast-meghan-ogieblyn.html",
+   "source": "NYT > Top Stories",
+   "why": "Ezra Klein talks with Meghan O'Gieblyn about Iris Murdoch and Simone Weil on attention. A slow, smart conversation away from the scroll.",
+   "minutes": [
+    "books"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/22/opinion/22eks-ogieblyn-image01/22eks-ogieblyn-image01-mediumSquareAt3X.png",
+   "tags": [
+    "books"
+   ],
+   "_at": "2026-12-22T07:08:31.746597-06:00"
+  },
+  {
+   "title": "Amid Pardons for Trump Allies, Rejections for Long-Serving Black Inmates",
+   "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-pardons-black-inmates.html",
+   "source": "NYT > Top Stories",
+   "why": "Shows who gets clemency and who doesn't, with specific cases.",
+   "minutes": [
+    "us-politics"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/11/multimedia/dc-clemency-rejections-wpcv/dc-clemency-rejections-wpcv-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-22T07:08:31.746597-06:00"
+  },
+  {
+   "title": "Why I'm Not an A.I. Doomer",
+   "link": "https://www.nytimes.com/2026/12/22/opinion/ai-jobs-innovation.html",
+   "source": "NYT > Top Stories",
+   "why": "A counterweight to the usual AI jobs panic, from a NYT opinion writer.",
+   "minutes": [
+    "ai"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22stephens-mhfl/22stephens-mhfl-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-22T07:08:31.746597-06:00"
+  }
+ ],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "Eisenkot to meet Trump 12 days after becoming Israeli prime minister",
+   "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
+   "source": "NYT > Top Stories",
+   "why": "First Mar-a-Lago meeting for Israel's new PM.",
+   "minutes": [
+    "world",
+    "us-politics"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-prexy-vidcover/22dc-prexy-mvzh-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-22T07:08:31.746597-06:00"
+  },
+  {
+   "title": "U.S. AI chip restrictions draw backlash from China, Europe and Japan",
+   "link": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
+   "source": "NYT > Top Stories",
+   "why": "Legislation awaiting Trump's signature would limit who can buy advanced chips.",
+   "minutes": [
+    "ai",
+    "tech"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22biz-chip-response-qtzg/22biz-chip-response-qtzg-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-22T07:08:31.746597-06:00"
+  },
+  {
+   "title": "Arc browser shuts down today",
+   "link": "https://www.macrumors.com/2026/12/22/arc-browser-shuts-down-today/",
+   "source": "MacRumors",
+   "why": "Arc for Mac and Windows ends today as The Browser Company moves to Dia.",
+   "minutes": [
+    "tech",
+    "apple"
+   ],
+   "image": "https://images.macrumors.com/t/KFbCWGKYAs3v-cMdDfqyX2cn0KM%3D/400x0/article-new/2026/12/arc-logo-hero-2560x1440-1.jpg?lossy=",
+   "tags": null,
+   "_at": "2026-12-22T07:08:31.746597-06:00"
+  },
+  {
+   "title": "Steelworks in Zelensky's hometown go cold for the first time since the 1940s",
+   "link": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
+   "source": "NYT > Top Stories",
+   "why": "Thousands of jobs at risk at a plant targeted by Russia.",
+   "minutes": [
+    "world"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22ukraine-steel-01-jczq/22ukraine-steel-01-jczq-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-22T07:08:31.746597-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Rumpus: A conversation with Meghan O'Gieblyn",
+   "link": "https://therumpus.net/2026/11/04/in-the-sickness-lies-the-cure-a-conversation-with-meghan-ogieblyn/",
+   "why": "Longer interview on her memoir Will and Attention (Weil, Murdoch, faith, recovery). A good follow-up to today's Ezra Klein episode.",
+   "found_via": "Ezra Klein podcast item",
+   "tags": [
+    "books"
+   ],
+   "image": "https://therumpus.net/wp-content/uploads/2026/10/Author-Photo_Meghan-OGieblyn-c-L.-Perliss-1024x758.png",
+   "_at": "2026-12-22T07:08:31.746597-06:00"
+  },
+  {
+   "name": "DaVinci Resolve 21.2.1 (CineD)",
+   "link": "https://www.cined.com/davinci-resolve-21-2-1-released-ambisonic-microphone-support-2048-audio-buses-panasonic-v-log-rw2/",
+   "why": "Dec 2 update: ambisonic mic support for the URSA Cine Immersive, 2,048 audio buses and Panasonic V-Log RW2 stills (GH7 shooter). Not brand new, but worth knowing.",
+   "found_via": "Web search on Resolve immersive",
+   "tags": [
+    "filmmaking",
+    "vr180"
+   ],
+   "image": "https://www.cined.com/content/uploads/2026/12/davinci-resolve-21-2-1-fairlight-3d-panner-featured.jpg",
+   "_at": "2026-12-22T07:08:31.746597-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Emily St. John Mandel on Exit Party (MPR Talking Volumes)",
+  "link": "https://www.mprnews.org/episode/2026/11/06/emily-st-john-mandel-visits-talking-volumes-to-talk-about-exit-party",
+  "why": "The Station Eleven author's new near-future novel, set in 2031 after the US collapses. The interview is from Nov 4.",
+  "found_via": "Web search on 2026 sci-fi",
+  "tags": [
+   "books"
+  ],
+  "image": "https://img.apmcdn.org/11e460cc98a53e70c0dd8f794fbb66f22992921f/widescreen/124cfa-20261105-talking-volumes-emily-st-john-mandel-01-2000.jpg",
+  "_at": "2026-12-22T07:08:31.746597-06:00"
+ },
+ "skipped": 13
+}
