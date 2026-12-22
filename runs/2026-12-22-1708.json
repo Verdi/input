@@ -1,0 +1,188 @@
+{
+ "at": "2026-12-22T17:08:09.657881-06:00",
+ "notes": "Quiet run, 5 hours after the last one. Reddit skipped. Vote sync failed once, then worked (0 new).",
+ "must_see": [],
+ "read": [
+  {
+   "title": "The Hotel of Babel",
+   "link": "https://kentaosborn.com/hotel-of-babel/",
+   "source": "Waxy.org",
+   "why": "A Borges-style website: 10^252 generated, furnished rooms you can look up by address or share by code. Pure indie-web play.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "indie-web",
+    "art"
+   ],
+   "_at": "2026-12-22T17:08:09.657881-06:00"
+  },
+  {
+   "title": "Techno Firma: an AI work that reimagines Koyaanisqatsi",
+   "link": "https://kottke.org/26/12/0050207-techno-firma",
+   "source": "kottke.org",
+   "why": "Godfrey Reggio himself co-made this three-screen piece at PAMM Miami, using a model trained on his own films.",
+   "minutes": null,
+   "image": "https://kottke.org/images/unfurls/thumb-new-1797958301-21ac8bf6.jpg",
+   "tags": [
+    "art",
+    "film-tv",
+    "ai"
+   ],
+   "_at": "2026-12-22T17:08:09.657881-06:00"
+  },
+  {
+   "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+   "link": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+   "source": "NYT",
+   "why": "Nvidia chips found in drones used against U.S. troops, on the day Congress approved new chip export controls.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/23/multimedia/IRAN-CHIPS-1-ljwq/IRAN-CHIPS-1-ljwq-mediumSquareAt3X.jpg",
+   "tags": [
+    "tech",
+    "world",
+    "us-politics"
+   ],
+   "_at": "2026-12-22T17:08:09.657881-06:00"
+  },
+  {
+   "title": "Roxane Gay Defends The Rumpus Against Accusations of A.I.",
+   "link": "https://www.nytimes.com/2026/12/22/books/roxane-gay-the-rumpus-ai.html",
+   "source": "NYT",
+   "why": "The newest fight over AI tools in the literary world, with a well-known writer in the middle.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22TBR-ai-rumpus-zwqh/22TBR-ai-rumpus-zwqh-mediumSquareAt3X.jpg",
+   "tags": [
+    "books",
+    "ai"
+   ],
+   "_at": "2026-12-22T17:08:09.657881-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "2.5D Graphics in DaVinci Resolve Fusion: Intro to 3D Masterclass",
+   "link": "https://www.youtube.com/watch?v=DucJrL-G5aE",
+   "source": "Team 2 Films",
+   "why": "A hands-on Fusion 3D lesson. Practical Resolve craft, not gear.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "filmmaking"
+   ],
+   "_at": "2026-12-22T17:08:09.657881-06:00"
+  },
+  {
+   "title": "The Debut | Official Clip",
+   "link": "https://www.youtube.com/watch?v=SuV31Zn2XbE",
+   "source": "A24",
+   "why": "A24 clip from Jesse Eisenberg's new film with Julianne Moore.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "film-tv"
+   ],
+   "_at": "2026-12-22T17:08:09.657881-06:00"
+  },
+  {
+   "title": "NASA: Best of 2026",
+   "link": "https://www.youtube.com/watch?v=blvm-NcYuoA",
+   "source": "NASA",
+   "why": "NASA's own look back at the year in space.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "science"
+   ],
+   "_at": "2026-12-22T17:08:09.657881-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Many American Jews hope to see their values reflected in Israel's new government",
+   "link": "https://www.nytimes.com/2026/12/22/us/american-jews-israel-government-eisenkot.html",
+   "source": "NYT",
+   "why": "New PM Eisenkot meets Trump at Mar-a-Lago today.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22nat-liberal-jews-kvhf/22nat-liberal-jews-kvhf-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-22T17:08:09.657881-06:00"
+  },
+  {
+   "title": "Netanyahu pushes to topple Israel's new government from the American airwaves",
+   "link": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+   "source": "NYT",
+   "why": "",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-israel-netanyahu-01-ftqp/22int-israel-netanyahu-01-ftqp-mediumSquareAt3X.jpg",
+   "tags": [
+    "world"
+   ],
+   "_at": "2026-12-22T17:08:09.657881-06:00"
+  },
+  {
+   "title": "Drones appear to have ignited Serbian arms plant on Russian orders",
+   "link": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
+   "source": "NYT",
+   "why": "",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-serbia-1-lwhj/21int-serbia-1-lwhj-mediumSquareAt3X.jpg",
+   "tags": [
+    "world"
+   ],
+   "_at": "2026-12-22T17:08:09.657881-06:00"
+  },
+  {
+   "title": "Corey Lewandowski under scrutiny for showing D.H.S. badge at hotel after leaving government",
+   "link": "https://www.nytimes.com/2026/12/22/us/politics/corey-lewandowski-homeland-security-video-noem.html",
+   "source": "NYT",
+   "why": "",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-corey-pwfq/22dc-corey-pwfq-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-22T17:08:09.657881-06:00"
+  },
+  {
+   "title": "Apple seeds revised first betas of iOS 27.4",
+   "link": "https://www.macrumors.com/2026/12/22/apple-revised-ios-27-4-beta/",
+   "source": "MacRumors",
+   "why": "",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/12/iOS-27.4-General-Feature.jpg",
+   "tags": [
+    "apple"
+   ],
+   "_at": "2026-12-22T17:08:09.657881-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Kelsey Lu: So Help Me God",
+   "link": "https://www.thelineofbestfit.com/albums/kelsey-lu-bravely-faces-murky-past",
+   "why": "Art-pop with baroque swells, produced by Jack Antonoff with Sampha. Near the St. Vincent / Weyes Blood end of his library. Metacritic reviews are all positive.",
+   "found_via": "Web search on 2026 art-pop albums",
+   "tags": [
+    "music"
+   ],
+   "image": "https://cdn.craft.cloud/3747bbfe-07db-499d-aa3d-b239ba21c062/assets/albums/Kelsey-Lu-So-Help-Me-God-cover.jpg?fit=cover&format=webp&quality=100&width=1200&s=_8lu2gujw_9fqGqvbX2JYiaHIM8BGZEMN9lwzcjMA0A",
+   "_at": "2026-12-22T17:08:09.657881-06:00"
+  },
+  {
+   "name": "Liz Lawrence: Vespers",
+   "link": "https://faroutmagazine.co.uk/liz-lawrence-vespers-album-review/",
+   "why": "She is in his current top plays. Her new album is a grief record written after her sister's death. Far Out gives it 4.5/5.",
+   "found_via": "Web search on 2026 women-led indie albums",
+   "tags": [
+    "music"
+   ],
+   "image": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/06/Liz-Lawrence-\u2018Vespers-2026-Far-Out-Magazine.jpg",
+   "_at": "2026-12-22T17:08:09.657881-06:00"
+  }
+ ],
+ "wildcard": {},
+ "skipped": 14
+}
