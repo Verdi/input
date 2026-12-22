@@ -1,0 +1,174 @@
+{
+ "at": "2026-12-22T12:18:13.842786-06:00",
+ "notes": "Quiet Monday before Christmas. Reddit skipped. Votes/saves sync failed (connection reset), so picks use older votes.",
+ "must_see": [
+  {
+   "title": "A Closer Look Back: Stephen Miller's Rise From Trump's Creepiest Aide to Chief of Staff",
+   "link": "https://www.youtube.com/watch?v=8kOTZIv14OI",
+   "source": "Late Night with Seth Meyers",
+   "why": "A Closer Look highlight reel tracing Stephen Miller's climb to chief of staff.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "comedy",
+    "us-politics"
+   ],
+   "_at": "2026-12-22T12:18:13.842786-06:00"
+  },
+  {
+   "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
+   "link": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html",
+   "source": "NYT",
+   "why": "The Pentagon is moving forces to Guant\u00e1namo and stepping up surveillance. Big foreign-policy story.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-military-cuba-top-hwkm/22dc-military-cuba-top-hwkm-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "world"
+   ],
+   "_at": "2026-12-22T12:18:13.842786-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "Things 3 Adds MCP Support on iPhone, iPad, and Mac",
+   "link": "https://www.macrumors.com/2026/12/22/things-3-adds-mcp-support-on-iphone-ipad-and-mac/",
+   "source": "MacRumors",
+   "why": "A favorite Mac task app now talks to Claude and ChatGPT. The Things blog post explains the local and cloud servers and that AI access is off by default.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/12/things-3-mcp.jpg",
+   "tags": [
+    "apple",
+    "ai"
+   ],
+   "_at": "2026-12-22T12:18:13.842786-06:00"
+  },
+  {
+   "title": "DJ Shadow Performs Entroducing\u2026 With the BBC Symphony Orchestra",
+   "link": "https://kottke.org/26/12/dj-shadow-performs-entroducing-with-the-bbc-symphony-orchestra",
+   "source": "kottke.org",
+   "why": "The 30th-anniversary show of a landmark sample-based album, played by a full orchestra. The post links the clips.",
+   "minutes": null,
+   "image": "https://i.ytimg.com/vi/uiX14l6gi6U/maxresdefault.jpg",
+   "tags": [
+    "music"
+   ],
+   "_at": "2026-12-22T12:18:13.842786-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "Brancusi: The Sculptor Who Filmed His Own Studio",
+   "link": "https://www.youtube.com/watch?v=YRJsBWPWTwI",
+   "source": "The Museum of Modern Art",
+   "why": "A short look at how a sculptor used film to show his studio, from MoMA.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "art",
+    "filmmaking"
+   ],
+   "_at": "2026-12-22T12:18:13.842786-06:00"
+  },
+  {
+   "title": "Artist Tracey Emin: \"Don't ever make a painting or art to sell.\"",
+   "link": "https://www.youtube.com/watch?v=eGwdF94Hf4I",
+   "source": "Louisiana Channel",
+   "why": "Advice from a famous, established artist, which fits your rule on creativity advice.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "art"
+   ],
+   "_at": "2026-12-22T12:18:13.842786-06:00"
+  },
+  {
+   "title": "SaaS Isn't Dead: Claude Code And Codex Still Left $10 Billion A Year For Everybody Else",
+   "link": "https://www.youtube.com/watch?v=70YpX7Tc2Hk",
+   "source": "Nate B Jones",
+   "why": "Strategy take on where software companies still earn money after AI coding tools.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "ai",
+    "tech"
+   ],
+   "_at": "2026-12-22T12:18:13.842786-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Trump says the administration agreed to sell the Red Cross HQ to his library for $25 million",
+   "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html",
+   "source": "NYT",
+   "why": "He wants to make the building part of the White House complex.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-redcross-folo-wvkq/22dc-redcross-folo-wvkq-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-22T12:18:13.842786-06:00"
+  },
+  {
+   "title": "Hegseth summoned to testify before a Senate panel in January",
+   "link": "https://www.nytimes.com/2026/12/22/us/politics/hegseth-senate-hearing-iran.html",
+   "source": "NYT",
+   "why": "Sen. Jack Reed, the incoming Armed Services chairman, has called the hearing.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-hegseth-testify-cklw/22dc-hegseth-testify-cklw-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-22T12:18:13.842786-06:00"
+  },
+  {
+   "title": "Apple appears to have ended iOS 26 security updates for iPhones",
+   "link": "https://www.macrumors.com/2026/12/22/apple-appears-to-have-ended-ios-26-updates/",
+   "source": "MacRumors",
+   "why": "iOS 27 is now needed for security fixes.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2025/06/iOS-26-Feature.jpg",
+   "tags": [
+    "apple"
+   ],
+   "_at": "2026-12-22T12:18:13.842786-06:00"
+  },
+  {
+   "title": "FTC sues Roblox over child safety claims",
+   "link": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+   "source": "The Verge",
+   "why": "Big tech and policy story. Headline only because of the Verge paywall.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24369733/STK146_Roblox.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "tech",
+    "news"
+   ],
+   "_at": "2026-12-22T12:18:13.842786-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "io9: 39 authors pick their favorite SF, fantasy and horror books of 2026",
+   "link": "https://gizmodo.com/39-sci-fi-fantasy-and-horror-authors-pick-their-favorite-sci-fi-fantasy-and-horror-books-of-2026-2000852016",
+   "why": "Working writers name their favorites, such as Mi\u00e9ville's The Rouse and Martha Wells' Platform Decay. Good for finding a new read.",
+   "found_via": "Web search on 2026 sci-fi lists",
+   "tags": [
+    "books"
+   ],
+   "_at": "2026-12-22T12:18:13.842786-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Weyes Blood at Big Ears 2027",
+  "link": "https://thefader.com/2026/09/14/big-ears-2027-lineup-weyes-blood-thundercat-oneohtrix-point-never-and-more",
+  "why": "One of your most-played artists, on a lineup with Oneohtrix Point Never and Jeff Tweedy. A look at what is coming from the art-pop world.",
+  "found_via": "Web search on new albums from your core artists",
+  "tags": [
+   "music"
+  ],
+  "image": "https://thefader-res.cloudinary.com/private_images/c_limit,w_1024/c_crop,h_712,w_1200,x_0,y_88,f_auto,q_auto:eco/unnamed_6_dzvjmb/unnamed_6_dzvjmb.jpg",
+  "_at": "2026-12-22T12:18:13.842786-06:00"
+ },
+ "skipped": 25
+}
