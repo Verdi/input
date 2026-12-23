@@ -1,0 +1,112 @@
+{
+ "at": "2026-12-22T21:08:28.402905-06:00",
+ "notes": "Quiet holiday-week night. Reddit skipped. Votes could not be read this run.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "Clint Eastwood, Hollywood\u2019s Tough Guy Titan and Oscar-Winning Director, Dies at 96",
+   "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+   "source": "NYT",
+   "why": "The NYT obituary for a giant of American film, as both star and director (Unforgiven). Reported by the NYT feed tonight.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22eastwood-top-alt-vlth/22eastwood-top-alt-vlth-mediumSquareAt3X.jpg",
+   "tags": [
+    "film-tv",
+    "news"
+   ],
+   "_at": "2026-12-22T21:08:28.402905-06:00"
+  },
+  {
+   "title": "William Kennedy, Novelist Best Known for \u2018Ironweed,\u2019 Dies at 98",
+   "link": "https://www.nytimes.com/2026/12/22/books/william-kennedy-dead.html",
+   "source": "NYT",
+   "why": "A Pulitzer-winning novelist who put Albany on the literary map.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2023/07/11/multimedia/00Kennedy_William1-czqk/00Kennedy_William1-czqk-mediumSquareAt3X.jpg",
+   "tags": [
+    "books"
+   ],
+   "_at": "2026-12-22T21:08:28.402905-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "What a new bill to restrict AI chip exports means for the U.S. and China",
+   "link": "https://www.youtube.com/watch?v=QReUwi3aFsA",
+   "source": "PBS NewsHour",
+   "why": "Congress passed sweeping AI chip export limits; this explains what changes for Nvidia and China.",
+   "minutes": null,
+   "image": "https://i2.ytimg.com/vi/QReUwi3aFsA/hqdefault.jpg",
+   "tags": [
+    "ai",
+    "tech",
+    "us-politics"
+   ],
+   "_at": "2026-12-22T21:08:28.402905-06:00"
+  },
+  {
+   "title": "Trump's plan to sell Red Cross HQ to his library foundation draws scrutiny",
+   "link": "https://www.youtube.com/watch?v=Oj3cbaMUh-c",
+   "source": "PBS NewsHour",
+   "why": "A $25M sale of a $111M building, from the reporter who broke it at the Post.",
+   "minutes": null,
+   "image": "https://i4.ytimg.com/vi/Oj3cbaMUh-c/hqdefault.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-22T21:08:28.402905-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Israel's new PM Eisenkot meets Trump for the first time",
+   "link": "https://www.youtube.com/watch?v=2jpV5O8iqQg",
+   "source": "PBS NewsHour",
+   "why": "First talks with Iran, Gaza and aid on the table.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "world"
+   ],
+   "_at": "2026-12-22T21:08:28.402905-06:00"
+  },
+  {
+   "title": "Trump chooses Jarrod Agen as White House communications director",
+   "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-jarrod-agen-white-house-communications-director.html",
+   "source": "NYT",
+   "why": "After a string of departures, including two press secretaries.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-wh-comms-kvmw/22dc-wh-comms-kvmw-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-22T21:08:28.402905-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Bisha Underground (People & Blogs interview)",
+   "link": "https://buttondown.com/zacharykai/archive/people-blogs-bisha/",
+   "why": "An interview with the maker of a zero-framework, ad-free Neocities site, about why a hand-built personal site beats a platform.",
+   "found_via": "Web search on indie web",
+   "tags": [
+    "indie-web"
+   ],
+   "image": "https://assets.buttondown.email/images/ad032b96-e6d6-4a09-b030-a3f6902234f1.png",
+   "_at": "2026-12-22T21:08:28.402905-06:00"
+  },
+  {
+   "name": "Cate Le Bon on Michelangelo Dying (The Needle Drop interview)",
+   "link": "https://theneedledrop.com/interviews/interview-cate-le-bon-michelangelo-dying/",
+   "why": "Cate Le Bon talks about heartbreak, grief and her collaborators on her latest album. She is on your most-played list. Interview is from last fall.",
+   "found_via": "Web search on favorite artists",
+   "tags": [
+    "music"
+   ],
+   "image": "https://theneedledrop.com/content/images/2025/09/-Hi-Res-Image--Cate-Le-Bon-by-H.-Hawking.jpeg",
+   "_at": "2026-12-22T21:08:28.402905-06:00"
+  }
+ ],
+ "wildcard": {},
+ "skipped": 6
+}
