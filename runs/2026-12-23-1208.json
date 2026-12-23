@@ -1,0 +1,171 @@
+{
+ "at": "2026-12-23T12:08:24.976796-06:00",
+ "notes": "Quiet pre-Christmas run. Mostly news; no Closer Look today. Reddit skipped.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "I Saw the Financial Crisis Coming. Here's What I Make of This Moment.",
+   "link": "https://www.nytimes.com/2026/12/23/opinion/ai-safety-financial-crisis.html",
+   "source": "NYT",
+   "why": "Uses the 2008 crash to argue what AI risk looks like when everyone is too excited to stop.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/26/opinion/23bookstaber/23bookstaber-mediumSquareAt3X.jpg",
+   "tags": [
+    "ai",
+    "news"
+   ],
+   "_at": "2026-12-23T12:08:24.976796-06:00"
+  },
+  {
+   "title": "Here's How the United States Is Ruling Venezuela",
+   "link": "https://www.nytimes.com/article/venezuela-government-us-trump.html",
+   "source": "NYT",
+   "why": "A year after the raid, an explainer on who actually runs the country now.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-Venezuela-WTK-ljbg/11int-Venezuela-WTK-ljbg-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "us-politics"
+   ],
+   "_at": "2026-12-23T12:08:24.976796-06:00"
+  },
+  {
+   "title": "26 Lists That Explain 2026",
+   "link": "https://kottke.org/26/12/0050214-26-lists-that-explain-202",
+   "source": "kottke.org",
+   "why": "A year-end roundup of lists by writers like Tressie McMillan Cottom and Astra Taylor. Good holiday reading.",
+   "minutes": null,
+   "image": "https://kottke.org/images/unfurls/thumb-50214-d24c3edf.jpg",
+   "tags": [
+    "indie-web",
+    "news"
+   ],
+   "_at": "2026-12-23T12:08:24.976796-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "Anything But Ghosts - Official Trailer",
+   "link": "https://www.youtube.com/watch?v=Uv58N1aYyJY",
+   "source": "that's a bad idea",
+   "why": "New horror film from Curry Barker, out in the spring. A trailer for a filmmaker people are watching.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "film-tv"
+   ],
+   "_at": "2026-12-23T12:08:24.976796-06:00"
+  },
+  {
+   "title": "3 AI Skills For 2027 That Can Give You An Edge Over Someone Using The Same Model",
+   "link": "https://www.youtube.com/watch?v=we5kyHc751I",
+   "source": "Nate B Jones",
+   "why": "Nate's year-end take on which AI skills still matter once everyone has the same model.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "ai"
+   ],
+   "_at": "2026-12-23T12:08:24.976796-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Trump will sign the sweeping farm bill, with SNAP cuts delayed",
+   "link": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html",
+   "source": "NYT",
+   "why": "Food stamp cuts are pushed back to get it passed.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23dc-farm-bill-photo-pgvh/23dc-farm-bill-photo-pgvh-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-23T12:08:24.976796-06:00"
+  },
+  {
+   "title": "How the U.S. blockade has crushed Iran's oil exports",
+   "link": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html",
+   "source": "NYT",
+   "why": "Almost all of Iran's crude sales have stopped.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-iran-oil-03-zcpq/00biz-iran-oil-03-zcpq-mediumSquareAt3X.jpg",
+   "tags": [
+    "world"
+   ],
+   "_at": "2026-12-23T12:08:24.976796-06:00"
+  },
+  {
+   "title": "The Senate confirmed a slew of Trump nominees. They may be his last.",
+   "link": "https://www.nytimes.com/2026/12/23/us/politics/senate-trump-executive-judicial-nominees.html",
+   "source": "NYT",
+   "why": "Democrats take power on Jan. 3.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23DC-CONFIRM-jqcf/23DC-CONFIRM-jqcf-mediumSquareAt3X-v2.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-23T12:08:24.976796-06:00"
+  },
+  {
+   "title": "Emirati-backed firm pulls its Trump crypto investment amid prospect of probes",
+   "link": "https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html",
+   "source": "NYT",
+   "why": "Sheikh Tahnoon divested from World Liberty Financial.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23biz-uae-trump-gkbc/23biz-uae-trump-gkbc-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-23T12:08:24.976796-06:00"
+  },
+  {
+   "title": "AirPods with cameras could be Apple's 'flagship AI device'",
+   "link": "https://www.macrumors.com/2026/12/23/airpods-with-cameras-could-be-flagship-ai-device/",
+   "source": "MacRumors",
+   "why": "Gurman says Apple is betting on camera AirPods.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2019/10/airpods-pro-3-hearing-health.jpg",
+   "tags": [
+    "apple",
+    "ai"
+   ],
+   "_at": "2026-12-23T12:08:24.976796-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Precious Okoyomon's Creative Destruction (Art21)",
+   "link": "https://art21.org/2026/07/14/precious-okoyomons-creative-destruction-new-art21-film-to-premiere-july-22-2026/",
+   "why": "Short Art21 film on an artist who builds immersive botanical installations and stuffed-bear sculptures. It's free on Art21 and YouTube.",
+   "found_via": "Web search on Art21 films",
+   "tags": [
+    "art"
+   ],
+   "image": "https://art21.org/wp-content/uploads/2026/07/127_PreciousOkoyomonsCreativeDestruction_Textless_FinalH264.00_03_33_17-1400x788.jpeg",
+   "_at": "2026-12-23T12:08:24.976796-06:00"
+  },
+  {
+   "name": "Kirkus: Best Science Fiction and Fantasy of 2026",
+   "link": "https://www.kirkusreviews.com/book-lists/best-science-fiction-and-fantasy-2026/",
+   "why": "Year-end list with a new James S.A. Corey novel and hard SF like Cameron Reed's What We Are Seeking. Pick your holiday reading.",
+   "found_via": "Web search on 2026 sci-fi lists",
+   "tags": [
+    "books"
+   ],
+   "image": "https://d1fd687oe6a92y.cloudfront.net/img/user-media/titles/title/cover/f9177c7c7e564dd0aa2a8f0ed8e31164/ae628c50968b4fd9880b1c424c280c3b.jpg.200x0_q85_autocrop.webp",
+   "_at": "2026-12-23T12:08:24.976796-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Fallingfruit.org: a map of foraging spots",
+  "link": "https://fallingfruit.org",
+  "why": "A community map of free fruit and edible plants in cities. It's a small, handmade, useful corner of the web.",
+  "found_via": "Weird web guide on PI.FYI",
+  "tags": [
+   "indie-web",
+   "science"
+  ],
+  "_at": "2026-12-23T12:08:24.976796-06:00"
+ },
+ "skipped": 20
+}
