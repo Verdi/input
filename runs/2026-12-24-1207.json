@@ -1,0 +1,113 @@
+{
+ "at": "2026-12-24T12:07:46.324941-06:00",
+ "notes": "Quiet Christmas Eve run. Reddit skipped.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "A trio of NYT reporters investigated \u201cde-extinction\u201d",
+   "link": "https://kottke.org/26/12/0050216-a-trio-of-nyt-reporters-i",
+   "source": "kottke.org",
+   "why": "NYT found Colossal misled the public about its dire wolves, a good skeptical look at a hyped science story.",
+   "minutes": null,
+   "image": "https://kottke.org/images/unfurls/thumb-50216-8e2e502b.jpg",
+   "tags": [
+    "science",
+    "news"
+   ],
+   "_at": "2026-12-24T12:07:46.324941-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "How Siri Hustvedt wrote her way back to Paul Auster",
+   "link": "https://www.youtube.com/watch?v=ZtsgAwEH2Rw",
+   "source": "Louisiana Channel",
+   "why": "A Louisiana Channel author conversation, the kind you liked with Kitamura; here about grief and writing.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "books",
+    "art"
+   ],
+   "_at": "2026-12-24T12:07:46.324941-06:00"
+  },
+  {
+   "title": "How Do You Film a Flying House? Inside Michelle Khare\u2019s \u2018Up\u2019 House",
+   "link": "https://www.youtube.com/watch?v=3h9SWDpOs5s",
+   "source": "CineD",
+   "why": "Practical filmmaking craft: how a real house was filmed flying.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "filmmaking"
+   ],
+   "_at": "2026-12-24T12:07:46.324941-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Pentagon Seeks Bigger Role for Industry in Military Cyber Operations",
+   "link": "https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html",
+   "source": "NYT",
+   "why": "Pentagon wants private industry in offensive cyber work.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24dc-cyber01-photo-jtvp/24dc-cyber01-photo-jtvp-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-24T12:07:46.324941-06:00"
+  },
+  {
+   "title": "In Today\u2019s Wars, Prohibition on Striking Civilian Targets Is Eroding",
+   "link": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
+   "source": "NYT",
+   "why": "Rules on hitting civilian \u201cdual-use\u201d targets are weakening.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/06/multimedia/00IRAN-DUALUSETARGETS-01-wgzj/00IRAN-DUALUSETARGETS-01-wgzj-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-24T12:07:46.324941-06:00"
+  },
+  {
+   "title": "WhatsApp Rolls Out Quantum-Resistant Encryption",
+   "link": "https://www.macrumors.com/2026/12/24/whatsapp-rolls-out-quantum-resistant-encryption/",
+   "source": "MacRumors",
+   "why": "Big messaging app moves to post-quantum encryption.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/05/Whatsapp-Feature.jpg",
+   "tags": [
+    "tech"
+   ],
+   "_at": "2026-12-24T12:07:46.324941-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Goodreads: 82 most anticipated books of 2027",
+   "link": "https://www.goodreads.com/blog/show/3169-the-82-most-anticipated-books-of-2027",
+   "why": "Includes Chuck Palahniuk's sci-fi debut Galleria and Edward Ashton's Mickey Prime.",
+   "found_via": "Web search on 2027 sci-fi",
+   "tags": [
+    "books"
+   ],
+   "image": "https://images.gr-assets.com/blogs/1795526594p8/3169.jpg",
+   "_at": "2026-12-24T12:07:46.324941-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "ByteDance Seedance Space: AI-generated VR180",
+  "link": "https://news.zeusxr.com/the-future-of-vr-filmmaking-bytedance-unveils-seedance-space-for-ai-generated-18",
+  "why": "An AI model that generates stereoscopic 180\u00b0 video. It could change VR180 filmmaking, or flood it. The claims come from ByteDance.",
+  "found_via": "ZeusXR news",
+  "tags": [
+   "vr180",
+   "ai"
+  ],
+  "image": "https://media.zeusxr.com/news/covers/1bb0a5b9-3760-413f-ab38-04af6ad39e60.jpg",
+  "_at": "2026-12-24T12:07:46.324941-06:00"
+ },
+ "skipped": 6
+}
