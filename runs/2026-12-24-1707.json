@@ -1,0 +1,120 @@
+{
+ "at": "2026-12-24T17:07:44.753855-06:00",
+ "notes": "Quiet Christmas Eve. Reddit skipped. Daring Fireball feed had a parse error.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "A Rare 'Moby-Dick' Emerges Nearly a Century After a Library Heist",
+   "link": "https://www.nytimes.com/2026/12/24/arts/moby-dick-first-edition-new-york-public-library-heist.html",
+   "source": "NYT",
+   "why": "A stolen first edition resurfaces after almost 100 years: a real book mystery with a happy ending.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/22/multimedia/00cul-moby-dick-01-zhmc/00cul-moby-dick-01-zhmc-mediumSquareAt3X.jpg",
+   "tags": [
+    "books"
+   ],
+   "_at": "2026-12-24T17:07:44.753855-06:00"
+  },
+  {
+   "title": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities",
+   "link": "https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html",
+   "source": "NYT",
+   "why": "Analysis of the pattern behind the Somali deportation push, which a judge paused yesterday.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/01/11/multimedia/24dc-immig/11nat-immig-somalis-window-kvcw-mediumSquareAt3X-v2.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-24T17:07:44.753855-06:00"
+  }
+ ],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "Trump says he plans to sign AI chip exports control bill",
+   "link": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
+   "source": "NYT",
+   "why": "Big AI and chip policy move.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24dc-chips-kmgv/24dc-chips-kmgv-mediumSquareAt3X.jpg",
+   "tags": [
+    "ai",
+    "us-politics"
+   ],
+   "_at": "2026-12-24T17:07:44.753855-06:00"
+  },
+  {
+   "title": "Judge orders ICE to stop hiding detainees' locations",
+   "link": "https://www.nytimes.com/2026/12/24/us/ice-detainees-locations-trump.html",
+   "source": "NYT",
+   "why": "Court ruling on immigration detention.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24dc-detainee-locator-fpvq/24dc-detainee-locator-fpvq-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-24T17:07:44.753855-06:00"
+  },
+  {
+   "title": "Christmas truce in Ukraine mostly holds, so far",
+   "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+   "source": "NYT",
+   "why": "The ceasefire is holding for now.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/24/world/24int-ukraine-front-vid-cover/24int-ukraine-front-vid-cover-mediumSquareAt3X.jpg",
+   "tags": [
+    "world"
+   ],
+   "_at": "2026-12-24T17:07:44.753855-06:00"
+  },
+  {
+   "title": "Apple TV quietly cancels 8 shows, including Sugar and Dark Matter",
+   "link": "https://www.macrumors.com/2026/12/24/apple-tv-cancels-8-shows/",
+   "source": "MacRumors",
+   "why": "Dark Matter is sci-fi. Some of the shows end on cliffhangers.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/12/apple-tv-sugar.jpg",
+   "tags": [
+    "film-tv",
+    "apple"
+   ],
+   "_at": "2026-12-24T17:07:44.753855-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Space Afrika: Quiet Storm (The Skinny review)",
+   "link": "https://www.theskinny.co.uk/music/reviews/albums/space-afrika-quiet-storm",
+   "why": "Hushed experimental dubscapes made from field recordings, spoken word and guest vocalists. It sits near Eno-style ambient and 4AD moods, and it is a September 2026 album.",
+   "found_via": "Web search on ambient albums",
+   "tags": [
+    "music"
+   ],
+   "image": "https://images.theskinny.co.uk/assets/production/000/153/418/153418_widescreen.jpg",
+   "_at": "2026-12-24T17:07:44.753855-06:00"
+  },
+  {
+   "name": "Ed Simon: In praise of writing about food and hunger (Lit Hub)",
+   "link": "https://lithub.com/all-our-feasts-in-praise-of-writing-about-food-and-hunger",
+   "why": "A full essay on why writing about eating carries something human that AI prose lacks. It suits a holiday-meal day.",
+   "found_via": "kottke.org outbound link",
+   "tags": [
+    "books"
+   ],
+   "image": "https://s26162.pcdn.co/wp-content/uploads/2026/12/restaurant-dish-meal-food-produce-breakfast-83837-pxhere.com-1.jpg",
+   "_at": "2026-12-24T17:07:44.753855-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "The Planetary Society: The Year in Pictures 2026",
+  "link": "https://www.planetary.org/articles/the-year-in-pictures-2026",
+  "why": "A year of space photography: Artemis II, Perseverance's Mars marathon, and Webb's Carina and Lion nebulae.",
+  "found_via": "Web search on 2026 space images",
+  "tags": [
+   "science"
+  ],
+  "image": "https://planetary.s3.amazonaws.com/web/assets/pictures/_1200x630_crop_center-center_82_none/treasure-chest-from-jwst.jpg?mtime=1786119722",
+  "_at": "2026-12-24T17:07:44.753855-06:00"
+ },
+ "skipped": 10
+}
