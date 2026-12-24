@@ -1,0 +1,191 @@
+{
+ "at": "2026-12-24T07:08:22.600577-06:00",
+ "notes": "Quiet Christmas Eve run, 0 feed errors. Reddit skipped. NYT pages could not be opened here, so NYT picks rest on the feed text.",
+ "must_see": [
+  {
+   "title": "PBS News Hour full episode, Dec. 23, 2026",
+   "link": "https://www.youtube.com/watch?v=NUzvdIJYpX8",
+   "source": "PBS NewsHour",
+   "why": "Full Dec. 23 episode: Russia's strikes on Ukraine just before a Christmas ceasefire, plus a look at the year in elections.",
+   "minutes": null,
+   "image": "https://i3.ytimg.com/vi/NUzvdIJYpX8/hqdefault.jpg",
+   "tags": [
+    "news",
+    "world"
+   ],
+   "_at": "2026-12-24T07:08:22.600577-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "To Understand A.I.\u2019s Leap Forward in 2026, Watch It Play These Games",
+   "link": "https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html",
+   "source": "NYT > Top Stories",
+   "why": "How AI test scores jumped from 0.5% to the top in a few months, shown through puzzle games. A concrete way to see the 2026 shift.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "ai",
+    "science"
+   ],
+   "_at": "2026-12-24T07:08:22.600577-06:00"
+  },
+  {
+   "title": "The Theater Was Bombed, but Ukraine\u2019s Christmas Show Will Go On",
+   "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html",
+   "source": "NYT > Top Stories",
+   "why": "A Kyiv ballet about the composer of 'Carol of the Bells' will premiere weeks after the theater was bombed. A Christmas story with weight.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24int-ukraine-christmas-ballet-promo/24int-ukraine-christmas-ballet-001-jphg-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "art",
+    "music"
+   ],
+   "_at": "2026-12-24T07:08:22.600577-06:00"
+  },
+  {
+   "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
+   "link": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+   "source": "NYT > Top Stories",
+   "why": "Deported people say the UN migration agency pressured them to go back. A story you won't get from the usual political coverage.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/14/multimedia/00int-deportations-01-pvtj/00int-deportations-01-pvtj-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "world"
+   ],
+   "_at": "2026-12-24T07:08:22.600577-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "Inside the Life of a Creative Who Downsized to a Compact Melbourne Apartment",
+   "link": "https://www.youtube.com/watch?v=n6Ygsajbwis",
+   "source": "NEVER TOO SMALL",
+   "why": "A Never Too Small tour of a creative's compact Melbourne apartment.",
+   "minutes": null,
+   "image": "https://i3.ytimg.com/vi/n6Ygsajbwis/hqdefault.jpg",
+   "tags": [
+    "small-spaces",
+    "design"
+   ],
+   "_at": "2026-12-24T07:08:22.600577-06:00"
+  },
+  {
+   "title": "Remembering Clint Eastwood and his legacy in American cinema",
+   "link": "https://www.youtube.com/watch?v=Mgqlr6oa-sY",
+   "source": "PBS NewsHour",
+   "why": "PBS remembers Clint Eastwood the day after his death and what he meant to American cinema.",
+   "minutes": null,
+   "image": "https://i2.ytimg.com/vi/Mgqlr6oa-sY/hqdefault.jpg",
+   "tags": [
+    "film-tv",
+    "news"
+   ],
+   "_at": "2026-12-24T07:08:22.600577-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "How Super Micro, Nvidia\u2019s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+   "link": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+   "source": "NYT > Top Stories",
+   "why": "Super Micro became a back door for Chinese chip smuggling into Nvidia's customer base ($2.5B in servers).",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/23/business/00biz-supermicro-SUB/00biz-supermicro-SUB-mediumSquareAt3X.jpg",
+   "tags": [
+    "tech",
+    "ai"
+   ],
+   "_at": "2026-12-24T07:08:22.600577-06:00"
+  },
+  {
+   "title": "Dutch Court Halts Sales of Meta Ray-Ban and Oakley Glasses",
+   "link": "https://www.macrumors.com/2026/12/24/dutch-court-halts-sales-meta-ray-ban-oakley/",
+   "source": "MacRumors: Mac News and Rumors - All Stories",
+   "why": "A Dutch court ordered Meta to stop selling Ray-Ban and Oakley smart glasses in the Netherlands.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/09/ray-ban-meta-audio-glasses.jpg",
+   "tags": [
+    "tech"
+   ],
+   "_at": "2026-12-24T07:08:22.600577-06:00"
+  },
+  {
+   "title": "OpenAI to End ChatGPT and Codex Support for Intel Macs on January 15",
+   "link": "https://www.macrumors.com/2026/12/24/openai-to-end-chatgpt-and-codex-support-for-intel-macs-on-january-15/",
+   "source": "MacRumors: Mac News and Rumors - All Stories",
+   "why": "OpenAI ends ChatGPT and Codex support for Intel Macs on January 15.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/03/ChatGPT-Feature.jpg",
+   "tags": [
+    "apple",
+    "ai"
+   ],
+   "_at": "2026-12-24T07:08:22.600577-06:00"
+  },
+  {
+   "title": "OLED Displays for 11-Inch iPad Air Reportedly Enter Mass Production",
+   "link": "https://www.macrumors.com/2026/12/24/oled-displays-for-ipad-air-enter-production/",
+   "source": "MacRumors: Mac News and Rumors - All Stories",
+   "why": "BOE has started mass-producing OLED panels for the next 11-inch iPad Air.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2025/03/m3-ipad-air-blue-hue.jpeg",
+   "tags": [
+    "apple",
+    "tech"
+   ],
+   "_at": "2026-12-24T07:08:22.600577-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Brownstone Atlas",
+   "link": "https://brownstoneatlas.com",
+   "why": "Searchable, scrollable Sanborn fire-insurance maps of New York City, 1901 to 1919. A small, well-made map tool. It also sells prints, but the map is free to browse.",
+   "found_via": "kottke.org inbox links",
+   "tags": [
+    "design",
+    "art"
+   ],
+   "image": "https://brownstoneatlas.com/api/render?fmt=og&area=manhattan&lat=40.711240&lon=-74.007560&title=&zoom=4.5&orient=north_up",
+   "_at": "2026-12-24T07:08:22.600577-06:00"
+  },
+  {
+   "name": "Sacramento 1894: decoding the personals",
+   "link": "https://portal.werchota.ai/sacramento-1894",
+   "why": "A researcher reads thirteen coded newspaper personals from 1894 to 1896 as secret love notes. The page itself says the reading is a candidate and not yet checked by an expert.",
+   "found_via": "kottke.org inbox links",
+   "tags": [
+    "indie-web",
+    "art"
+   ],
+   "image": "https://portal.werchota.ai/sacramento-1894/assets/media/og.jpg",
+   "_at": "2026-12-24T07:08:22.600577-06:00"
+  },
+  {
+   "name": "L'Rain: fata morgana (TIME's best albums of 2026)",
+   "link": "https://time.com/article/2026/12/04/the-10-best-albums-of-2026/",
+   "why": "Taja Cheek's psychedelic, art-minded band, called its most engulfing record yet. Close to the Weyes Blood and Cate Le Bon end of his library. The same list has Kim Gordon's Play Me at No. 10.",
+   "found_via": "Web search on women-led art-pop 2026",
+   "tags": [
+    "music"
+   ],
+   "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt89df6129680d040a/6b11d0419a20bc7ec6904ece/BOC.Albums.2026.png?branch=production&width=1800&quality=75&auto=webp&crop=16:9",
+   "_at": "2026-12-24T07:08:22.600577-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "SPIN Now Hear This: December 2026",
+  "link": "https://www.spinmagazine.com/2026/12/now-hear-this-december-2026/",
+  "why": "A column of unknown acts. Madanes (English art pop), Little Lungs (dark sunshine pop) and Cable Street Riot (dark industrial pop, Swans-meets-Reznor) are worth a listen.",
+  "found_via": "Web search on indie art-pop",
+  "tags": [
+   "music"
+  ],
+  "image": "https://static.spinmagazine.com/files/2026/12/prod_track-files_1992775_extra_pictures_TDF.jpg",
+  "_at": "2026-12-24T07:08:22.600577-06:00"
+ },
+ "skipped": 29
+}
