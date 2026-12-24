@@ -1,0 +1,72 @@
+{
+ "at": "2026-12-23T21:08:10.421926-06:00",
+ "notes": "Quiet night. Many feeds blocked: set the cloud environment network to Full (72 of 87 feeds returned 503). Reddit skipped.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "Clint Eastwood Found Paradise in Carmel, a Town Far From Hollywood",
+   "link": "https://www.nytimes.com/2026/12/23/us/clint-eastwood-carmel-california.html",
+   "source": "NYT",
+   "why": "A film legend's other life as a small-town mayor-turned-local, a gentle holiday-week read from the paper you subscribe to.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23nat-eastwood-carmel-01-fkhc/23nat-eastwood-carmel-01-fkhc-mediumSquareAt3X.jpg",
+   "tags": [
+    "film-tv"
+   ],
+   "_at": "2026-12-23T21:08:10.421926-06:00"
+  }
+ ],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "U.S. firms seek new sources for rare earths amid trade sparring with China",
+   "link": "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html",
+   "source": "NYT",
+   "why": "Supply-chain pressure behind everything from phones to EVs.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00biz-rare-earths-01-jgbh/00biz-rare-earths-01-jgbh-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "tech"
+   ],
+   "_at": "2026-12-23T21:08:10.421926-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Kali Malone: 20 Questions on Burning Song",
+   "link": "https://www.anothermag.com/design-living/17617/20-questions-with-kali-malone-burning-song-album",
+   "why": "An interview with the composer behind a church-organ ambient record made in Bach's Leipzig church, with Stephen O'Malley and Lucy Railton. Near Eno and Cocteau Twins in mood, but much slower.",
+   "found_via": "Web search after The Conversation's best-albums list",
+   "tags": [
+    "music"
+   ],
+   "image": "https://images-prod.anothermag.com/1200/0-0-1233-822/azure/another-prod/480/0/480073.jpg",
+   "_at": "2026-12-23T21:08:10.421926-06:00"
+  },
+  {
+   "name": "The Conversation: The ten best albums of 2026, according to music experts",
+   "link": "https://theconversation.com/the-ten-best-albums-of-2026-according-to-music-experts-296618",
+   "why": "Phoebe Bridgers' Lost Weekend is number one, and the list also includes Boards of Canada, Kali Malone and Bill Orcutt, so it is wider than most year-end lists.",
+   "found_via": "Web search on 2026 art-pop albums",
+   "tags": [
+    "music"
+   ],
+   "image": "https://images.theconversation.com/files/775421/original/file-20261201-62-tgcoq7.jpg?ixlib=rb-4.1.1&rect=0%2C104%2C1670%2C835&q=45&auto=format&w=1356&h=668&fit=crop",
+   "_at": "2026-12-23T21:08:10.421926-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Paul Julian Brown's iPod",
+  "link": "https://pauljulianbrown.com/",
+  "why": "A Tiny Awards 2026 finalist: a playable click-wheel iPod in the browser, with a live colour editor. Small, handmade and a little Apple nostalgia.",
+  "found_via": "Tiny Awards 2026 shortlist",
+  "tags": [
+   "indie-web",
+   "design"
+  ],
+  "image": "https://pauljulianbrown.com/assets/ogpreview.jpg",
+  "_at": "2026-12-23T21:08:10.421926-06:00"
+ },
+ "skipped": 4
+}
