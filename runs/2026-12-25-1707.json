@@ -1,0 +1,47 @@
+{
+ "at": "2026-12-25T17:07:50.291017-06:00",
+ "notes": "Quiet Christmas night: 5 new feed items, one worth a line. Reddit skipped.",
+ "must_see": [],
+ "read": [],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
+   "link": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+   "source": "NYT",
+   "why": "The Iran war has cut Hormuz shipping so badly that Qatar now imports US gas.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-Qatar-LNG-ghfv/00biz-Qatar-LNG-ghfv-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-25T17:07:50.291017-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Dead Can Dance: 'Death Cults' (monthly 2026 singles on Bandcamp)",
+   "link": "https://post-punk.com/dead-can-dance-returns-with-death-cults-their-second-new-song-in-five-years/",
+   "why": "Dead Can Dance is putting out one new song a month this year, no album announced. This 9-minute track is the second, from April.",
+   "found_via": "Web search on Eno/Cocteau Twins/Dead Can Dance",
+   "tags": [
+    "music"
+   ],
+   "image": "https://post-punk.com/wp-content/uploads/2026/04/a1861063772_10.jpg",
+   "_at": "2026-12-25T17:07:50.291017-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Art21: Sable Elyse Smith, Turn Things Over",
+  "link": "https://art21.org/2026/08/03/sable-elyse-smith-turn-things-over-new-art21-film-to-premiere-august-5-2026/",
+  "why": "A short documentary on an artist who works in sculpture, text and video about prisons and family. It premiered in August and is free on Art21's site and YouTube.",
+  "found_via": "Web search on Art21 films",
+  "tags": [
+   "art"
+  ],
+  "image": "https://art21.org/wp-content/uploads/2026/08/SES_Turn-Things-Over-TEMP-TEXTLESS.00_08_24_17-1400x738.jpeg",
+  "_at": "2026-12-25T17:07:50.291017-06:00"
+ },
+ "skipped": 4
+}
