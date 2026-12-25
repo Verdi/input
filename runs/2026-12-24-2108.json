@@ -1,0 +1,61 @@
+{
+ "at": "2026-12-24T21:08:53.324810-06:00",
+ "notes": "Quiet Christmas Eve run. 68 of ~70 feeds returned 503 (not 403/ENOTFOUND), so only NYT came through. Reddit skipped. Most of this page is discoveries.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "Clint Eastwood Was the Original Embattled White Man",
+   "link": "https://www.nytimes.com/2026/12/24/opinion/clint-eastwood-bro-culture-white-man.html",
+   "source": "NYT > Top Stories",
+   "why": "A sharp culture-and-film take on what Eastwood's screen persona meant, written after his death. NYT opinion.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/24/opinion/24handy/24handy-mediumSquareAt3X.jpg",
+   "tags": [
+    "film-tv",
+    "us-politics"
+   ],
+   "_at": "2026-12-24T21:08:53.324810-06:00"
+  }
+ ],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "Lee Stringer, who wrote a celebrated memoir about being homeless, has died",
+   "link": "https://www.nytimes.com/2026/12/24/nyregion/caverly-lee-stringer-dead.html",
+   "source": "NYT > Top Stories",
+   "why": "Obituary for the author of 'Grand Central Winter'.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "books",
+    "news"
+   ],
+   "_at": "2026-12-24T21:08:53.324810-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "TechRadar: a year with the $550 smart telescope",
+   "link": "https://techradar.com/cameras/i-spent-a-year-with-the-usd550-smart-telescope-thats-shaking-up-the-astrophotography-world-and-this-is-what-its-capable-of",
+   "why": "A long-term look at what a Seestar-class smart telescope can really do, including a Rosette Nebula shot processed in PixInsight. Close to the scope and software he owns. The page loaded but its text was cut off when I checked, so I only saw the headline.",
+   "found_via": "Web search on PixInsight and smart telescopes",
+   "tags": [
+    "science"
+   ],
+   "image": "https://cdn.mos.cms.futurecdn.net/L26D4SC2GzQYk6NCHdcM4K-1920-80.jpg",
+   "_at": "2026-12-24T21:08:53.324810-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "JODI: wwwwwwwww.jodi.org",
+  "link": "https://wwwwwwwww.jodi.org/",
+  "why": "A 1990s net-art landmark that still loads: a screen of ASCII glyphs that hides links to more. A strange old corner of the web, next to his indie web and video-art interests.",
+  "found_via": "Web search on weird personal websites and art",
+  "tags": [
+   "art",
+   "indie-web"
+  ],
+  "_at": "2026-12-24T21:08:53.324810-06:00"
+ },
+ "skipped": 0
+}
