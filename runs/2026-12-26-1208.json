@@ -1,0 +1,47 @@
+{
+ "at": "2026-12-26T12:08:01.565330-06:00",
+ "notes": "Quiet post-Christmas run: one feed pick, two finds from web search. Reddit skipped.",
+ "must_see": [],
+ "read": [],
+ "watch": [
+  {
+   "title": "VFX Artists React to Bad & Great CGI, with John Knoll",
+   "link": "https://www.youtube.com/watch?v=VoIVp4BVZuI",
+   "source": "Corridor Crew",
+   "why": "ILM's chief creative officer, co-creator of Photoshop, breaks down good and bad CGI with the Corridor crew.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "filmmaking",
+    "film-tv"
+   ],
+   "_at": "2026-12-26T12:08:01.565330-06:00"
+  }
+ ],
+ "headlines": [],
+ "discover": [
+  {
+   "name": "Land of Talk: LASTS (album review, Post-Trash)",
+   "link": "https://post-trash.com/news/2026/12/21/land-of-talk-lasts-album-review",
+   "why": "Elizabeth Powell's sixth album, built from parlour-acoustic beginnings. A full review of a record about holding on and bowing out, in the art-minded indie songwriter vein you play.",
+   "found_via": "Web search on indie art-pop albums",
+   "tags": [
+    "music"
+   ],
+   "_at": "2026-12-26T12:08:01.565330-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "ArtReview: 'You Can See Everything' (Philippa Snow)",
+  "link": "https://artreview.com/you-can-see-everything-nathan-fielder-elizabeth-holmes-review-philippa-snow/",
+  "why": "An art-world critic's take on Nathan Fielder's three-hour Elizabeth Holmes docufiction, and how far we can ever know a person on screen.",
+  "found_via": "Web search on the Artforum December letter",
+  "tags": [
+   "film-tv",
+   "art"
+  ],
+  "image": "https://backend.artreview.com/wp-content/uploads/2026/11/YCSE_EH-TH-1230x692.jpg",
+  "_at": "2026-12-26T12:08:01.565330-06:00"
+ },
+ "skipped": 4
+}
