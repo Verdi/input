@@ -1,0 +1,61 @@
+{
+ "at": "2026-12-26T17:08:00.924773-06:00",
+ "notes": "Quiet Saturday night. Only 3 new feed items; the rest comes from web search. Reddit skipped.",
+ "must_see": [],
+ "read": [],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
+   "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
+   "source": "NYT > Top Stories",
+   "why": "Fresh escalation in Lebanon, one line is enough for now.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-hezbollah-photo-kpmj/26int-israel-hezbollah-photo-kpmj-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-26T17:08:00.924773-06:00"
+  },
+  {
+   "title": "At Least 80 Subpoenas Issued in Sweeping Ilhan Omar Immigration Investigation",
+   "link": "https://www.nytimes.com/2026/12/26/us/ilhan-omar-investigation-subpoena.html",
+   "source": "NYT > Top Stories",
+   "why": "A large federal investigation of a sitting member of Congress.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26nat-omar-aunt-cjzh/26nat-omar-aunt-cjzh-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-26T17:08:00.924773-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "jpt: genuary & zines",
+   "link": "https://buttondown.com/jpt/archive/genuary-zines/",
+   "why": "A developer making daily generative art for Genuary, and floating a shared blog/zine of personal sites and RSS. Small web, hands-on.",
+   "found_via": "Web search on generative art zines",
+   "tags": [
+    "indie-web",
+    "art"
+   ],
+   "image": "https://buttondown-attachments.s3.amazonaws.com/images/f1c222cb-3b94-4afa-9b7a-c259f0995bf6.gif",
+   "_at": "2026-12-26T17:08:00.924773-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Becky Chambers: As You Wake, Break the Shell",
+  "link": "https://www.hachette.co.uk/titles/becky-chambers/as-you-wake-break-the-shell/9781529340587/",
+  "why": "Chambers's new novel (Oct 2026) opens a duology on a harsh planet, with a pilot and her bonded alien animal. Warm, humane sci-fi, off the usual path.",
+  "found_via": "Web search on new sci-fi books",
+  "tags": [
+   "books"
+  ],
+  "image": "https://www.hachette.co.uk/wp-content/uploads/2026/04/hbg-title-as-you-wake-break-the-shell-71.jpg",
+  "_at": "2026-12-26T17:08:00.924773-06:00"
+ },
+ "skipped": 1
+}
