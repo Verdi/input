@@ -1,0 +1,90 @@
+{
+ "at": "2026-12-25T21:07:55.316540-06:00",
+ "notes": "Quiet Christmas night: few feed items, so a short page. Reddit skipped.",
+ "must_see": [
+  {
+   "title": "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
+   "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+   "source": "NYT > Top Stories",
+   "why": "The first of three holiday truces brokered by the Trump administration collapsed within minutes. Big world story.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-ukraine-strike-hmlg/25int-ukraine-strike-hmlg-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-25T21:07:55.316540-06:00"
+  }
+ ],
+ "read": [],
+ "watch": [
+  {
+   "title": "Why \"It's a Wonderful Life\" still resonates after 80 years",
+   "link": "https://www.youtube.com/watch?v=j0zSoySBicE",
+   "source": "PBS NewsHour",
+   "why": "A short arts segment on Capra's film turning 80 and its new theatrical re-release.",
+   "minutes": null,
+   "image": "https://i3.ytimg.com/vi/j0zSoySBicE/hqdefault.jpg",
+   "tags": [
+    "film-tv"
+   ],
+   "_at": "2026-12-25T21:07:55.316540-06:00"
+  },
+  {
+   "title": "What to expect from AI in 2027",
+   "link": "https://www.youtube.com/watch?v=AsiIya5HanU",
+   "source": "PBS NewsHour",
+   "why": "A sober year-end look at rogue agents and cyberattacks with Nick Thompson and Brian Merchant, not hype.",
+   "minutes": null,
+   "image": "https://i2.ytimg.com/vi/AsiIya5HanU/hqdefault.jpg",
+   "tags": [
+    "ai",
+    "tech"
+   ],
+   "_at": "2026-12-25T21:07:55.316540-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Finland says object shot down in its airspace was likely a Russian missile",
+   "link": "https://www.youtube.com/watch?v=pRAS4DP1rzQ",
+   "source": "PBS NewsHour",
+   "why": "Escalation near NATO's border, in the PBS News Wrap.",
+   "minutes": null,
+   "image": "https://i1.ytimg.com/vi/pRAS4DP1rzQ/hqdefault.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-25T21:07:55.316540-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Will Oldham (Bonnie 'Prince' Billy): My Songs Have a Healing Potential",
+   "link": "https://channel.louisiana.dk/video/will-oldham-bonnie-prince-billy-my-songs-have-a-healing-potential",
+   "why": "A Louisiana Channel interview with the art-minded songwriter, about his path from experimental theater in Kentucky to music. Fits the Bowie-lineage, singer-songwriter side of your library.",
+   "found_via": "Web search on Louisiana Channel interviews",
+   "tags": [
+    "music",
+    "art"
+   ],
+   "image": "https://channel.louisiana.dk/wp-content/uploads/2026/03/OLDHAM_Will_cover-web.png",
+   "_at": "2026-12-25T21:07:55.316540-06:00"
+  },
+  {
+   "name": "Claire L. Evans: Hyperland, Intermedia, and the Web That Never Was",
+   "link": "https://www.are.na/editorial/hyperland-intermedia-and-the-web-that-never-was",
+   "why": "A 10-minute essay on the hypertext systems that came before the web, built around the Douglas Adams film Hyperland you saved. It's from 2020, not new.",
+   "found_via": "Web search next to your Hyperland save",
+   "tags": [
+    "indie-web",
+    "design"
+   ],
+   "image": "https://images.ctfassets.net/xq10wb7ogoji/r9Af5BT606LgNr2cwG4Xo/4f4a856285a172a4d76b57e40f7b1860/large_f0e96c86c8d84891b327f27574c8d67c.jpg?w=1200&h=630&q=85",
+   "_at": "2026-12-25T21:07:55.316540-06:00"
+  }
+ ],
+ "wildcard": {},
+ "skipped": 6
+}
