@@ -1,0 +1,124 @@
+{
+ "at": "2026-12-26T07:07:32.296301-06:00",
+ "notes": "Quiet day-after-Christmas run: NYT only, no new videos worth a pick. Verge deep-sea mining and EV pieces skipped (paywalled).",
+ "must_see": [],
+ "read": [
+  {
+   "title": "In Russia, the Human Cost of Putin's War Is Borne Far From Moscow",
+   "link": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
+   "source": "NYT > Top Stories",
+   "why": "A village-level look at who is actually dying in Ukraine: remote regions, not the capital.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-russia-toll-01-bqvp/26int-russia-toll-01-bqvp-mediumSquareAt3X-v2.jpg",
+   "tags": [
+    "world"
+   ],
+   "_at": "2026-12-26T07:07:32.296301-06:00"
+  },
+  {
+   "title": "G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push",
+   "link": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html",
+   "source": "NYT > Top Stories",
+   "why": "Where the Republican economic argument is heading as the post-Trump jockeying begins.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26pol-gop-econ-01-gwcq/26pol-gop-econ-01-gwcq-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-26T07:07:32.296301-06:00"
+  },
+  {
+   "title": "For the Israeli Left, Netanyahu's Ouster Means a Reckoning Can Begin",
+   "link": "https://www.nytimes.com/2026/12/26/magazine/israel-eisenkot-liberal-democratic-intellectuals.html",
+   "source": "NYT > Top Stories",
+   "why": "Longer magazine read on what Netanyahu's fall means for Israel's liberal intellectuals.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2027/01/10/magazine/10mag-israeli-4/10mag-israeli-4-mediumSquareAt3X.jpg",
+   "tags": [
+    "world"
+   ],
+   "_at": "2026-12-26T07:07:32.296301-06:00"
+  }
+ ],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "Thousands set to heed Netanyahu's call for a new antigovernment rally in Israel",
+   "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+   "source": "NYT > Top Stories",
+   "why": "",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-jbcm/26int-israel-protests-jbcm-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-26T07:07:32.296301-06:00"
+  },
+  {
+   "title": "How lawmakers forced votes the G.O.P. tried to avoid",
+   "link": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
+   "source": "NYT > Top Stories",
+   "why": "",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/24/multimedia/00dc-petitions-zkbg/00dc-petitions-zkbg-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-26T07:07:32.296301-06:00"
+  },
+  {
+   "title": "ICE expanded a Buffalo-area detention center. Is it New York's 'Alligator Alcatraz'?",
+   "link": "https://www.nytimes.com/2026/12/26/nyregion/ice-tents-immigration-buffalo.html",
+   "source": "NYT > Top Stories",
+   "why": "",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/26/nyregion/26met-ice-tents1/26met-ice-tents1-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-26T07:07:32.296301-06:00"
+  },
+  {
+   "title": "Trump kept a coal plant open. Now its neighbors fear for their wells.",
+   "link": "https://www.nytimes.com/2026/12/26/climate/trump-kept-a-coal-plant-open-now-its-neighbors-fear-for-their-wells.html",
+   "source": "NYT > Top Stories",
+   "why": "",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23CLI-POLLUTION-COAL-ASH-stillpromo-hgwv/23CLI-POLLUTION-COAL-ASH-stillpromo-hgwv-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "science"
+   ],
+   "_at": "2026-12-26T07:07:32.296301-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Eric Meyer: Once Upon a Browser",
+   "link": "https://meyerweb.com/eric/thoughts/?p=5475",
+   "why": "Eric Meyer's generative web art umbrella site, built on the idea that every viewport and browser is a random seed. A January 2024 post, but it is the door to the whole project.",
+   "found_via": "Web search on personal generative-art sites",
+   "tags": [
+    "indie-web",
+    "art"
+   ],
+   "image": "https://meyerweb.com/ui/i/heart/663399love.png",
+   "_at": "2026-12-26T07:07:32.296301-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Dylan Eck: Genuary 2026",
+  "link": "https://dylan-eck.github.io/genuary-2026/",
+  "why": "31 small interactive generative pieces made for January's Genuary challenge, mostly p5.js, many re-roll when you press space. Good way to spend ten minutes.",
+  "found_via": "Web search on generative art personal sites",
+  "tags": [
+   "art",
+   "indie-web"
+  ],
+  "_at": "2026-12-26T07:07:32.296301-06:00"
+ },
+ "skipped": 9
+}
