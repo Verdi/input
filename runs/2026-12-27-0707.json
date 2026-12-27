@@ -1,0 +1,73 @@
+{
+ "at": "2026-12-27T07:07:40.089447-06:00",
+ "notes": "Quiet Sunday. Few feed items; Reddit skipped.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?",
+   "link": "https://www.nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html",
+   "source": "NYT",
+   "why": "The man building A.I. is quietly preparing for the worst; a pointed look at what that says about the industry.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24nat-altman-house-01-lhtf/24nat-altman-house-01-lhtf-mediumSquareAt3X.jpg",
+   "tags": [
+    "ai",
+    "tech"
+   ],
+   "_at": "2026-12-27T07:07:40.089447-06:00"
+  },
+  {
+   "title": "How Ukraine Is Fighting Russia Around the World",
+   "link": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
+   "source": "NYT",
+   "why": "Ukraine is now running special forces and drone teams from Africa to the Middle East, a new front in the war.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-ukraine-drone-diplomacy-phlz/27int-ukraine-drone-diplomacy-phlz-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-27T07:07:40.089447-06:00"
+  }
+ ],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "What the Original iPhone Rumors Got Right and Wrong 20 Years Ago",
+   "link": "https://www.macrumors.com/2026/12/27/original-iphone-rumors-20-years-ago/",
+   "source": "MacRumors",
+   "why": "Fun look back: slide-out keyboard, two batteries, and a correct guess at 4GB and 8GB.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/12/original-iphone-on-white.jpeg",
+   "tags": [
+    "apple"
+   ],
+   "_at": "2026-12-27T07:07:40.089447-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Annette Messager: Like in a Dream (Louisiana Channel)",
+   "link": "https://channel.louisiana.dk/video/annette-messager-like-in-a-dream",
+   "why": "The French artist in her Paris studio talks about the gender bias she met from the early 1970s and what Hitchcock's close-ups taught her. An interview from January 2026.",
+   "found_via": "Web search on Louisiana Channel",
+   "tags": [
+    "art"
+   ],
+   "image": "https://channel.louisiana.dk/wp-content/uploads/2026/04/MESSAGER_Annette_Like_in_a_Dream_Cover_1.jpg",
+   "_at": "2026-12-27T07:08:05.258346-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Moyra Davey: Art from the Raw Material of Life (Louisiana Channel)",
+  "link": "https://channel.louisiana.dk/video/moyra-daveyart-from-the-raw-material-of-life",
+  "why": "Davey works across film, photography and writing, building art out of everyday life. A quiet interview that sits next to his love of film essays and zines.",
+  "found_via": "Web search on Louisiana Channel",
+  "tags": [
+   "art",
+   "film-tv"
+  ],
+  "image": null
+ },
+ "skipped": 6
+}
