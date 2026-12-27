@@ -1,0 +1,75 @@
+{
+ "at": "2026-12-27T12:08:29.579485-06:00",
+ "notes": "Quiet Sunday: few feed items, so a short page. Reddit skipped.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "Secret Report Found Air Force Was Unprepared for Iran War",
+   "link": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html",
+   "source": "NYT",
+   "why": "An Air Force-commissioned study says the first weeks of the Iran war exposed failures that would leave the U.S. exposed in a war with China.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26dc-iran-study-top-mgvw/26dc-iran-study-top-mgvw-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "world"
+   ],
+   "_at": "2026-12-27T12:08:29.579485-06:00"
+  },
+  {
+   "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
+   "link": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
+   "source": "NYT",
+   "why": "X-Labs gives jackpot grants for very ambitious ideas, and scientists are split on it.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/07/multimedia/00SCI-XLABS-1-bplk/00SCI-XLABS-1-bplk-mediumSquareAt3X-v2.jpg",
+   "tags": [
+    "science",
+    "us-politics"
+   ],
+   "_at": "2026-12-27T12:08:29.579485-06:00"
+  }
+ ],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "Netanyahu-led unrest tests Israel's new government",
+   "link": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
+   "source": "NYT",
+   "why": "Gadi Eisenkot has led Israel for two weeks, and Netanyahu now vows to fight him at every turn.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-israel-assess-01-fkvt/27int-israel-assess-01-fkvt-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-27T12:08:29.579485-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Cursor Camp (Tiny Awards 2026 winner)",
+   "link": "https://buttondown.com/tinyawards/archive/winner-of-tiny-awards-2026/",
+   "why": "Neal Agarwal's hand-drawn summer camp for your cursor won the web's prize for personal, non-commercial sites. It is playful and handmade.",
+   "found_via": "Web search on the Tiny Awards",
+   "tags": [
+    "indie-web",
+    "games"
+   ],
+   "image": "https://assets.buttondown.email/images/82968a43-8ede-4f3c-8451-063d75591e09.png?w=960&fit=max",
+   "_at": "2026-12-27T12:08:29.579485-06:00"
+  },
+  {
+   "name": "Phoebe Bridgers: Live at Electric Lady",
+   "link": "https://www.jambase.com/article/phoebe-bridgers-lost-weekend-electric-lady-videos",
+   "why": "A new three-song session of Lost Weekend with Caroline Shaw, Christian Lee Hutson and the Brooklyn Youth Chorus.",
+   "found_via": "Web search on Phoebe Bridgers (heavy in your recent plays)",
+   "tags": [
+    "music"
+   ],
+   "_at": "2026-12-27T12:08:29.579485-06:00"
+  }
+ ],
+ "wildcard": {},
+ "skipped": 5
+}
