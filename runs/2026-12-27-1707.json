@@ -1,0 +1,101 @@
+{
+ "at": "2026-12-27T17:07:39.404557-06:00",
+ "notes": "Quiet Sunday night. Reddit skipped.",
+ "must_see": [
+  {
+   "title": "The Coming War with Cuba (Bay of Pigs Part II: Electric Boogaloo)",
+   "link": "https://www.youtube.com/watch?v=YuMAAT1Yimk",
+   "source": "Takes by Jamelle Bouie",
+   "why": "Bouie on the push toward invading Cuba, the story congress is now warning about.",
+   "minutes": null,
+   "image": "https://i2.ytimg.com/vi/YuMAAT1Yimk/hqdefault.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-27T17:07:39.404557-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "Lawmakers Warn Trump Against Military Action in Cuba",
+   "link": "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html",
+   "source": "NYT",
+   "why": "Democrats and some Republicans push back on a possible Cuba operation while the Iran war drags on.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27dc-cong-cuba-qlwc/27dc-cong-cuba-qlwc-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "world"
+   ],
+   "_at": "2026-12-27T17:07:39.404557-06:00"
+  }
+ ],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "Trump Says He Will Not Sign A.I. Chip Bill",
+   "link": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html",
+   "source": "NYT",
+   "why": "Bipartisan AI chip bill becomes law without his signature.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27dc-trump-chips-gvwt/27dc-trump-chips-gvwt-mediumSquareAt3X.jpg",
+   "tags": [
+    "ai",
+    "us-politics"
+   ],
+   "_at": "2026-12-27T17:07:39.404557-06:00"
+  },
+  {
+   "title": "Powerful Storm Set to Batter the Northeast With Rain, Snow and High Winds",
+   "link": "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html",
+   "source": "NYT",
+   "why": "Nor'easter coming, up to a foot of snow in the mountains.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27xp-northeaster-storm-bcwp/27xp-northeaster-storm-bcwp-mediumSquareAt3X-v2.jpg",
+   "tags": [
+    "news"
+   ],
+   "_at": "2026-12-27T17:07:39.404557-06:00"
+  },
+  {
+   "title": "Make Groups",
+   "link": "https://thomaswc.com/make_groups.html",
+   "source": "Waxy.org",
+   "why": "Year-end puzzle game from the maker of the 45x45 Connections.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "games",
+    "indie-web"
+   ],
+   "_at": "2026-12-27T17:07:39.404557-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "yewknee: That YouTube Caption Trick",
+   "link": "https://www.yewknee.com/blog/that-youtube-caption-trick",
+   "why": "A small personal blog post on a video that hides surprises in YouTube's alternate audio and captions.",
+   "found_via": "Waxy.org",
+   "tags": [
+    "indie-web",
+    "tech"
+   ],
+   "image": "https://yewknee.com/images/fb-share.jpg",
+   "_at": "2026-12-27T17:07:39.404557-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Make Groups (Thomas WC)",
+  "link": "https://thomaswc.com/make_groups.html",
+  "why": "A strange little handmade puzzle where you pair up buttons until none are left.",
+  "found_via": "Waxy.org via Kottke",
+  "tags": [
+   "games",
+   "art"
+  ],
+  "_at": "2026-12-27T17:07:39.404557-06:00"
+ },
+ "skipped": 7
+}
