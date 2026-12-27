@@ -1,0 +1,74 @@
+{
+ "at": "2026-12-26T21:08:21.918980-06:00",
+ "notes": "Very quiet run: most feeds returned 503 errors, only 2 new items. Reddit skipped. Many feeds failed (503, not 403).",
+ "must_see": [],
+ "read": [
+  {
+   "title": "Textism, Retooled and Rejoiced",
+   "link": "https://daringfireball.net/2026/12/textism_retooled_and_rejoiced",
+   "source": "Daring Fireball",
+   "why": "Gruber's own tribute to Dean Allen's Textism, back online after years lost to squatters, with every post restyled to its original year.",
+   "minutes": null,
+   "image": "https://daringfireball.net/graphics/df-wide-card.png",
+   "tags": [
+    "indie-web",
+    "design"
+   ],
+   "_at": "2026-12-26T21:08:21.918980-06:00"
+  }
+ ],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "Pepper Spray Is Now Easier to Buy in New York",
+   "link": "https://www.nytimes.com/2026/12/26/nyregion/pepper-spray-law-new-york-safety.html",
+   "source": "NYT > Top Stories",
+   "why": "Hochul signed a law letting mass retailers sell pepper spray.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26met-pepper-spray-ny-hfqt/26met-pepper-spray-ny-hfqt-mediumSquareAt3X.jpg",
+   "tags": [
+    "news"
+   ],
+   "_at": "2026-12-26T21:08:21.918980-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Joel Dueck: Restoring Textism",
+   "link": "https://joeldueck.com/blog/2026/restoring-textism.html",
+   "why": "The person who rebuilt Dean Allen's Textism and Cardigan Industries explains how the archive works, with permission from Allen's partner.",
+   "found_via": "Daring Fireball",
+   "tags": [
+    "indie-web",
+    "design"
+   ],
+   "image": "https://joeldueck.com/cards/restoring-textism-d5914fa22c.png",
+   "_at": "2026-12-26T21:08:21.918980-06:00"
+  },
+  {
+   "name": "Canon R5 C firmware 1.1.4.1",
+   "link": "https://www.newsshooter.com/2026/12/17/canon-c400-c80-c50-r5-c-firmware-out-now-multi-matrix-new-slow-motion-af-1-8000-shutter/",
+   "why": "A new firmware for the camera you own. Small update (DM-E10D mic support, stability, no Multi Matrix), so check release notes before updating.",
+   "found_via": "Web search on R5C firmware",
+   "tags": [
+    "cameras",
+    "filmmaking"
+   ],
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Canon_Cinema_EOS_Firmware_Dec_2026_16x9.jpg",
+   "_at": "2026-12-26T21:08:21.918980-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Textism archive (Dean Allen, 2001-2018)",
+  "link": "https://textism.org/",
+  "why": "The restored weblog Gruber calls the apex of the form. Browse it for the early-2000s web at its best.",
+  "found_via": "Daring Fireball",
+  "tags": [
+   "indie-web",
+   "design"
+  ],
+  "image": "https://textism.org/img/card-pear.png",
+  "_at": "2026-12-26T21:08:21.918980-06:00"
+ },
+ "skipped": 0
+}
