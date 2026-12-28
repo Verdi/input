@@ -1,0 +1,116 @@
+{
+ "at": "2026-12-28T07:08:05.219122-06:00",
+ "notes": "Holiday-quiet Sunday. Reddit skipped. Big news is the US strike on Cuba.",
+ "must_see": [
+  {
+   "title": "Trump Says U.S. Strike on Cuba Targeted \u2018Large Accumulation\u2019 of Weapons",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html",
+   "source": "NYT",
+   "why": "The strike on Cuba that was being threatened last week has now happened. Trump gives his reasons to the Times.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-trump-interview-1-fvcw/28int-cuba-live-trump-interview-1-fvcw-mediumSquareAt3X.jpg",
+   "tags": [
+    "news",
+    "us-politics",
+    "world"
+   ],
+   "_at": "2026-12-28T07:08:05.219122-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "\u2018Diaspora Slop\u2019: Why Are Asian American Immigrant Novels Making People So Mad?",
+   "link": "https://www.nytimes.com/2026/12/28/magazine/asian-american-immigrant-fiction-novels.html",
+   "source": "NYT",
+   "why": "A magazine look at why one literary genre has become a punching bag, and what its clich\u00e9s reveal.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "books"
+   ],
+   "_at": "2026-12-28T07:08:05.219122-06:00"
+  },
+  {
+   "title": "When Jim Carrey Was the Grinch, the Holidays Turned Hallucinatory",
+   "link": "https://www.nytimes.com/2026/12/28/movies/jim-carrey-grinch-who-stole-christmas.html",
+   "source": "NYT",
+   "why": "A holiday-week film essay on Ron Howard's strange, grotesque Grinch and Carrey's wild performance.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/28/arts/28cul-goodbad-grinch-promo/28cul-goodbad-grinch-promo-mediumSquareAt3X.png",
+   "tags": [
+    "film-tv",
+    "comedy"
+   ],
+   "_at": "2026-12-28T07:08:05.219122-06:00"
+  }
+ ],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "Taiwan Rejects Trump\u2019s Claim that Island is Part of China",
+   "link": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
+   "source": "NYT",
+   "why": "Trump called Taiwan 'China' while warning over the A.I. chip bill.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-taiwan-trump-cmhv/28int-taiwan-trump-cmhv-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "ai"
+   ],
+   "_at": "2026-12-28T07:08:05.219122-06:00"
+  },
+  {
+   "title": "$25 Minimum Wage Emerges as Target for Potential 2028 Democrat Candidates",
+   "link": "https://www.nytimes.com/2026/12/28/us/politics/minimum-wage-democrats-2028-election.html",
+   "source": "NYT",
+   "why": "Early 2028 positioning.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/28/podcasts/28pol-minimum-wage/28pol-minimum-wage-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-28T07:08:05.219122-06:00"
+  },
+  {
+   "title": "6 Injured in Suspected Targeted Attack at California Sikh Temple",
+   "link": "https://www.nytimes.com/2026/12/27/us/california-sikh-temple-shooting-french-camp.html",
+   "source": "NYT",
+   "why": "One person detained; motive not yet known.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28xp-sikh-temple/28xp-sikh-temple-mediumSquareAt3X.jpg",
+   "tags": [
+    "news"
+   ],
+   "_at": "2026-12-28T07:08:05.219122-06:00"
+  },
+  {
+   "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+   "link": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
+   "source": "NYT",
+   "why": "Chip export controls are getting enforced.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28biz-megaspeed-charges-gflq/28biz-megaspeed-charges-gflq-mediumSquareAt3X.jpg",
+   "tags": [
+    "tech",
+    "ai",
+    "world"
+   ],
+   "_at": "2026-12-28T07:08:05.219122-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Rose Wylie: A Thorn in the Picture (Louisiana Channel, 23 min)",
+   "link": "https://channel.louisiana.dk/video/rose-wylie-a-thorn-in-the-picture",
+   "why": "The painter in her Kent studio, among piles of newspaper, working by instinct instead of rules. From June 2026.",
+   "found_via": "Web search on Louisiana Channel",
+   "tags": [
+    "art"
+   ],
+   "image": "https://channel.louisiana.dk/wp-content/uploads/2026/06/WYLIE_Rose_A_Thorn_in_the_Picture_Cover_3.jpg",
+   "_at": "2026-12-28T07:08:05.219122-06:00"
+  }
+ ],
+ "wildcard": {},
+ "skipped": 16
+}
