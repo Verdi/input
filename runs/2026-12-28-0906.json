@@ -1,0 +1,76 @@
+{
+ "at": "2026-12-28T09:06:54.335548-06:00",
+ "notes": "Cuba strike is the big story: US hit a naval facility in Havana; Congress objects, goals unclear. Feeds otherwise quiet.",
+ "must_see": [
+  {
+   "title": "U.S. attacks Cuba: live updates after strike on Havana naval facility",
+   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+   "source": "NYT",
+   "why": "The US struck a military facility and naval shipyard in Havana. Trump told reporters it hit a 'large accumulation' of weapons; NYT says analysts doubt how big a threat they were.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28cuba-live-promo-930am-et/28cuba-live-carousel-0-new-plkw-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "world"
+   ],
+   "_at": "2026-12-28T09:06:54.335548-06:00"
+  },
+  {
+   "title": "Trump\u2019s Decision to Strike Cuba Draws Swift Rebukes From Congress",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
+   "source": "NYT",
+   "why": "The strike had no congressional authorization, and NYT says it sets up a war-powers fight days before Democrats take control of Congress.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-28T09:06:54.335548-06:00"
+  },
+  {
+   "title": "Trump\u2019s Goals and Justifications for Strike on Cuba Unclear",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-strike-goals.html",
+   "source": "NYT",
+   "why": "NYT's Sanger on the questions the administration hasn't answered about the threat it cites.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-28T09:06:54.335548-06:00"
+  }
+ ],
+ "read": [],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "UK 'concerned' after US strike on Cuba, stops short of condemning it",
+   "link": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
+   "source": "The Guardian",
+   "why": "Labour MPs and Ed Davey want the UK to call it a breach of international law.",
+   "minutes": null,
+   "image": "https://i.guim.co.uk/img/media/ff042518b45d8e80ee8998174ee93bbab7c9728e/1294_0_6471_5176/master/6471.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=715e6379c878bd4c349135aa1dcb2e1f",
+   "tags": [
+    "world"
+   ],
+   "_at": "2026-12-28T09:06:54.335548-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Best Fit Staff Picks 2026: 32 underappreciated albums",
+   "link": "https://www.thelineofbestfit.com/features/staff-picks-best-albums-2026",
+   "why": "A year-end list of overlooked records, including Julia Jacklin's The Gem and a new set from 4AD post-punk band The Wolfgang Press. Also Sibille Attar and Katie Dey for art-pop.",
+   "found_via": "Web search on 2026 art-pop albums",
+   "tags": [
+    "music"
+   ],
+   "image": "https://cdn.craft.cloud/3747bbfe-07db-499d-aa3d-b239ba21c062/assets/images/a2653396988_10.jpg?fit=cover&format=webp&quality=100&width=1200&s=LWmwaFTJKKtvdgO8RwnJ-DgowEZli_eacMs4rTqdyGc",
+   "_at": "2026-12-28T09:06:54.335548-06:00"
+  }
+ ],
+ "wildcard": {},
+ "skipped": 1
+}
