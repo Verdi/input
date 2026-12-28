@@ -1,0 +1,74 @@
+{
+ "at": "2026-12-28T08:59:50.115603-06:00",
+ "notes": "Quiet Monday after the Cuba strike news. Few new feed items.",
+ "must_see": [
+  {
+   "title": "WATCH LIVE: Trump holds news conference after U.S. military strike on Cuba",
+   "link": "https://www.youtube.com/watch?v=Ho4Ssoa82gs",
+   "source": "PBS NewsHour",
+   "why": "Live coverage of Trump's first on-camera remarks after the Cuba strike, the biggest story of the day.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-28T08:59:50.115603-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "Attacks on Arab Citizens by Israeli Protesters Creates Climate of Fear",
+   "link": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
+   "source": "NYT",
+   "why": "Reporting on violence at antigovernment protests that Netanyahu has encouraged, a thread behind this weekend's unrest.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-israel-protests-arab-top-lwbq/28int-israel-protests-arab-top-lwbq-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-28T08:59:50.115603-06:00"
+  }
+ ],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "Days of Rain and Snow Predicted for California",
+   "link": "https://www.nytimes.com/2026/12/27/weather/rain-snow-california.html",
+   "source": "NYT",
+   "why": "More storms are coming after back-to-back systems.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26wea-calif-rain-czjk/26wea-calif-rain-czjk-mediumSquareAt3X.jpg",
+   "tags": [
+    "news"
+   ],
+   "_at": "2026-12-28T08:59:50.115603-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Book Riot: New SFF Short Fiction to Read for Free (2026)",
+   "link": "https://bookriot.com/new-sff-short-fiction-to-read-for-free-2026/",
+   "why": "A roundup of free online SF and fantasy stories from Lightspeed, hex literary and others. It covers Q1 2026, so it's a handy back catalog for holiday reading.",
+   "found_via": "Web search on free sci-fi",
+   "tags": [
+    "books"
+   ],
+   "image": "https://bookriot.com/wp-content/uploads/2026/03/otherside-magazine.jpg.optimal.jpg",
+   "_at": "2026-12-28T08:59:50.115603-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Free Speculative Fiction Online",
+  "link": "https://www.freesfonline.net/",
+  "why": "An old-web directory marking which Hugo, Nebula and World Fantasy nominees you can read free online. It's a good way into this year's best short sci-fi.",
+  "found_via": "Web search on free sci-fi",
+  "tags": [
+   "books",
+   "indie-web"
+  ],
+  "_at": "2026-12-28T08:59:50.115603-06:00"
+ },
+ "skipped": 4
+}
