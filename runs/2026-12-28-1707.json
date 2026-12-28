@@ -1,0 +1,135 @@
+{
+ "at": "2026-12-28T17:07:58.488736-06:00",
+ "notes": "Big story: US military strikes on Cuba. Slow Monday otherwise.",
+ "must_see": [
+  {
+   "title": "Visual analysis undercuts Trump's claim that Cuban drones were a threat",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
+   "source": "NYT",
+   "why": "NYT's photo analysis tests the stated reason for the strike and finds little support for it.",
+   "minutes": [
+    "news",
+    "us-politics"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-live-drones-verified-pgzh/29int-cuba-live-drones-verified-pgzh-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-28T17:07:58.488736-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "U.S. Cities Turn to Public Power Amid Outages and Poor Service",
+   "link": "https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html",
+   "source": "NYT",
+   "why": "A non-Cuba story: why towns are buying out their utilities, with real trade-offs.",
+   "minutes": [
+    "news",
+    "science"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20biz-public-power--01-blfm/20biz-public-power--01-blfm-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-28T17:07:58.488736-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "Artemis Accords: Building a Moon Base",
+   "link": "https://www.youtube.com/watch?v=rM0njdphTL8",
+   "source": "NASA",
+   "why": "NASA explains the international rules for a Moon base, the quiet space-policy side of Artemis.",
+   "minutes": [
+    "science"
+   ],
+   "image": null,
+   "tags": null,
+   "_at": "2026-12-28T17:07:58.488736-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "UN chief Guterres says U.S. attack on Cuba violates international law",
+   "link": "https://www.youtube.com/watch?v=Ve4266lje4k",
+   "source": "PBS NewsHour",
+   "why": "World reaction to the strike.",
+   "minutes": [
+    "world"
+   ],
+   "image": null,
+   "tags": null,
+   "_at": "2026-12-28T17:07:58.488736-06:00"
+  },
+  {
+   "title": "Trump's remarks on Taiwan hint at major policy change",
+   "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
+   "source": "NYT",
+   "why": "Possible shift on Taiwan policy.",
+   "minutes": [
+    "us-politics",
+    "world"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-trump-taiwan-tlqj/28dc-trump-taiwan-tlqj-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-28T17:07:58.488736-06:00"
+  },
+  {
+   "title": "California storms bring heavy rain, snow and wind this week",
+   "link": "https://www.nytimes.com/2026/12/28/weather/california-atmospheric-river-rain-snow-storm-tahoe.html",
+   "source": "NYT",
+   "why": "Atmospheric river hitting California.",
+   "minutes": [
+    "news"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28wea-castorm-vcwq/28wea-castorm-vcwq-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-28T17:07:58.488736-06:00"
+  },
+  {
+   "title": "One dead in Sikh temple shooting in California; detained person released",
+   "link": "https://www.nytimes.com/2026/12/28/us/sikh-temple-shooting-california.html",
+   "source": "NYT",
+   "why": "Developing news.",
+   "minutes": [
+    "news"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28nat-temple-shooting-pfgb/28nat-temple-shooting-pfgb-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-28T17:07:58.488736-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "The Land of Nod trailer (A24, Kyle Edward Ball)",
+   "link": "https://uk.news.yahoo.com/land-nod-trailer-teases-a24-140000683.html",
+   "why": "New film from the maker of Skinamarink: shared night terrors in a remote Arctic town. Premieres in Sundance's midnight section in 2027.",
+   "found_via": "Web search: A24 trailers",
+   "tags": [
+    "film-tv"
+   ],
+   "image": "https://s.yimg.com/lo/mysterio/api/8ffc9aef77caf57ce16d1a6d16569b459b2debe44ce1a615bcee685125cdfc64/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthewrap.com%2F2ed75bccf5be676615ce7f9f2176afee.jpg",
+   "_at": "2026-12-28T17:07:58.488736-06:00"
+  },
+  {
+   "name": "BlogR directory: Independent Web",
+   "link": "https://blogr.directory/independent-web/",
+   "why": "A hand-sorted list of personal sites, tools and fansites. Good place to browse for blogs not in your feeds.",
+   "found_via": "Web search: small web",
+   "tags": [
+    "indie-web"
+   ],
+   "image": "https://blogr.directory/independent-web/__og_image__/og.webp",
+   "_at": "2026-12-28T17:07:58.488736-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Zangeki Tofu",
+  "link": "https://zangeki-tofu.kumao.app",
+  "why": "A Japanese browser game: swipe to slice a block of tofu and reach the chef without breaking it. A small, odd one-idea game.",
+  "found_via": "kottke.org",
+  "tags": [
+   "games"
+  ],
+  "image": "https://zangeki-tofu.kumao.app/og.jpg",
+  "_at": "2026-12-28T17:07:58.488736-06:00"
+ },
+ "skipped": 8
+}
