@@ -1,0 +1,58 @@
+{
+ "at": "2026-12-27T21:07:54.896646-06:00",
+ "notes": "Quiet run. Most feeds returned 503 (73 failed), so only a few new items. Reddit skipped.",
+ "must_see": [
+  {
+   "title": "Vance and Bessent Sent Letter to Iran's Leaders Seeking Direct Talks",
+   "link": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html",
+   "source": "NYT",
+   "why": "A rare direct overture to Iran from the administration. Big US and world story.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "us-politics",
+    "world"
+   ],
+   "_at": "2026-12-27T21:07:54.896646-06:00"
+  }
+ ],
+ "read": [],
+ "watch": [],
+ "headlines": [],
+ "discover": [
+  {
+   "name": "Boris Cherny: We are entering the software singularity",
+   "link": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+   "why": "The Claude Code creator's own short post arguing deciding what to build is now the bottleneck, not writing code. Read the source, not the summaries.",
+   "found_via": "kottke.org quoting it",
+   "tags": [
+    "ai",
+    "tech"
+   ],
+   "_at": "2026-12-27T21:07:54.896646-06:00"
+  },
+  {
+   "name": "Redwood Research: My personal takes on METR's alignment assessment of Anthropic models",
+   "link": "https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment",
+   "why": "Buck Shlegeris, an AI safety researcher, gives a frank read on how well Anthropic can show its models are safe. A real insider look, not hype.",
+   "found_via": "kottke.org",
+   "tags": [
+    "ai"
+   ],
+   "image": "https://substackcdn.com/image/fetch/$s_!AIwC!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb70a1e36-b1d5-4cf8-ba6b-d76614d3a95e_2048x1149.png",
+   "_at": "2026-12-27T21:07:54.896646-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Grimes announces an 'apology album' called easy listening",
+  "link": "https://www.thefader.com/2026/12/18/grimes-new-album-easy-listening-announce-snippet",
+  "why": "A surprise lo-fi record due after her 2027 album PSYOPERA, with an 81-second snippet of reverbed vocals over piano. Art-pop, a little off your usual path.",
+  "found_via": "Web search on new album announcements",
+  "tags": [
+   "music"
+  ],
+  "image": "https://thefader-res.cloudinary.com/private_images/c_limit,w_1024/c_crop,h_533,w_1024,x_0,y_675,f_auto,q_auto:eco/unnamed_10_jusqp3/unnamed_10_jusqp3.jpg",
+  "_at": "2026-12-27T21:07:54.896646-06:00"
+ },
+ "skipped": 3
+}
