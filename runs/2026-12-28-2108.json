@@ -1,0 +1,111 @@
+{
+ "at": "2026-12-28T21:08:33.330252-06:00",
+ "notes": "Big story: US strikes on Cuba, now focused on the evidence for Trump's claims and the political fallout at home. Slow holiday-week feeds otherwise.",
+ "must_see": [
+  {
+   "title": "As Trump defends US strikes on Cuba, he offers scant evidence",
+   "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-attack-news-conference.html",
+   "source": "NYT",
+   "why": "The US struck Cuba; at his news conference Trump claimed a direct threat from Cuban weapons but gave little proof, per NYT reporting.",
+   "minutes": [
+    "us-politics",
+    "world"
+   ],
+   "image": null,
+   "tags": null,
+   "_at": "2026-12-28T21:08:33.330252-06:00"
+  },
+  {
+   "title": "In Striking Cuba, Trump Defies the Post-Midterm Political Climate",
+   "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-lame-duck.html",
+   "source": "NYT",
+   "why": "Adds the domestic angle: he is acting as if the shift against him in the midterms doesn't exist.",
+   "minutes": [
+    "us-politics",
+    "news"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-Trump-Cuba-qtjv/28dc-Trump-Cuba-qtjv-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-28T21:08:33.330252-06:00"
+  },
+  {
+   "title": "Cuba experts weigh in on U.S. strikes and the island's future",
+   "link": "https://www.youtube.com/watch?v=6SdqE1ciXy8",
+   "source": "PBS NewsHour",
+   "why": "Two Cuba specialists on what the strikes could mean for the government and for ordinary Cubans.",
+   "minutes": [
+    "world",
+    "us-politics"
+   ],
+   "image": null,
+   "tags": null,
+   "_at": "2026-12-28T21:08:33.330252-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "In the Bunker With Larry David",
+   "link": "https://daringfireball.net/linked/2026/12/28/lupica-larry-david",
+   "source": "Daring Fireball",
+   "why": "Gruber's pick of a fun Life magazine profile of Larry David by Mike Lupica, with good photos; opens with the Seinfeld 'Red Dot' episode.",
+   "minutes": [
+    "comedy",
+    "film-tv"
+   ],
+   "image": "https://daringfireball.net/graphics/df-wide-card.png",
+   "tags": null,
+   "_at": "2026-12-28T21:08:33.330252-06:00"
+  },
+  {
+   "title": "U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates",
+   "link": "https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html",
+   "source": "NYT",
+   "why": "Some potential Democratic candidates are already calling for impeachment; a look at how the strikes split the field.",
+   "minutes": [
+    "us-politics"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/28/us/28pol-cuba-2028-reaction-promo/28pol-cuba-2028-reaction-promo-mediumSquareAt3X.png",
+   "tags": null,
+   "_at": "2026-12-28T21:08:33.330252-06:00"
+  }
+ ],
+ "watch": [],
+ "headlines": [],
+ "discover": [
+  {
+   "name": "IndieWeb Gift Calendar 2026 (10th year)",
+   "link": "https://indieweb.org/2026-12-indieweb-gift-calendar",
+   "why": "Members ship one usable indie-web tool or resource per day all December: webmention libraries, an mf2-to-OPML converter, OpenProfile. Real things you can try.",
+   "found_via": "Web search on the indie web",
+   "tags": [
+    "indie-web",
+    "tech"
+   ],
+   "_at": "2026-12-28T21:08:33.330252-06:00"
+  },
+  {
+   "name": "Idno 2.0 by Ben Werdm\u00fcller",
+   "link": "https://werd.io/introducing-idno-2-0/",
+   "why": "Free, self-hosted 'social site of your own' that posts to ActivityPub and AT Protocol. A new release from a long-time indie web builder (Dec 23).",
+   "found_via": "IndieWeb Gift Calendar",
+   "tags": [
+    "indie-web",
+    "tech"
+   ],
+   "image": "https://storage.ghost.io/c/18/7c/187cc681-d3f3-49fc-87de-b01d06b76821/content/images/size/w1200/2026/12/Screenshot-2026-12-23-at-10.24.14---AM.png",
+   "_at": "2026-12-28T21:08:33.330252-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Aquarium Reveries: Early Cinema's Fish Tank Films (Alex Zivkovic)",
+  "link": "https://intransition.openlibhums.org/article/id/20346/",
+  "why": "A video essay on how the aquarium shaped early cinema, from M\u00e9li\u00e8s's undersea effects on. Next to his film-essay taste, but older and odder.",
+  "found_via": "Sight and Sound video essay poll",
+  "tags": [
+   "film-tv",
+   "art"
+  ],
+  "_at": "2026-12-28T21:08:33.330252-06:00"
+ },
+ "skipped": 4
+}
