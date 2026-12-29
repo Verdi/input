@@ -1,0 +1,164 @@
+{
+ "at": "2026-12-29T12:08:05.858726-06:00",
+ "notes": "Cuba strikes still dominate; UN Security Council meets. Holiday-quiet feeds otherwise.",
+ "must_see": [
+  {
+   "title": "UN Security Council holds emergency meeting on U.S. strike in Cuba",
+   "link": "https://www.youtube.com/watch?v=h8cRzDp_0r4",
+   "source": "PBS NewsHour",
+   "why": "The newest development in the Cuba attack: the UN meets in emergency session over the U.S. strike.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "us-politics",
+    "world"
+   ],
+   "_at": "2026-12-29T12:08:05.858726-06:00"
+  },
+  {
+   "title": "Why Trump ordered strikes on Cuba (NYT video)",
+   "link": "https://www.nytimes.com/video/us/100000011368192/why-trump-ordered-strikes-on-cuba.html",
+   "source": "NYT",
+   "why": "The U.S. released images of what may be Cuban drones; independent analysts question the stated reason.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "us-politics",
+    "world"
+   ],
+   "_at": "2026-12-29T12:08:05.858726-06:00"
+  },
+  {
+   "title": "A Closer Look Back: Trump's vanity projects, from the Arch to the Kennedy Center",
+   "link": "https://www.youtube.com/watch?v=WJ-Cu6Ufi0s",
+   "source": "Late Night with Seth Meyers",
+   "why": "Seth's Closer Look highlight reel on Trump's renovation projects.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "comedy",
+    "us-politics"
+   ],
+   "_at": "2026-12-29T12:08:05.858726-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "Anthropic removes spyware keylogger from Claude Desktop app, for Mac and Windows",
+   "link": "https://daringfireball.net/2026/12/anthropic_claude_spyware",
+   "source": "Daring Fireball",
+   "why": "Gruber's take on Anthropic disabling a device-fingerprinting module in Claude Desktop.",
+   "minutes": null,
+   "image": "https://daringfireball.net/graphics/df-wide-card.png",
+   "tags": [
+    "ai",
+    "apple",
+    "tech"
+   ],
+   "_at": "2026-12-29T12:08:05.858726-06:00"
+  },
+  {
+   "title": "Musk, Altman, Zuckerberg and others to testify in Congress on A.I. safety",
+   "link": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+   "source": "NYT",
+   "why": "First big hearing of the new Democratic-led House, set for February.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "ai",
+    "us-politics"
+   ],
+   "_at": "2026-12-29T12:08:05.858726-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "My surreal experience rounding Cape Horn",
+   "link": "https://www.youtube.com/watch?v=J0b9XLjC_ro",
+   "source": "Sailing With Phoenix",
+   "why": "Oliver's solo nonstop circumnavigation reaches Cape Horn.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "small-spaces"
+   ],
+   "_at": "2026-12-29T12:08:05.858726-06:00"
+  },
+  {
+   "title": "How 100-year-old hand tools still outperform modern ones in aviation",
+   "link": "https://www.youtube.com/watch?v=cUcsefww0VI",
+   "source": "Adam Savage's Tested",
+   "why": "Adam tours the Lincoln Standard J-1 biplane restoration at the Udvar-Hazy Center; a craft standout.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "design",
+    "film-tv"
+   ],
+   "_at": "2026-12-29T12:08:05.858726-06:00"
+  },
+  {
+   "title": "I tested Sonnet 5.6 vs Opus 5.6: when to use each model",
+   "link": "https://www.youtube.com/watch?v=zoQIBh8mDkA",
+   "source": "Nate B Jones",
+   "why": "Practical guide to which work goes to the cheaper model.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "ai"
+   ],
+   "_at": "2026-12-29T12:08:05.858726-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Dozens killed in Saudi strikes on Yemen port city of Mokha, Houthis say",
+   "link": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
+   "source": "NYT",
+   "why": "Saudi Arabia has not commented on the claims.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-yemen-mokha-1-wtcz/29int-yemen-mokha-1-wtcz-mediumSquareAt3X.jpg",
+   "tags": [
+    "world"
+   ],
+   "_at": "2026-12-29T12:08:05.858726-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Michael Tsai: Claude Apps and the Umber Finch data collection",
+   "link": "https://mjtsai.com/blog/2026/12/28/claude-apps-umber-finch-data-collection/",
+   "why": "Long-running Mac developer blog that collects and annotates links, in the Daring Fireball mold, with a deeper technical read on the Claude fingerprinting story.",
+   "found_via": "Daring Fireball",
+   "tags": [
+    "indie-web",
+    "apple"
+   ],
+   "_at": "2026-12-29T12:08:05.858726-06:00"
+  },
+  {
+   "name": "Barnes & Noble: Most Anticipated Science Fiction Books of 2027",
+   "link": "https://www.barnesandnoble.com/blog/the-most-anticipated-science-fiction-books-of-2027",
+   "why": "Includes Colin Meloy's climate/AI novel Cascadia and Chuck Palahniuk's first sci-fi, Galleria (Jan 19).",
+   "found_via": "Web search on 2027 sci-fi books",
+   "tags": [
+    "books"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0674/5433/7265/articles/4693_Blog_MostAnticipated_SciFi_Dec26.jpg?v=1797974551",
+   "_at": "2026-12-29T12:08:05.858726-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "METR: Anthropic alignment assessment (worst-case misalignment)",
+  "link": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+  "why": "The independent report behind the Redwood Research post Gruber linked; a rare primary-source look at how a lab's internal models are audited.",
+  "found_via": "Daring Fireball",
+  "tags": [
+   "ai",
+   "science"
+  ],
+  "image": "https://metr.org/assets/images/anthropic-alignment-assessment/share-card.png",
+  "_at": "2026-12-29T12:08:05.858726-06:00"
+ },
+ "skipped": 18
+}
