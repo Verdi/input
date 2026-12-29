@@ -1,0 +1,142 @@
+{
+ "at": "2026-12-29T17:07:54.653958-06:00",
+ "notes": "Cuba strikes still lead: public opinion and NYT fact-check. Also Meta AI chief leak and Putin's apology to Finland.",
+ "must_see": [
+  {
+   "title": "U.S. public is uneasy about Trump's latest military action in Cuba",
+   "link": "https://www.nytimes.com/2026/12/29/us/politics/cuba-us-attack-war-reactions.html",
+   "source": "NYT > Top Stories",
+   "why": "NYT reports he still has support, but many Americans distrust the growing list of countries struck in two years.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29nat-americans-voices-2-tmgw/29nat-americans-voices-2-tmgw-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-29T17:07:54.653958-06:00"
+  },
+  {
+   "title": "NYT fact-checks Trump's claims about the Cuba strikes",
+   "link": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
+   "source": "NYT > Top Stories",
+   "why": "Reporters used photos, satellite imagery and sources to test what the administration says about the attack.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/30/multimedia/29insider-cuba-facts-image/28int-cuba-live-promo630-hlbw-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "world"
+   ],
+   "_at": "2026-12-29T17:07:54.653958-06:00"
+  },
+  {
+   "title": "Putin apologizes for a missile that came down in Finland",
+   "link": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
+   "source": "NYT > Top Stories",
+   "why": "A rare apology from Putin has unsettled Finland while Europe is already on edge, says the NYT.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-findland-russia-01-gvtc/29int-findland-russia-01-gvtc-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-29T17:07:54.653958-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "Meta's AI chief, in leaked audio, says AI will replace founders",
+   "link": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+   "source": "NYT > Top Stories",
+   "why": "NYT on Alexandr Wang's blunt remarks at a private retreat; he called humans a slur and said AI will supplant them.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/00SCI-META-AI-01-vlph/00SCI-META-AI-01-vlph-mediumSquareAt3X.jpg",
+   "tags": [
+    "ai",
+    "tech"
+   ],
+   "_at": "2026-12-29T17:07:54.653958-06:00"
+  },
+  {
+   "title": "Recovering the Morris Worm source code after 38 years",
+   "link": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+   "source": "Waxy.org",
+   "why": "Waxy flags this account of finding the original 1988 worm code and rethinking what really took down the early Internet.",
+   "minutes": 8,
+   "image": null,
+   "tags": [
+    "tech",
+    "indie-web"
+   ],
+   "_at": "2026-12-29T17:07:54.653958-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "NASA U.S. Spacewalk 104",
+   "link": "https://www.youtube.com/watch?v=3af5fzL9pCg",
+   "source": "NASA",
+   "why": "Astronauts Anil Menon and Joshua Kutryk finish replacing a failed part outside the ISS.",
+   "minutes": null,
+   "image": "https://i4.ytimg.com/vi/3af5fzL9pCg/hqdefault.jpg",
+   "tags": [
+    "science"
+   ],
+   "_at": "2026-12-29T17:07:54.653958-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Corey Lewandowski got DHS badges through a 'high priority' request",
+   "link": "https://www.nytimes.com/2026/12/29/us/politics/corey-lewandowski-dhs-badge.html",
+   "source": "NYT > Top Stories",
+   "why": "NYT: he later flashed a federal credential after leaving government.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24dc-corey-lbjw/24dc-corey-lbjw-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-29T17:07:54.653958-06:00"
+  },
+  {
+   "title": "Mamdani wants NYC's minimum wage at $30",
+   "link": "https://www.nytimes.com/2026/12/29/nyregion/mamdani-nyc-minimum-wage-increase.html",
+   "source": "NYT > Top Stories",
+   "why": "His allies are frustrated that a scheduled increase was paused, per the NYT.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00met-minimum-wage-01-hqtw/00met-minimum-wage-01-hqtw-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-29T17:07:54.653958-06:00"
+  },
+  {
+   "title": "You can't reorder StandBy faces either",
+   "link": "https://support.apple.com/guide/iphone/use-standby-iph878d77632/ios",
+   "source": "Daring Fireball",
+   "why": "Daring Fireball's follow-up on Apple's missing ordering controls; read his full post.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "apple",
+    "design"
+   ],
+   "_at": "2026-12-29T17:07:54.653958-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Objective-See: Reverse engineering Claude Desktop's 'Umber Finch' code",
+   "link": "https://objective-see.org/blog/blog_0x8B.html",
+   "why": "Patrick Wardle's static analysis of what the Claude Mac app's anti-fraud code could collect: 37 candidate fields, no hype.",
+   "found_via": "MacRumors on the Claude spyware removal",
+   "tags": [
+    "tech",
+    "ai"
+   ],
+   "image": "https://objective-see.org/images/blog/blog_0x8B/preview.png",
+   "_at": "2026-12-29T17:07:54.653958-06:00"
+  }
+ ],
+ "wildcard": {},
+ "skipped": 10
+}
