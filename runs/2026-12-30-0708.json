@@ -1,0 +1,176 @@
+{
+ "at": "2026-12-30T07:08:38.451761-06:00",
+ "notes": "Big story: the U.S. strike on Cuba, now two days old: allies criticize it, Congress plans a vote next week.",
+ "must_see": [
+  {
+   "title": "U.S. attack on Cuba: Germany joins international criticism, warns against 'spheres of influence' (live updates)",
+   "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+   "source": "The Guardian",
+   "why": "The latest on the U.S. military strike on Cuba: allies are criticizing it, and the Guardian's live page tracks reactions and Washington's explanations.",
+   "minutes": [
+    "us-politics",
+    "world"
+   ],
+   "image": "https://i.guim.co.uk/img/media/dc3dd66e59c3b3d134f30634c4e5e536d68fb7c6/722_0_6804_5443/master/6804.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=e2401697ff936a85401bd55d036e8c67",
+   "tags": null,
+   "_at": "2026-12-30T07:08:38.451761-06:00"
+  },
+  {
+   "title": "Congress plans to vote next week on halting U.S. military action in Cuba",
+   "link": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
+   "source": "NYT",
+   "why": "Democrats say they will force a vote on ending the Cuba strikes, alongside one on the Iran war. This is the next step after the strike.",
+   "minutes": [
+    "us-politics",
+    "news"
+   ],
+   "image": null,
+   "tags": null,
+   "_at": "2026-12-30T07:08:38.451761-06:00"
+  },
+  {
+   "title": "Trump hosts Latin American leaders in Florida a day after Cuba strike",
+   "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html",
+   "source": "NYT",
+   "why": "Most leaders praised Trump; a few spoke out. It shows how the region is split.",
+   "minutes": [
+    "world",
+    "us-politics"
+   ],
+   "image": null,
+   "tags": null,
+   "_at": "2026-12-30T07:08:38.451761-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "I Negotiated the Deal Trump Just Blew Up. This Is Why He Did It.",
+   "link": "https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html",
+   "source": "NYT Opinion",
+   "why": "A former negotiator of the earlier deal argues Trump treats Iran and Cuba as permanent enemies. This is the one analysis piece on the Cuba strike worth reading.",
+   "minutes": [
+    "us-politics",
+    "world"
+   ],
+   "image": "https://static01.nyt.com/images/2027/01/03/multimedia/30rhodes1-vtlj/30rhodes1-vtlj-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-30T07:08:38.451761-06:00"
+  },
+  {
+   "title": "How a far-right president in France would deliver a new kind of shock to Europe",
+   "link": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html",
+   "source": "NYT",
+   "why": "What a Marine Le Pen win would mean for the EU, set up ahead of the French presidential race.",
+   "minutes": [
+    "world",
+    "news"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-france-europe-01-cvfm/30int-france-europe-01-cvfm-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-30T07:08:38.451761-06:00"
+  },
+  {
+   "title": "A spy warning, Trump's silence and the undoing of Nvidia CEO Jensen Huang",
+   "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
+   "source": "NYT",
+   "why": "A big tech-power story: an investigation tied to Megaspeed and Nvidia chip exports that put the CEO at the center.",
+   "minutes": [
+    "tech",
+    "ai"
+   ],
+   "image": "https://static01.nyt.com/images/2027/01/03/business/30biz-jensen-alice-fall-lead/30biz-jensen-alice-fall-lead-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-30T07:08:38.451761-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "Dracula (1931) trailer in stereoscopic 3D, for Vision Pro and Quest",
+   "link": "https://www.youtube.com/watch?v=sJcbrgCKRf8",
+   "source": "Spatial 3D Cinema",
+   "why": "A short 3D conversion of the classic Lugosi trailer, ready to watch in your headset. Fun for the film history and the spatial format.",
+   "minutes": [
+    "film-tv",
+    "vr180"
+   ],
+   "image": null,
+   "tags": null,
+   "_at": "2026-12-30T07:08:38.451761-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Russia strikes Ukrainian cities hours before a truce, again",
+   "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-cease-fire.html",
+   "source": "NYT",
+   "why": "At least nine regions lost power as Russia hit the grid.",
+   "minutes": [
+    "world"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-strikes-01-khgb/30int-ukraine-strikes-01-khgb-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-30T07:08:38.451761-06:00"
+  },
+  {
+   "title": "California braces for its messiest stretch yet; some cities cancel New Year's Eve events",
+   "link": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html",
+   "source": "NYT",
+   "why": "Atmospheric river with rain and snow warnings.",
+   "minutes": [
+    "news"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30wea-socalstorm-tpkf/30wea-socalstorm-tpkf-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-30T07:08:38.451761-06:00"
+  },
+  {
+   "title": "D.S.A. praises the Cuban government as an 'example', and some Democrats wince",
+   "link": "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html",
+   "source": "NYT",
+   "why": "Democratic fallout from the Cuba strike.",
+   "minutes": [
+    "us-politics"
+   ],
+   "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30pol-dsa-cuba-01-zwft/30pol-dsa-cuba-01-zwft-mediumSquareAt3X.jpg",
+   "tags": null,
+   "_at": "2026-12-30T07:08:38.451761-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "DaVinci Resolve 21.1 adds Canon EOS VR clip import and Apple Immersive tools",
+   "link": "https://www.newsshooter.com/2026/09/07/blackmagic-design-davinci-resolve-21-1/",
+   "why": "Resolve 21.1 can import Canon EOS VR clips into VR180 workflows, swap eyes on stereo clips, and has Apple Immersive color and edge-blending options. It matters for your own VR180 edits.",
+   "found_via": "Web search on Resolve immersive workflow",
+   "tags": [
+    "filmmaking",
+    "vr180"
+   ],
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/09/Screenshot-2026-09-08-at-14.09.22.jpg",
+   "_at": "2026-12-30T07:08:38.451761-06:00"
+  },
+  {
+   "name": "Hot Chip: A Long Way From Kansas (Jan 8, 2027), with the single 'Random Violence'",
+   "link": "https://www.babystepmagazine.com/single-post/hot-chip-announce-new-album-a-long-way-from-kansas-and-share-tribute-single-random-violence",
+   "why": "Ninth album from the band closest to LCD Soundsystem in your library. The single is a tribute to the late Glasgow DJ JD Twitch, and its video features a morris dancing side.",
+   "found_via": "Web search on January 2027 albums",
+   "tags": [
+    "music"
+   ],
+   "image": "https://static.wixstatic.com/media/404832_4ca20da785a946ddbad077ff88dc4def~mv2.jpg/v1/fill/w_663,h_442,al_c,q_80/404832_4ca20da785a946ddbad077ff88dc4def~mv2.jpg",
+   "_at": "2026-12-30T07:08:38.451761-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Mogwai: 'Underground' with Iggy Pop (from the Happy Tears compilation, Jan 8)",
+  "link": "https://stereogum.com/2513109/mogwai-underground-feat-iggy-pop/music",
+  "why": "The Scottish instrumental band gets Iggy Pop, a Bowie-circle figure, to sing. It's the one new song on their 30-year compilation, and the lyrics are rough.",
+  "found_via": "Web search on 2027 album announcements",
+  "tags": [
+   "music"
+  ],
+  "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/09/Mogwai-Happy-Tears.jpeg",
+  "_at": "2026-12-30T07:08:38.451761-06:00"
+ },
+ "skipped": 6
+}
