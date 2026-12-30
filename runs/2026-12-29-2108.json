@@ -1,0 +1,138 @@
+{
+ "at": "2026-12-29T21:08:49.438824-06:00",
+ "notes": "Cuba strikes still lead the news: UN clash and Europe distancing itself. Google says Gemini code was stolen.",
+ "must_see": [
+  {
+   "title": "U.S. defends Cuba strikes at the UN as China, Russia and allies criticize",
+   "link": "https://www.youtube.com/watch?v=b6VvaaGEUXw",
+   "source": "PBS NewsHour",
+   "why": "Newest turn in the Cuba story: the U.S. stands by the strikes at an emergency UN meeting while world leaders object.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "us-politics",
+    "world"
+   ],
+   "_at": "2026-12-29T21:08:49.438824-06:00"
+  },
+  {
+   "title": "What the U.S. demanded from Cuba before launching its attack",
+   "link": "https://www.youtube.com/watch?v=7CyCNd6W-0w",
+   "source": "PBS NewsHour",
+   "why": "Explains what was asked of Havana before the strikes, which the earlier coverage skipped.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "us-politics",
+    "world"
+   ],
+   "_at": "2026-12-29T21:08:49.438824-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "Gruber on Alexandr Wang's leaked 'Humans Are So Stupid' remarks",
+   "link": "https://daringfireball.net/linked/2026/12/29/wang-humans-are-so-stupid",
+   "source": "Daring Fireball",
+   "why": "Gruber's own take on the NYT story about Meta's AI chief: the slur is a distraction from the point about AI labs hollowing out society.",
+   "minutes": null,
+   "image": "https://daringfireball.net/graphics/df-wide-card.png",
+   "tags": [
+    "ai",
+    "tech"
+   ],
+   "_at": "2026-12-29T21:08:49.438824-06:00"
+  },
+  {
+   "title": "Google says an attacker stole code for two Gemini models",
+   "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "source": "Google",
+   "why": "A stolen employee credential let someone copy Gemini code from a test environment. Google says no model tampering or customer data exposure.",
+   "minutes": null,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.width-1300.jpg",
+   "tags": [
+    "ai",
+    "tech"
+   ],
+   "_at": "2026-12-29T21:08:49.438824-06:00"
+  },
+  {
+   "title": "Xi Jinping is creating a succession crisis for China",
+   "link": "https://www.nytimes.com/2026/12/29/opinion/china-purges-xi-jinping.html",
+   "source": "NYT Opinion",
+   "why": "Argues the military purges leave no clear successor and a risky power vacuum.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30gewirtz-pfqk/30gewirtz-pfqk-mediumSquareAt3X-v2.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-29T21:08:49.438824-06:00"
+  }
+ ],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "Trump's effort to link U.S. protesters to Cuba reflects a broader anti-left drive",
+   "link": "https://www.nytimes.com/2026/12/29/us/politics/trump-cuba-protesters-anti-left.html",
+   "source": "NYT",
+   "why": "",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29dc-cuba-blm-jwkl/29dc-cuba-blm-jwkl-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-29T21:08:49.438824-06:00"
+  },
+  {
+   "title": "HBO's 'Harry Potter' is a huge hit. The Rowling boycott is not.",
+   "link": "https://www.nytimes.com/2026/12/29/business/media/hbo-harry-potter-jk-rowling.html",
+   "source": "NYT",
+   "why": "",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "film-tv"
+   ],
+   "_at": "2026-12-29T21:08:49.438824-06:00"
+  },
+  {
+   "title": "A houseboat floated into Logan Airport in Boston",
+   "link": "https://www.nytimes.com/2026/12/29/us/houseboat-logan-airport-boston.html",
+   "source": "NYT",
+   "why": "",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29nat-houseboat-lbct/29nat-houseboat-lbct-mediumSquareAt3X.jpg",
+   "tags": [
+    "news"
+   ],
+   "_at": "2026-12-29T21:08:49.438824-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Justin Chang (NPR): the best films of 2026 are international",
+   "link": "https://www.stlpr.org/npr/2026-12-11/in-a-disappointing-year-for-hollywood-international-films-are-the-best-of-2026",
+   "why": "A top 10 led by Hamaguchi's All of a Sudden and Possible Love, with documentaries and a French debut. A good watchlist if Hollywood left you cold.",
+   "found_via": "Web search on year-end film lists",
+   "tags": [
+    "film-tv"
+   ],
+   "image": "https://npr.brightspotcdn.com/dims4/default/13cc500/2147483647/strip/true/crop/3749x1968+0+70/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnpr.brightspotcdn.com%2Fdims3%2Fdefault%2Fstrip%2Ffalse%2Fcrop%2F3749x2109%200%200%2Fresize%2F3749x2109%21%2Fquality%2F85%2Fformat%2Fwebp%2F%3Furl%3Dhttps%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb4%2F35%2F9302529c42e094ce4d5a4be3d829%2Ffreshair-top10-2026.jpg",
+   "_at": "2026-12-29T21:08:49.438824-06:00"
+  },
+  {
+   "name": "The Film Stage: Top 50 Films of 2026",
+   "link": "https://thefilmstage.com/the-film-stages-top-50-films-of-2026/",
+   "why": "Ranks You Can See Everything (Fielder/Oppenheim) first, then All of a Sudden, Everytime and James Gray's Paper Tiger. Blurbs for the top 25.",
+   "found_via": "Web search on year-end film lists",
+   "tags": [
+    "film-tv"
+   ],
+   "image": "https://thefilmstage.com/wp-content/uploads/2026/12/The-Best-Films-of-2026.jpg",
+   "_at": "2026-12-29T21:08:49.438824-06:00"
+  }
+ ],
+ "wildcard": {},
+ "skipped": 8
+}
