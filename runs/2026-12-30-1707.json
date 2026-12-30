@@ -1,0 +1,89 @@
+{
+ "at": "2026-12-30T17:07:49.857381-06:00",
+ "notes": "Quiet Wednesday. AI and encryption, a Meta AI chief controversy, and year-end lists.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "N.S.A. warns A.I. could soon crack weaker encryption",
+   "link": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html",
+   "source": "NYT",
+   "why": "The N.S.A. says hackers could use A.I. to break messaging and banking encryption unless security is upgraded.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30dc-encryption-tmkq/30dc-encryption-tmkq-mediumSquareAt3X.jpg",
+   "tags": [
+    "ai",
+    "tech",
+    "news"
+   ],
+   "_at": "2026-12-30T17:07:49.857381-06:00"
+  }
+ ],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "UploadVR Best of VR 2026 winners: Into The Radius 2 is Game of the Year",
+   "link": "https://www.uploadvr.com/uploadvr-gaming-awards-2026-winners/",
+   "source": "UploadVR",
+   "why": "A quick scan of the year in VR games.",
+   "minutes": null,
+   "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/winners-announced.png",
+   "tags": [
+    "games",
+    "vr180"
+   ],
+   "_at": "2026-12-30T17:07:49.857381-06:00"
+  },
+  {
+   "title": "Meta's AI chief apologizes for calling humans 'stupid' and using a slur",
+   "link": "https://www.macrumors.com/2026/12/30/meta-ai-chief-ai-comments/",
+   "source": "MacRumors",
+   "why": "Alexandr Wang apologized after remarks in a 45-minute discussion.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/12/meta-muse.jpg",
+   "tags": [
+    "ai",
+    "tech"
+   ],
+   "_at": "2026-12-30T17:07:49.857381-06:00"
+  },
+  {
+   "title": "Trump signs ban on prediction-market bets on war and death",
+   "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+   "source": "The Verge",
+   "why": "New law widens the CFTC contract bans.",
+   "minutes": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-30T17:07:49.857381-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Culture Fix: Most anticipated albums of 2027",
+   "link": "https://www.culturefix.co.uk/the-most-anticipated-albums-of-2027/",
+   "why": "Lists a new Bj\u00f6rk, Lana Del Rey and Blondie's High Noon (Feb 26), plus Charlotte Cardin on Jan 29.",
+   "found_via": "Web search on 2027 albums",
+   "tags": [
+    "music"
+   ],
+   "image": "https://www-static.culturefix.co.uk/wp-content/uploads/2026/12/cover-photo-1.jpg?media=1798535033",
+   "_at": "2026-12-30T17:07:49.857381-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Hyperallergic: Our favorite art books of 2026",
+  "link": "https://hyperallergic.com/our-favorite-art-books-of-2026/",
+  "why": "A critics' list of the year's best art books, plus news of the PLAYBACK counterfair.",
+  "found_via": "Web search on art books",
+  "tags": [
+   "art",
+   "books"
+  ],
+  "image": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/size/w1200/2026/12/_Zucker_Cover_Image-E1_brightness10_rev-1-1.jpg",
+  "_at": "2026-12-30T17:07:49.857381-06:00"
+ },
+ "skipped": 8
+}
