@@ -1,0 +1,137 @@
+{
+ "at": "2026-12-31T17:07:45.561872-06:00",
+ "notes": "Year-end Thursday: Trump weighs Iran escalation, new tariffs on Canadian cars, Zeldin named acting U.N. ambassador.",
+ "must_see": [
+  {
+   "title": "Trump to raise tariffs on Canadian cars, reigniting trade war",
+   "link": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+   "source": "NYT",
+   "why": "Trump says he will follow through on an August threat. Democrats are preparing to try to undo his duties.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/31/multimedia/00dc-hfo-canada-tariffs-qjvh/00dc-hfo-canada-tariffs-qjvh-mediumSquareAt3X.jpg",
+   "tags": [
+    "news",
+    "us-politics"
+   ],
+   "_at": "2026-12-31T17:07:45.561872-06:00"
+  },
+  {
+   "title": "As Trump weighs escalation against Iran, some Republicans warn him not to",
+   "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-republicans-iran-war-divisions.html",
+   "source": "NYT",
+   "why": "The Iran war has split the GOP and was a liability in the midterms. Tensions are rising again.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31pol-gop-iran-qkvg/31pol-gop-iran-qkvg-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "world"
+   ],
+   "_at": "2026-12-31T17:07:45.561872-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "How Tehran's secret plans, and a critical mistake, reshaped the Iran war",
+   "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
+   "source": "NYT",
+   "why": "Reconstructs how the opening strike killed Khamenei and how the regime's response unfolded.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-iran-militaryplanning-01-pmbl/31int-iran-militaryplanning-01-pmbl-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-31T17:07:45.561872-06:00"
+  },
+  {
+   "title": "The Ten Badge Commandments",
+   "link": "https://daringfireball.net/2026/12/the_ten_badge_commandments",
+   "source": "Daring Fireball",
+   "why": "Gruber on Rands's rules for notification badges. Useful to anyone designing apps.",
+   "minutes": null,
+   "image": "https://daringfireball.net/graphics/df-wide-card.png",
+   "tags": [
+    "design",
+    "apple"
+   ],
+   "_at": "2026-12-31T17:07:45.561872-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "Here is what it will take to remove Trump",
+   "link": "https://www.youtube.com/watch?v=0Dr3gPv22Cw",
+   "source": "Takes by Jamelle Bouie",
+   "why": "Bouie argues it would take something like a general strike to pressure Republicans.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-31T17:07:45.561872-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Trump chooses EPA's Lee Zeldin as acting U.N. ambassador",
+   "link": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html",
+   "source": "NYT",
+   "why": "Starts serving immediately, per Trump's social media post.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-zeldin-gwvh/31dc-zeldin-gwvh-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-31T17:07:45.561872-06:00"
+  },
+  {
+   "title": "Netanyahu refuses to leave the prime minister's home, forcing Eisenkot to stay at a hotel",
+   "link": "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html",
+   "source": "NYT",
+   "why": "An odd handover in Israel.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Israel-Residence-01-cwzt/31int-Israel-Residence-01-cwzt-mediumSquareAt3X.jpg",
+   "tags": [
+    "world"
+   ],
+   "_at": "2026-12-31T17:07:45.561872-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Kelsey Lu: So Help Me God (World Cafe interview)",
+   "link": "https://xpn.org/kelsey-lu-faces-a-reckoning-on-so-help-me-god/",
+   "why": "First album in seven years, art-pop and chamber pop. Lu talks about losing their cello and a strict religious upbringing. Fits the Weyes Blood and Mitski side of your library.",
+   "found_via": "Web search on art-pop albums of 2026",
+   "tags": [
+    "music"
+   ],
+   "image": "https://xpn.org/wp-content/uploads/2026/09/KelseyLu.webp",
+   "_at": "2026-12-31T17:07:45.561872-06:00"
+  },
+  {
+   "name": "Rands in Repose: 10 Badge Commandments",
+   "link": "https://randsinrepose.com/archives/badge-commandments/",
+   "why": "The original post behind today's Daring Fireball item. Rands is a long-running personal blog on software and design.",
+   "found_via": "Daring Fireball outbound link",
+   "tags": [
+    "indie-web",
+    "design"
+   ],
+   "image": "https://randsinrepose.com/wp-content/uploads/2026/12/badge-commandments.png",
+   "_at": "2026-12-31T17:07:45.561872-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Atlas Sound: Thanatos (The Fire Note review)",
+  "link": "https://thefirenote.com/reviews/atlas-sound-thanatos-album-review/",
+  "why": "Bradford Cox's first Atlas Sound album in 15 years, out on 4AD, made alone in his attic on a Tascam eight-track. Dreamy and doomy, close to Beach House and Cocteau Twins.",
+  "found_via": "Web search on Atlas Sound",
+  "tags": [
+   "music"
+  ],
+  "image": "https://thefirenote.com/wp-content/uploads/2026/12/atlas-sound-thanatos-1024x1024.avif",
+  "_at": "2026-12-31T17:07:45.561872-06:00"
+ },
+ "skipped": 10
+}
