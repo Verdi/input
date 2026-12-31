@@ -1,0 +1,137 @@
+{
+ "at": "2026-12-31T12:08:12.368125-06:00",
+ "notes": "New Year's Eve. Iran war: Tehran says it is ready as Trump weighs renewed strikes.",
+ "must_see": [
+  {
+   "title": "Iran says it is 'ready for war' as Trump considers renewed strikes",
+   "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
+   "source": "NYT",
+   "why": "Iran's foreign minister Abbas Araghchi answers reports that President Trump is weighing new military action; this is the latest turn in the war.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Iran-Reaction-gthz/31int-Iran-Reaction-gthz-mediumSquareAt3X.jpg",
+   "tags": [
+    "news",
+    "world",
+    "us-politics"
+   ],
+   "_at": "2026-12-31T12:08:12.368125-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "Cars and Income in New York City",
+   "link": "https://daringfireball.net/linked/2026/12/31/healy-nyc-cars-and-income",
+   "source": "Daring Fireball",
+   "why": "Kieran Healy's data visualization of car ownership and income in NYC, with Gruber's note on it.",
+   "minutes": null,
+   "image": "https://daringfireball.net/graphics/df-wide-card.png",
+   "tags": [
+    "design",
+    "indie-web"
+   ],
+   "_at": "2026-12-31T12:08:12.368125-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "\"The color has to suit the painting\": Peter Doig, Julie Mehretu and 9 more painters on color",
+   "link": "https://www.youtube.com/watch?v=1qNKkABPhnU",
+   "source": "Louisiana Channel",
+   "why": "Eleven serious painters describe how they mix, layer and place color.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "art"
+   ],
+   "_at": "2026-12-31T12:08:12.368125-06:00"
+  },
+  {
+   "title": "How To Get Better Work Out Of GPT-6.3 Astra: Put Gemini 4 Neon In Charge",
+   "link": "https://www.youtube.com/watch?v=wsTKtx5yhV4",
+   "source": "Nate B Jones",
+   "why": "A concrete test of one AI model managing another's agent team, and what it changes for how you assign work.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "ai"
+   ],
+   "_at": "2026-12-31T12:08:12.368125-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Federal planning board meets on New Year's Eve to rush approval of Trump's construction projects",
+   "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
+   "source": "NYT",
+   "why": "The vote comes days before Democrats take control of the House.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31xp-dc-planning-01-lfpz/31xp-dc-planning-01-lfpz-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-31T12:08:12.368125-06:00"
+  },
+  {
+   "title": "Why you should update your iPhone before the new year",
+   "link": "https://www.macrumors.com/2026/12/31/why-should-update-iphone-before-new-year/",
+   "source": "MacRumors",
+   "why": "Hackers are quickly building exploits that need no tap or download.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/03/apple-lock-security-bug-vulnerability-fix-privacy.jpg",
+   "tags": [
+    "apple",
+    "tech"
+   ],
+   "_at": "2026-12-31T12:08:12.368125-06:00"
+  },
+  {
+   "title": "What macOS would look like if Apple had bought Be instead of NeXT",
+   "link": "https://www.macrumors.com/2026/12/31/what-macos-would-look-like-if-apple-bought-be/",
+   "source": "MacRumors",
+   "why": "A BeOS theme for RetroMac, a fun what-if for design nerds.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/12/retromac-mac-os-x-beos.png",
+   "tags": [
+    "apple",
+    "design"
+   ],
+   "_at": "2026-12-31T12:08:12.368125-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Maggie Appleton's digital garden",
+   "link": "https://maggieappleton.com/garden",
+   "why": "A well-known personal site of essays, notes and talks on design and AI, a model of the indie web done well. Newest item is a talk, 'Speculative Design in Unreasonable Times'.",
+   "found_via": "Web search on personal sites",
+   "tags": [
+    "indie-web",
+    "design"
+   ],
+   "image": "https://maggieappleton.com/og.png?title=The+Garden+of+Maggie+Appleton&description=A+growing+collection+of+essays%2C+notes%2C+talks%2C+podcasts%2C+and+half-baked+explorations%2C+gathered+and+tended+over+time.",
+   "_at": "2026-12-31T12:08:12.368125-06:00"
+  },
+  {
+   "name": "Sight and Sound: the best films of 2026 (critics' poll)",
+   "link": "https://www.bfi.org.uk/sight-and-sound/polls/best-films-2026-all-votes",
+   "why": "132 critics' ballots; Pawlikowski's Fatherland leads, with Hamaguchi's All of a Sudden close behind. A watchlist outside the usual award contenders.",
+   "found_via": "Web search on year-end film lists",
+   "tags": [
+    "film-tv"
+   ],
+   "image": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2026-11/Fatherland-05+copy_0.jpg/1200x630-cropped/Fatherland-05+copy_0.jpg",
+   "_at": "2026-12-31T12:08:12.368125-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Becky Chambers: As You Wake, Break the Shell",
+  "link": "https://www.otherscribbles.com/news/2026/9/25/a-great-big-pre-launch-update",
+  "why": "Her new novel (out Oct 13, 2026) opens a two-book series in a new setting. Gentle, humane sci-fi.",
+  "found_via": "Web search on new sci-fi novels",
+  "tags": [
+   "books"
+  ],
+  "_at": "2026-12-31T12:08:12.368125-06:00"
+ },
+ "skipped": 10
+}
