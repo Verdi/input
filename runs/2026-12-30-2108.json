@@ -1,0 +1,74 @@
+{
+ "at": "2026-12-30T21:08:53.456348-06:00",
+ "notes": "Trump weighing a new round of major strikes on Iran; otherwise a quiet New Year's Eve run.",
+ "must_see": [
+  {
+   "title": "Trump weighing new round of major strikes against Iran",
+   "link": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
+   "source": "NYT > Top Stories",
+   "why": "NYT reports administration officials met on options and Israel's military is on high alert. No final decision yet; timing and scale are unclear.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30dc-trump-iran-gkmh/30dc-trump-iran-gkmh-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-30T21:08:53.456348-06:00"
+  }
+ ],
+ "read": [],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "Rose Parade postponed for the first time ever as storms hit Southern California",
+   "link": "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html",
+   "source": "NYT > Top Stories",
+   "why": "Organizers expect to hold the Pasadena parade one day later.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/30/multimedia/00nat-rose-parade-HFO-jwzq/00nat-rose-parade-HFO-jwzq-mediumSquareAt3X.jpg",
+   "tags": [
+    "news"
+   ],
+   "_at": "2026-12-30T21:08:53.456348-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Issy Wood: self-portraits at the National Portrait Gallery (Art Newspaper interview)",
+   "link": "https://www.theartnewspaper.com/2026/10/14/theyre-not-candid-snapshots-of-me-at-all-issy-wood-on-her-intimate-self-portraits-at-londons-national-portrait-gallery",
+   "why": "A painter on why her phone-selfie portraits are deliberate, 'consensual' images rather than snapshots. The show runs to 28 Feb 2027. Note: the interview is from October.",
+   "found_via": "Web search on Louisiana Channel interviews",
+   "tags": [
+    "art"
+   ],
+   "image": "https://cdn.sanity.io/images/cxgd3urn/production/4bc518aecd65530a335dd1d2674379627ace6904-1470x934.png?rect=0,26,1470,882&w=1200&h=720&q=85&fit=crop&auto=format",
+   "_at": "2026-12-30T21:08:53.456348-06:00"
+  },
+  {
+   "name": "Forrest Brazeal: Paradox Inc. (debut novel)",
+   "link": "https://forrestbrazeal.com/",
+   "why": "Silicon Valley time-travel satire, 'talking about AI without talking about AI'. Blurbed by Andy Weir; Universal has optioned it. Out in January 2027 (the site lists both Jan 5 and Jan 27).",
+   "found_via": "Web search on new sci-fi books for 2027",
+   "tags": [
+    "books",
+    "ai"
+   ],
+   "image": "https://forrestbrazeal.com/images/paradox-inc-cover.jpg",
+   "_at": "2026-12-30T21:08:53.456348-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "FIVARS 2027: immersive stories festival, Los Angeles",
+  "link": "https://fivars.net/",
+  "why": "A festival of VR, 360 and spatial storytelling. It runs Feb 22 to Mar 9, 2027, and the 2026 official selections are listed on the site. It's a good place to find VR180 makers.",
+  "found_via": "Web search on immersive film premieres",
+  "tags": [
+   "vr180",
+   "filmmaking"
+  ],
+  "image": "https://fivars.net/wp-content/uploads/2021/11/Draft-FIVARS-awards.png",
+  "_at": "2026-12-30T21:08:53.456348-06:00"
+ },
+ "skipped": 2
+}
