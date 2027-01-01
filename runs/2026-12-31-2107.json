@@ -1,0 +1,127 @@
+{
+ "at": "2026-12-31T21:07:46.800412-06:00",
+ "notes": "New Year's Eve, slow feeds. Roberts warns on political influence over the Court; Newsom and California news; NSA warning on AI.",
+ "must_see": [
+  {
+   "title": "Chief Justice warns of 'inappropriate political influence' over the Supreme Court",
+   "link": "https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html",
+   "source": "NYT",
+   "why": "Roberts' year-end message is a rare public warning about pressure on the Court, set against the Trump administration fights.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-scotus-mktv/31dc-scotus-mktv-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-31T21:07:46.800412-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "Newsom opts California into Trump's federal school choice program",
+   "link": "https://www.nytimes.com/2026/12/31/us/newsom-california-trump-school-vouchers.html",
+   "source": "NYT",
+   "why": "A surprising move from a Democratic governor who is likely running for president.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28nat-newsom-vouchers-qwtk/28nat-newsom-vouchers-qwtk-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2026-12-31T21:07:46.800412-06:00"
+  },
+  {
+   "title": "California Supreme Court rejects Newsom's request to clear death row",
+   "link": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html",
+   "source": "NYT",
+   "why": "The state's top court blocks a sweeping commutation plan. It's the first big legal fight of Newsom's last year in office.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00nat-ca-commutations-hfo-1-gptc/00nat-ca-commutations-hfo-1-gptc-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2026-12-31T21:07:46.800412-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "NSA issues rare public warning on AI's threat to digital security",
+   "link": "https://www.youtube.com/watch?v=2W8ctFRgR5k",
+   "source": "PBS NewsHour",
+   "why": "A short, plain explainer of the NSA warning that AI could crack weaker encryption.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "ai",
+    "tech"
+   ],
+   "_at": "2026-12-31T21:07:46.800412-06:00"
+  },
+  {
+   "title": "Local AI ep.1: Why? if not for Pics, Vids or Code",
+   "link": "https://www.youtube.com/watch?v=nB6zZOjdHlg",
+   "source": "Space Design Warehouse",
+   "why": "Start of a series on running AI on your own hardware, from a channel you already follow.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "ai",
+    "tech"
+   ],
+   "_at": "2026-12-31T21:07:46.800412-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Canadian auto industry, battered by Trump tariffs, prepares for new ones",
+   "link": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+   "source": "NYT",
+   "why": "How Canada is bracing for the new car tariffs.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-canada-trade-01-lpqh/01int-canada-trade-01-lpqh-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2026-12-31T21:07:46.800412-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Tapestry by CyArk: 3D heritage tours in your browser or headset",
+   "link": "https://tapestry.cyark.org/",
+   "why": "Free guided 3D tours of Petra, Cliff Palace and other sites, now with 13 tours in VR on Quest and Vision Pro. Fixed viewpoints, but the scans are beautiful.",
+   "found_via": "UploadVR",
+   "tags": [
+    "vr180",
+    "science"
+   ],
+   "image": "https://cyarkpublicdata.blob.core.windows.net/public/front_banners/Cyark_Banner_Tapestry.jpg",
+   "_at": "2026-12-31T21:07:46.800412-06:00"
+  },
+  {
+   "name": "Eli Corti\u00f1as: For An Army of Lovers Cannot Fail (online, to Feb 16)",
+   "link": "https://www.artrabbit.com/events/for-an-army-of-lovers-cannot-fail",
+   "why": "Five video works by the Berlin artist on how moving images shape memory and power. Shown online on CIFRA.",
+   "found_via": "Web search on online video art",
+   "tags": [
+    "art",
+    "film-tv"
+   ],
+   "_at": "2026-12-31T21:07:46.800412-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "FVU Watch: free new moving-image commissions (FVU New Takes)",
+  "link": "https://jerwood.org/news/162/",
+  "why": "Six UK artists each made a new film, and they are released free online one by one. Hantao Li's Giants' Anatomy is already up.",
+  "found_via": "Web search on free artist film",
+  "tags": [
+   "art",
+   "filmmaking"
+  ],
+  "image": "https://static-assets.artlogic.net/w_500,h_500,c_fill,f_auto,fl_lossy,q_auto/ws-jerwood/usr/images/news/images/162/hantao-li-giants-anatomy-2026-.-film-still.-courtesy-of-the-artist.13-2-.jpg",
+  "_at": "2026-12-31T21:07:46.800412-06:00"
+ },
+ "skipped": 12
+}
