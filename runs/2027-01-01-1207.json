@@ -1,0 +1,124 @@
+{
+ "at": "2027-01-01T12:07:44.353243-06:00",
+ "notes": "Slow New Year's Day. No single big story on the front pages; domestic politics and the public domain class of 2027.",
+ "must_see": [],
+ "read": [
+  {
+   "title": "Mamdani ran on big promises. How has he done so far?",
+   "link": "https://www.nytimes.com/2027/01/01/nyregion/mamdani-campaign-promises-report-card.html",
+   "source": "NYT",
+   "why": "A promise-by-promise report card on New York's new mayor as his term begins.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/mamdani-promises-top-tbgv/mamdani-promises-top-tbgv-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "news"
+   ],
+   "_at": "2027-01-01T12:07:44.353243-06:00"
+  },
+  {
+   "title": "The role of Trump's trustees in the Kennedy Center chaos",
+   "link": "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html",
+   "source": "NYT",
+   "why": "Explains who is steering the Kennedy Center's upheaval and how the board got there.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/12/30/multimedia/00dc-kc-board-pvbh/00dc-kc-board-pvbh-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "art"
+   ],
+   "_at": "2027-01-01T12:07:44.353243-06:00"
+  }
+ ],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "These will be Apple's first new products of 2027",
+   "link": "https://www.macrumors.com/2027/01/01/apple-first-2027-products/",
+   "source": "MacRumors",
+   "why": "Gurman expects iPhone 18e, a cheaper iPad and MacBook Air updates in Feb or March.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/12/Apple-Logo-Glow.jpg",
+   "tags": [
+    "apple"
+   ],
+   "_at": "2027-01-01T12:07:44.353243-06:00"
+  },
+  {
+   "title": "Israeli strikes kill 14 people in Gaza, health officials say",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+   "source": "NYT",
+   "why": "Gaza health officials report 14 dead in Israeli strikes.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01Gaza-strikes-01-lmjc/01Gaza-strikes-01-lmjc-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2027-01-01T12:07:44.353243-06:00"
+  },
+  {
+   "title": "Before deadly Kashmir avalanche, villagers warned of danger above them",
+   "link": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+   "source": "NYT",
+   "why": "Villagers had warned of the danger before the avalanche.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-india-avalanche-4-kbfm/01int-india-avalanche-4-kbfm-mediumSquareAt3X.jpg",
+   "tags": [
+    "world",
+    "news"
+   ],
+   "_at": "2027-01-01T12:07:44.353243-06:00"
+  },
+  {
+   "title": "California storm: Altadena tornado flips a trailer with its owner inside",
+   "link": "https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html",
+   "source": "NYT",
+   "why": "Part of the powerful Southern California storm.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01nat-tornado-trailer-glkw/01nat-tornado-trailer-glkw-mediumSquareAt3X.jpg",
+   "tags": [
+    "news"
+   ],
+   "_at": "2027-01-01T12:07:44.353243-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "The Public Domain Review: Entering the Public Domain in 2027",
+   "link": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+   "why": "A December countdown of 31 creators and works freeing up today, from City Lights and M to Pollock, Brecht and Milne, with a clear guide to the different country rules.",
+   "found_via": "The Verge on Dracula and Frankenstein entering the public domain",
+   "tags": [
+    "art",
+    "film-tv"
+   ],
+   "image": "https://pdr-assets.b-cdn.net/features/countdown/2027/2027-opengraph.jpg",
+   "_at": "2027-01-01T12:07:44.353243-06:00"
+  },
+  {
+   "name": "Nylon: 7 albums to look forward to in 2027",
+   "link": "https://www.nylon.com/entertainment/new-albums-2027-julien-baker-beabadoobee",
+   "why": "Julien Baker (boygenius) has This World or the Next due Feb 12; Clairo, Big Thief and Lana Del Rey records are also on the way.",
+   "found_via": "Web search on 2027 album announcements",
+   "tags": [
+    "music"
+   ],
+   "image": "https://imgix.bustle.com/uploads/image/2026/12/23/cfe5c142/photo-collagepng-20.jpg?w=1200&h=630&fit=crop&crop=faces&fm=jpg",
+   "_at": "2027-01-01T12:07:44.353243-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Open Culture: what's entering the public domain in 2027",
+  "link": "https://openculture.com/2026/12/whats-entering-the-public-domain-in-2027.html",
+  "why": "A way to use the freedom today: Chaplin's City Lights, Dracula, Frankenstein and the Marx Brothers are now free to watch, remix and reuse.",
+  "found_via": "Web search on Public Domain Day 2027",
+  "tags": [
+   "film-tv",
+   "art"
+  ],
+  "image": "https://cdn8.openculture.com/2026/12/29225644/Public-Domain-Day-2027-Montage-CC-BY-4-FINAL-1024x576.png",
+  "_at": "2027-01-01T12:07:44.353243-06:00"
+ },
+ "skipped": 8
+}
