@@ -1,0 +1,137 @@
+{
+ "at": "2027-01-01T17:07:59.339842-06:00",
+ "notes": "Slow New Year's Day. Trade war with Canada escalates; storms in California; a few discoveries.",
+ "must_see": [
+  {
+   "title": "Trump raises tariffs on Canadian autos as Carney weighs pushing back",
+   "link": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+   "source": "NYT",
+   "why": "The White House is escalating the trade war with Canada. The NYT reports many Canadians would rather stand firm than give in.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01int-canada-carney-tariffs-lvtk/01int-canada-carney-tariffs-lvtk-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "world"
+   ],
+   "_at": "2027-01-01T17:07:59.339842-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "How A.I. Coaxes Us to Turn Our Brains Off",
+   "link": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
+   "source": "NYT Magazine",
+   "why": "A long look at the research on what happens to thinking when we hand tasks to AI tools.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2027/01/10/magazine/10mag-Brain-01/10mag-Brain-01-mediumSquareAt3X.jpg",
+   "tags": [
+    "ai",
+    "science"
+   ],
+   "_at": "2027-01-01T17:07:59.339842-06:00"
+  },
+  {
+   "title": "Matthew Butterick: 'Domination: A Contrarian View of AI Risk'",
+   "link": "https://daringfireball.net/linked/2027/01/01/butterick-ai-domination",
+   "source": "Daring Fireball",
+   "why": "Gruber calls this 2024 essay even more relevant now. He agrees AGI would be emergent, not engineered, and both name HAL 9000 as the best fictional version.",
+   "minutes": null,
+   "image": "https://daringfireball.net/graphics/df-wide-card.png",
+   "tags": [
+    "ai",
+    "tech"
+   ],
+   "_at": "2027-01-01T17:07:59.339842-06:00"
+  }
+ ],
+ "watch": [],
+ "headlines": [
+  {
+   "title": "JetBlue plane lands with collapsed nose gear at Fort Lauderdale; passengers evacuated",
+   "link": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
+   "source": "NYT",
+   "why": "Evacuated after the plane came to rest on Friday evening.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "news"
+   ],
+   "_at": "2027-01-01T17:07:59.339842-06:00"
+  },
+  {
+   "title": "Box truck explosion in East Village leaves 8 injured",
+   "link": "https://www.nytimes.com/2027/01/01/nyregion/nyc-truck-explosion-east-village.html",
+   "source": "NYT",
+   "why": "Police say it looks accidental, from a propane tank on a makeshift stove.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01met-truck-explosion-czhv/01met-truck-explosion-czhv-mediumSquareAt3X.jpg",
+   "tags": [
+    "news"
+   ],
+   "_at": "2027-01-01T17:07:59.339842-06:00"
+  },
+  {
+   "title": "Texas's new Democratic attorney general says he won't enforce the Ten Commandments classroom mandate",
+   "link": "https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html",
+   "source": "NYT",
+   "why": "Nathan Johnson is the first Democrat in the office in a generation.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01nat-tx-ag-interview-1-plcw/01nat-tx-ag-interview-1-plcw-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics"
+   ],
+   "_at": "2027-01-01T17:07:59.339842-06:00"
+  },
+  {
+   "title": "Kill the King: Terry Cavanagh's new Commodore 64-style action-adventure",
+   "link": "https://waxy.org/2027/01/kill-the-king/",
+   "source": "Waxy.org",
+   "why": "A challenging randomized game from the maker of VVVVVV and Super Hexagon.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "games",
+    "indie-web"
+   ],
+   "_at": "2027-01-01T17:07:59.339842-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "shellsharks: IndieWeb Things To-Do",
+   "link": "https://shellsharks.com/indieweb-todo",
+   "why": "About two dozen small, optional ideas for a personal site: blogroll, webring, humans.txt, 88x31 badge. Written playfully, posted today.",
+   "found_via": "Web search on personal sites",
+   "tags": [
+    "indie-web"
+   ],
+   "image": "https://shellsharks-images.s3.amazonaws.com/surfshark.png",
+   "_at": "2027-01-01T17:07:59.339842-06:00"
+  },
+  {
+   "name": "Sundance 2027 New Frontier: 11 immersive and interactive works",
+   "link": "https://artsandvoices.com/articles/sundance-unveils-11-new-frontier-works-festival",
+   "why": "Sundance revives its experimental section, with phone-based performance, AR and immersive rooms. Good map of where immersive storytelling is going.",
+   "found_via": "Web search on Sundance 2027",
+   "tags": [
+    "art",
+    "film-tv"
+   ],
+   "image": "https://artsandvoices.com/media/2c/2c9dacd93b7bfc16.1280.webp",
+   "_at": "2027-01-01T17:07:59.339842-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Assemblage (Sundance New Frontier): a masked performance directed through your phone",
+  "link": "https://jokingjoystick.com/news/industry/sundance-s-2027-new-frontier-lineup-turns-phones-game-worlds-and-immersive-rooms-into-storytelling-tools/",
+  "why": "Participants wear masks and headphones and get personal instructions on networked phones. Odd, and close to immersive film.",
+  "found_via": "Web search on Sundance 2027",
+  "tags": [
+   "art",
+   "games"
+  ],
+  "image": "https://jokingjoystick.com/uploads/2026/12/c385b9de4710132b42ea6a2aeeb1dec1-1920.webp",
+  "_at": "2027-01-01T17:07:59.339842-06:00"
+ },
+ "skipped": 7
+}
