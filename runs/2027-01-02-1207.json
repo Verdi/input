@@ -1,0 +1,76 @@
+{
+ "at": "2027-01-02T12:07:42.040364-06:00",
+ "notes": "Iran strikes continue; PBS has Rubio's explanation. Otherwise a quiet Saturday.",
+ "must_see": [
+  {
+   "title": "Rubio on why the U.S. and Israel attacked Iran now",
+   "link": "https://www.youtube.com/watch?v=TRmC8J83Tjc",
+   "source": "PBS NewsHour",
+   "why": "The administration's stated reasons for the new strikes on Iran, in the secretary of state's own words. These are claims, not established facts.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "us-politics",
+    "world"
+   ],
+   "_at": "2027-01-02T12:07:42.040364-06:00"
+  }
+ ],
+ "read": [],
+ "watch": [
+  {
+   "title": "How Adam Savage deals with the \"I might use this\" trap",
+   "link": "https://www.youtube.com/watch?v=7dYk-nsUGzc",
+   "source": "Adam Savage's Tested",
+   "why": "A short, relatable shop-hoarding Q&A, good for anyone with a small space full of maybe-someday parts.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "small-spaces"
+   ],
+   "_at": "2027-01-02T12:07:42.040364-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Apple's MacBook Neo could get 50% more RAM this year",
+   "link": "https://www.macrumors.com/2027/01/02/cheapest-macbook-could-get-more-ram/",
+   "source": "MacRumors",
+   "why": "Reports say the $599 MacBook may move from 8GB to 12GB.",
+   "minutes": null,
+   "image": "https://images.macrumors.com/article-new/2026/03/MacBook-Neo-Feature-Pastel-1.jpg",
+   "tags": [
+    "apple"
+   ],
+   "_at": "2027-01-02T12:07:42.040364-06:00"
+  },
+  {
+   "title": "VRChat set another concurrent-user record on New Year's Eve",
+   "link": "https://www.uploadvr.com/vrchat-set-another-new-concurrent-user-record-on-new-years-eve/",
+   "source": "UploadVR",
+   "why": "Over 200,000 people at once in social VR.",
+   "minutes": null,
+   "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2027/01/thumb1.png",
+   "tags": [
+    "vr180",
+    "games"
+   ],
+   "_at": "2027-01-02T12:07:42.040364-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Book Riot: 5 SFF books coming in 2027",
+   "link": "https://bookriot.com/intriguing-sff-books-coming-in-2027/",
+   "why": "Includes Envoy by Yume Kitasei (July 20), a murder mystery among astronauts who investigated an empty alien ship.",
+   "found_via": "Web search on 2027 sci-fi books",
+   "tags": [
+    "books"
+   ],
+   "image": "https://bookriot.com/wp-content/uploads/2026/08/partial-cover-of-Eclipse-the-Wolf-by-Akwaeke-Emezi-.jpg.optimal.jpg",
+   "_at": "2027-01-02T12:07:42.040364-06:00"
+  }
+ ],
+ "wildcard": {},
+ "skipped": 7
+}
