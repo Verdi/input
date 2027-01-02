@@ -1,0 +1,101 @@
+{
+ "at": "2027-01-01T21:08:26.781601-06:00",
+ "notes": "Iran war resumes with new US-Israeli strikes; Stewart Brand dies. Quiet feeds otherwise.",
+ "must_see": [
+  {
+   "title": "Trump declassifies sensitive intelligence on Iran as new US-Israeli strikes continue",
+   "link": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html",
+   "source": "NYT > Top Stories",
+   "why": "The White House plans to release material Saturday to justify renewing the war, per the NYT; the reason is the administration's claim, not established fact.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01dc-intel-iran/01dc-intel-iran-mediumSquareAt3X.jpg",
+   "tags": [
+    "us-politics",
+    "world"
+   ],
+   "_at": "2027-01-01T21:08:26.781601-06:00"
+  }
+ ],
+ "read": [
+  {
+   "title": "Stewart Brand, creator of the Whole Earth Catalog, has died",
+   "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+   "source": "NYT > Top Stories",
+   "why": "The Whole Earth Catalog shaped DIY tech and early internet culture; this is the obituary of its founder.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "tech",
+    "books"
+   ],
+   "_at": "2027-01-01T21:08:26.781601-06:00"
+  }
+ ],
+ "watch": [
+  {
+   "title": "Balcony solar panels offer a new way to cut utility bills",
+   "link": "https://www.youtube.com/watch?v=5p9EANJYBTc",
+   "source": "PBS NewsHour",
+   "why": "New state laws make small plug-in solar easy for renters and small homes, which fits his small-spaces interest.",
+   "minutes": null,
+   "image": null,
+   "tags": [
+    "small-spaces",
+    "science"
+   ],
+   "_at": "2027-01-01T21:08:26.781601-06:00"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "A sinkhole opened under a Hollywood Hills home as a storm battered Southern California",
+   "link": "https://www.nytimes.com/2027/01/01/weather/california-sinkholes-storm.html",
+   "source": "NYT > Top Stories",
+   "why": "Storm damage continues in California.",
+   "minutes": null,
+   "image": "https://static01.nyt.com/images/2027/01/01/us/01calif-storms-live-sinkhole-top/01calif-storms-live-sinkhole-top-mediumSquareAt3X.jpg",
+   "tags": [
+    "news"
+   ],
+   "_at": "2027-01-01T21:08:26.781601-06:00"
+  }
+ ],
+ "discover": [
+  {
+   "name": "Whole Earth Index: read all of the Whole Earth publications free",
+   "link": "https://wholeearth.info/information",
+   "why": "Stewart Brand's Catalog and 130+ related publications (1968-2002) are scanned and free to browse, a good way to mark his death.",
+   "found_via": "Web search after the Stewart Brand obituary",
+   "tags": [
+    "indie-web",
+    "books"
+   ],
+   "image": "https://wholeearth.info/share-image.jpg",
+   "_at": "2027-01-01T21:08:26.781601-06:00"
+  },
+  {
+   "name": "Stereofox: new albums coming in January 2027",
+   "link": "https://www.stereofox.com/articles/new-upcoming-albums-2027/",
+   "why": "A dated list with CHVRCHES (Jan 22), Jameszoo's gamelan suite on Brainfeeder (Jan 29) and Cloud Nothings (Jan 29) to check out.",
+   "found_via": "Web search on new albums",
+   "tags": [
+    "music"
+   ],
+   "image": "https://api.stereofox.com/wp-content/uploads/2026/12/albums-of-2027-upcoming-new.jpg",
+   "_at": "2027-01-01T21:08:26.781601-06:00"
+  }
+ ],
+ "wildcard": {
+  "name": "Open Culture: the Whole Earth Catalog is now online",
+  "link": "https://openculture.com/2023/10/a-new-online-archive-lets-you-read-the-whole-earth-catalog-and-other-whole-earth-publications.html",
+  "why": "A look at how the archive was built and what's in it, for browsing the Catalog's odd tools-and-ideas mix.",
+  "found_via": "Web search after the Stewart Brand obituary",
+  "tags": [
+   "art",
+   "design"
+  ],
+  "image": "https://cdn8.openculture.com/2023/10/16004057/Screenshot-2023-10-16-at-12.40.37%E2%80%AFAM-1024x470.png",
+  "_at": "2027-01-01T21:08:26.781601-06:00"
+ },
+ "skipped": 12
+}
